@@ -1,0 +1,484 @@
+{
+ "stock": "002441 众业达",
+ "date": "20261129",
+ "generated": "个股诊断V1.3-patch13 · 首诊 · 看板档案补齐任务（满弓周更通道模块A+B既有结论转写：诊断_20261129.md）· 大盘时段背景：死叉第7日·深水段（pipeline 2026-11-27） · 分销边缘变体首诊",
+ "version": "立体矩阵V0.1 · 诊断V1.3-patch13 · 看板V2",
+ "diagnose_meta": {
+  "snapshot_time": "20261129",
+  "snapshot_price": 7.96,
+  "snapshot_pct": 2.84,
+  "close": 7.96,
+  "change_pct": 2.84,
+  "market_cap": "43.4亿",
+  "pe_ttm": 20.8,
+  "pb": 1.02,
+  "trigger": "首诊(无历史档案)——满弓周更批量首诊通道（patch23看板补齐）",
+  "followed_qimen_version": "V4.1-patch50",
+  "baseline_ref": null,
+  "prev_diagnose": null,
+  "note": "模式5边缘3/5'AI基建分销受益型'：工业电气分销国内第一梯队（众业达商城年销33.9亿）+归母+17.65%真实；毛利率9%商业模式天花板低；距低+8.6%量比0.80无启动"
+ },
+ "matrix_grid": {
+  "zones": [
+   "底部区",
+   "横盘整理",
+   "放量突破",
+   "主升",
+   "退潮"
+  ],
+  "grades": [
+   "偏多",
+   "偏强",
+   "中性偏强",
+   "无方向",
+   "中性偏弱",
+   "偏弱",
+   "偏空"
+  ],
+  "current": {
+   "z": 0,
+   "g": 4,
+   "label": "底部区 × 中性偏弱"
+  },
+  "cells": {},
+  "note": "距低+8.6%达A类样本区间；量比0.80平量无启动特征；z0弱势整理未启动"
+ },
+ "matrix_L0": {
+  "v0": {
+   "value": -1,
+   "grade": "偏弱",
+   "detail": "死叉第7日深水段×弱势整理（平量+无均线拐头证据）"
+  },
+  "a_macd": {
+   "value": 0,
+   "detail": "量比0.80平量，60日涨停1孤立，无柱体放大"
+  },
+  "q_bias": 0,
+  "q_detail": "满弓周更通道（模块A+B）首诊未起问事局，q_bias=0中性不作方向修正——后续点播重诊补起盘四问",
+  "cell": {
+   "key": "0_4 底部区×中性偏弱"
+  }
+ },
+ "matrix_L1": {
+  "prototype": {
+   "match": "A底部型候选·骨架不完整（距低✓其余全缺）",
+   "score_detail": "距低✓8.6%/平台✗/托底资金✗/催化✗/量比0.80平",
+   "full_detail": "距低+8.6%达标但量能/涨停/催化全缺；分销商商业模式天花板=PB1.5-2倍历史区间，当前PB1.02处下沿。"
+  },
+  "gene": {
+   "pattern": "模式5景气共振型（5F边缘分销变体）",
+   "match_detail": "模式5中下3/5：主业龙头✓（分销第一梯队）/下游景气✓（数据中心/AI算力）/业绩拐点✓（+17.65%）；内生升级△；国产替代✗；核心瑕疵=先例均制造/技术型，无'分销商受益'先例，毛利率9%弹性=需求β×周转无双倍基因纵深",
+   "full_detail": "接近昀冢科技式5F边缘标的——'AI基建分销受益型'变体：真β无α，无信息时滞无壁垒溢价。DeepSeek/机器人标签为贴标签（概念错配弱命中），数据中心题材与供配电分销真实关联。"
+  },
+  "report_update": {
+   "type": "none",
+   "trigger": "首诊（满弓通道模块A+B档案，无V4.7分析报告——建议排入队列）",
+   "prev_date": null,
+   "changed_fields": []
+  },
+  "report": {
+   "date": "20261129",
+   "standing": "首诊无历史假设。画像=真β无α的边缘归属票；三真实垫底（真实业绩+真实关联+真实低估），弹性靠数据中心收入占比可验证化",
+   "plain_qa": {
+    "what": "工业电气产品分销商（98.8%，毛利率9.05%）：众业达商城年销33.9亿国内第一梯队，受益AI基建供配电需求，创始人吴开贤控股",
+    "expensive": "PE(TTM)20.8/PB1.02；43亿。估值合理偏低但分销商业模式天花板=PB1.5-2",
+    "story": "真故事=AI数据中心供配电分销需求放量（真实β）；缺故事=无壁垒无信息时滞；预期差=数据中心收入占比达10%可验证阈值",
+    "worst": "AI基建资本开支放缓→分销业绩弹性同步衰减；跌破近期低点"
+   },
+   "valuation_split": [
+    {
+     "part": "分销基本盘",
+     "value": "40-48亿",
+     "basis": "PE15-18×归母2.6亿"
+    },
+    {
+     "part": "数据中心β期权",
+     "value": "5-8亿",
+     "basis": "占比10%验证后题材定价"
+    }
+   ],
+   "scenarios": [
+    {
+     "name": "乐观",
+     "prob": "25%",
+     "range": "9.0-10.0元",
+     "trigger": "年报增速>25%+数据中心占比≥10%+头部客户合作公告"
+    },
+    {
+     "name": "基准",
+     "prob": "55%",
+     "range": "7.3-8.5元",
+     "trigger": "业绩稳增无爆点，PB1.0-1.2区间磨",
+     "most_likely": true
+    },
+    {
+     "name": "悲观",
+     "prob": "20%",
+     "range": "6.4-7.0元",
+     "trigger": "AI基建β放缓+年报增速<0%"
+    }
+   ],
+   "current_price_note": "现价7.96处PB1.02低估端；上方无平台压力（无脉冲记录），天花板看PB1.5≈11.7元",
+   "weight_ranking": [
+    {
+     "change": "数据中心收入占比≥10%可验证",
+     "level": "顶",
+     "contribution": "β转α的唯一路径"
+    },
+    {
+     "change": "年报增速>25%",
+     "level": "顶",
+     "contribution": "景气兑现确认"
+    },
+    {
+     "change": "头部客户（华为/字节/运营商）合作",
+     "level": "噪",
+     "contribution": "事件期权"
+    }
+   ],
+   "catalysts": [
+    {
+     "text": "年报数据中心收入占比披露",
+     "status": "⏳2027-01",
+     "note": "核心验证点"
+    },
+    {
+     "text": "头部客户实质合作协议",
+     "status": "⏳待兑现",
+     "note": "事件触发"
+    },
+    {
+     "text": "AI基建资本开支数据",
+     "status": "⏳滚动",
+     "note": "行业β风向标"
+    }
+   ],
+   "falsify": {
+    "condition": "年报增速<0% 或 跌破近期低点 或 数据中心题材证伪",
+    "status": "未触发"
+   },
+   "valid_nodes": [
+    {
+     "time": "2027-01",
+     "event": "年报",
+     "verify": "增速>25%且数据中心占比≥10%",
+     "miss_action": "占比不达标→β不可验证"
+    },
+    {
+     "time": "滚动",
+     "event": "头部客户合作公告",
+     "verify": "收入口径",
+     "miss_action": "无→继续PB磨"
+    }
+   ]
+  }
+ },
+ "matrix_L2": {
+  "active_risks": [
+   "毛利率9%抗波动能力弱",
+   "无壁垒无信息时滞",
+   "先例结构差异大（分销vs制造）",
+   "AI基建β依赖外部资本开支"
+  ],
+  "vetoes": [
+   "年报增速<0%",
+   "跌破近期低点"
+  ],
+  "extreme_day": false
+ },
+ "fusion": {
+  "direction": "中性偏弱",
+  "confidence": "中（三真实但弹性弱）",
+  "form": "底部区弱势整理——真β无α",
+  "verdict": "v0(-1)×a(0)×q(0)→中性偏弱：真实但平淡，等可验证的β转α"
+ },
+ "pricing": {
+  "target_price": {
+   "sources": [
+    {
+     "source": "基本面估值",
+     "range": "7.5~9.0元",
+     "basis": "PE15-18×归母2.6亿"
+    },
+    {
+     "source": "PB天花板",
+     "range": "11.7元",
+     "basis": "PB1.5历史区间上沿"
+    },
+    {
+     "source": "启动特征量度",
+     "range": "未生效",
+     "basis": "无平台无启动"
+    }
+   ],
+   "overlap_zone": "7.5-9.0基本面区；9.0-11.7需占比验证",
+   "divergence_note": "题材β无壁垒支撑，高度看外部资本开支",
+   "confidence": "中"
+  },
+  "timing": {
+   "timing_window": "等年报占比披露",
+   "strength_check": "平量无聚合",
+   "tail_risk": "β退潮时分销业绩同步衰减"
+  }
+ },
+ "verdict": {
+  "summary": "众业达是'三真实'边缘票：真实龙头+真实业绩+真实AI关联，但分销模式没有壁垒没有时滞，赚的是行业β辛苦钱。焦点一个：年报数据中心收入占比能不能到10%。到了=β转α定价打开；不到=PB1.0-1.2继续磨。坐标：z=0底部区×中性偏弱(g4)",
+  "dims_oneliner": {
+   "gene": "模式5边缘3/5'AI基建分销受益型'——真β无α",
+   "state": "z=0骨架不完整：距低+8.6%量比0.80",
+   "report": "首诊；天花板=PB1.5，等占比验证",
+   "forecast": "v0(-1)×a(0)×q(0)=中性偏弱：平淡真实"
+  },
+  "key_risk": "AI基建资本开支β退潮：分销无独立α，业绩同步衰减",
+  "tracking": "①年报数据中心占比②头部客户公告③AI资本开支数据"
+ },
+ "verification": null,
+ "view_gene": {
+  "total_lit": 5,
+  "total_partial": 1,
+  "total_vars": 10,
+  "top_pattern": "模式5景气共振型(边缘)",
+  "note": "5F边缘变体'AI基建分销受益型'，先例无分销型",
+  "patterns": [
+   {
+    "id": "模式5",
+    "name": "景气共振型",
+    "top": true,
+    "lit_vars": 3,
+    "total_vars": 5,
+    "vars": [
+     {
+      "status": "lit",
+      "name": "主业龙头",
+      "evidence": "工业电气分销第一梯队"
+     },
+     {
+      "status": "lit",
+      "name": "下游景气",
+      "evidence": "数据中心/AI算力"
+     },
+     {
+      "status": "lit",
+      "name": "业绩拐点",
+      "evidence": "+17.65%"
+     },
+     {
+      "status": "part",
+      "name": "内生升级",
+      "evidence": "受益但无爆品"
+     },
+     {
+      "status": "none",
+      "name": "国产替代",
+      "evidence": "不适用"
+     }
+    ]
+   },
+   {
+    "id": "模式9",
+    "name": "游资情绪驱动型",
+    "top": false,
+    "lit_vars": 2,
+    "total_vars": 5,
+    "vars": [
+     {
+      "status": "lit",
+      "name": "小市值",
+      "evidence": "43亿<50亿"
+     },
+     {
+      "status": "lit",
+      "name": "低关注度",
+      "evidence": "无量能覆盖"
+     },
+     {
+      "status": "none",
+      "name": "无基本面支撑",
+      "evidence": "+17.65%真实盈利"
+     },
+     {
+      "status": "none",
+      "name": "游资主导",
+      "evidence": "量比0.80"
+     }
+    ]
+   }
+  ]
+ },
+ "view_state": {
+  "current_idx": 0,
+  "zones": [
+   {
+    "name": "底部区",
+    "range": "前低下方破位区"
+   },
+   {
+    "name": "横盘整理区",
+    "range": "7.3-8.5平量磨底带"
+   },
+   {
+    "name": "放量突破区",
+    "range": "放量站稳+占比验证"
+   },
+   {
+    "name": "主升区",
+    "range": "11.7元PB1.5天花板路径"
+   },
+   {
+    "name": "退潮区",
+    "range": "跌破近期低点阴跌区"
+   }
+  ],
+  "judgment": [
+   {
+    "dim": "价量",
+    "status": "none",
+    "value": "平量无启动",
+    "evidence": "量比0.80"
+   },
+   {
+    "dim": "资金",
+    "status": "none",
+    "value": "无活动",
+    "evidence": "涨停1孤立"
+   },
+   {
+    "dim": "基本面",
+    "status": "lit",
+    "value": "+17.65%真实",
+    "evidence": "归母2.129亿"
+   },
+   {
+    "dim": "题材",
+    "status": "part",
+    "value": "数据中心真实关联",
+    "evidence": "供配电分销受益AI基建"
+   },
+   {
+    "dim": "环境",
+    "status": "none",
+    "value": "死叉第7日深水段",
+    "evidence": "pipeline 11-27"
+   },
+   {
+    "dim": "筹码",
+    "status": "lit",
+    "value": "PB1.02低估端",
+    "evidence": "处PB历史下沿"
+   },
+   {
+    "dim": "事件",
+    "status": "none",
+    "value": "无公告",
+    "evidence": "无合作披露"
+   }
+  ],
+  "transitions": [
+   {
+    "from": "底部区",
+    "to": "横盘整理",
+    "conditions": [
+     {
+      "text": "放量站稳近月平台+量比持续",
+      "met": false
+     }
+    ]
+   },
+   {
+    "from": "底部区",
+    "to": "掉档",
+    "conditions": [
+     {
+      "text": "跌破近期低点或年报增速<0%",
+      "met": false
+     }
+    ]
+   }
+  ],
+  "note": "z0弱势整理：三真实无启动"
+ },
+ "daily_chain": [
+  {
+   "name": "① MACD底座",
+   "tag": "v₀",
+   "output": "偏弱",
+   "formula": "死叉深水×弱势整理=偏弱",
+   "note": "平量无拐头"
+  },
+  {
+   "name": "② 柱体油门",
+   "tag": "a_macd",
+   "output": "0",
+   "note": "量比0.80无柱体"
+  },
+  {
+   "name": "③ 奇门修正",
+   "tag": "q_bias",
+   "output": "0",
+   "note": "满弓通道未起盘，q=0中性"
+  },
+  {
+   "name": "④ 合成定级",
+   "tag": "fusion",
+   "output": "中性偏弱",
+   "formula": "-1+0+0=-1→中性偏弱",
+   "note": "平淡真实"
+  },
+  {
+   "name": "⑤ 三源目标价",
+   "tag": "pricing",
+   "output": "7.5-9.0·PB1.5看11.7",
+   "note": "占比验证前提"
+  },
+  {
+   "name": "⑥ 对账回填",
+   "tag": "verification",
+   "output": "首诊无回填",
+   "note": "下次诊断回填本次预判"
+  }
+ ],
+ "todo_list": [
+  "年报数据中心占比跟踪",
+  "头部客户公告跟踪",
+  "PB区间观察",
+  "V4.7全量分析排入队列"
+ ],
+ "history": [
+  {
+   "date": "20261129",
+   "v0": -1,
+   "a_macd": 0,
+   "q_bias": 0,
+   "pred": "中性偏弱",
+   "actual": "--",
+   "hit": "待回填",
+   "error_type": "待回填",
+   "cell": "0_4"
+  }
+ ],
+ "prev_diagnose": null,
+ "timeline": [
+  {
+   "date": "20261028",
+   "type": "earnings",
+   "event": "三季报：归母2.129亿+17.65%",
+   "dims": {
+    "gene": null,
+    "state": "平量底",
+    "forecast": null,
+    "report": "业绩真实"
+   }
+  },
+  {
+   "date": "20261129",
+   "type": "diagnose",
+   "event": "首诊：底部区弱势整理×中性偏弱→观察档（z0×g4）满弓周更批量首诊通道",
+   "dims": {
+    "gene": "模式5边缘(3/5)",
+    "state": "z=0·距低+8.6%",
+    "forecast": "中性偏弱",
+    "report": "真β无α"
+   }
+  }
+ ]
+}

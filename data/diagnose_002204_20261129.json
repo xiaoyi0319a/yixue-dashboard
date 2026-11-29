@@ -1,0 +1,490 @@
+{
+ "stock": "002204 大连重工",
+ "date": "20261129",
+ "generated": "个股诊断V1.3-patch13 · 首诊 · 看板档案补齐任务（满弓周更通道模块A+B既有结论转写：诊断_20261129.md）· 大盘时段背景：死叉第7日·深水段（pipeline 2026-11-27） · 低估国企盘首诊",
+ "version": "立体矩阵V0.1 · 诊断V1.3-patch13 · 看板V2",
+ "diagnose_meta": {
+  "snapshot_time": "20261129",
+  "snapshot_price": 4.56,
+  "snapshot_pct": 3.64,
+  "close": 4.56,
+  "change_pct": 3.64,
+  "market_cap": "88.1亿",
+  "pe_ttm": 13.2,
+  "pb": 1.07,
+  "trigger": "首诊(无历史档案)——满弓周更批量首诊通道（patch23看板补齐）",
+  "followed_qimen_version": "V4.1-patch50",
+  "baseline_ref": null,
+  "prev_diagnose": null,
+  "note": "模式5中等3.5/5大盘股弹性受限：前三季归母5.735亿+17.1%真实，PE13.2/PB1.07低估防守型；距低+5.3%缩量0.78左侧底部未确认"
+ },
+ "matrix_grid": {
+  "zones": [
+   "底部区",
+   "横盘整理",
+   "放量突破",
+   "主升",
+   "退潮"
+  ],
+  "grades": [
+   "偏多",
+   "偏强",
+   "中性偏强",
+   "无方向",
+   "中性偏弱",
+   "偏弱",
+   "偏空"
+  ],
+  "current": {
+   "z": 0,
+   "g": 4,
+   "label": "底部区 × 中性偏弱"
+  },
+  "cells": {},
+  "note": "距低+5.3%达A类底部样本区间（中位+6.7%）内沿；量比0.78缩量偏多信号；z0弱势整理未启动"
+ },
+ "matrix_L0": {
+  "v0": {
+   "value": 0,
+   "grade": "中性",
+   "detail": "死叉第7日深水段×个股低估底部（PE13/PB1.07+业绩+17%）——环境空×个股实对冲归零"
+  },
+  "a_macd": {
+   "value": 0,
+   "detail": "量比0.78缩量，60日涨停1孤立脉冲后冷却，无柱体放大"
+  },
+  "q_bias": 0,
+  "q_detail": "满弓周更通道（模块A+B）首诊未起问事局，q_bias=0中性不作方向修正——后续点播重诊补起盘四问",
+  "cell": {
+   "key": "0_4 底部区×中性偏弱"
+  }
+ },
+ "matrix_L1": {
+  "prototype": {
+   "match": "A底部型候选·骨架未成形（仅距低一项达标）",
+   "score_detail": "距低✓5.3%/量比0.78缩✓/平台✗/托底资金✗/催化✗",
+   "full_detail": "距低+5.3%处A类样本内沿；缩量+无平台+无均线粘合证据=左侧底部未确认；PE13低估值修复取决于核电/军工订单持续性。"
+  },
+  "gene": {
+   "pattern": "模式5景气共振型",
+   "match_detail": "模式5中等3.5/5：主业龙头✓（散料装卸/起重国内领先）/下游景气✓（核电审批常态化+军工+海工）/业绩拐点✓（+17.1%）；内生升级△/国产替代△；核心瑕疵=88亿国企大盘弹性受限无信息时滞",
+   "full_detail": "模式5先例均为中小市值制造/技术型，大盘股案例（风华高科+144%）提示弹性靠业绩持续验证非单次拐点；新能源设备板块毛利仅7.2%为拖累项；重装订单周期长。"
+  },
+  "report_update": {
+   "type": "none",
+   "trigger": "首诊（满弓通道模块A+B档案，无V4.7分析报告——建议排入队列）",
+   "prev_date": null,
+   "changed_fields": []
+  },
+  "report": {
+   "date": "20261129",
+   "standing": "首诊无历史假设。画像=低估防守型底部票；进攻弹性靠核电/军工订单，防守靠PE13+PB1.07",
+   "plain_qa": {
+    "what": "大连华锐重工：物料搬运39.6%+新能源设备24.5%+冶金17.1%+核心零部件12.7%，老牌重工国企，核电/军工/海工多题材",
+    "expensive": "PE(TTM)13.2/PB1.07破净边缘；88亿。显著低估，但大盘股估值修复慢",
+    "story": "真故事=核电审批常态化+军工订单；预期差=单笔>10亿重大合同公告——88亿国企盘的弹性开关",
+    "worst": "跌破近期低点（左侧失效）或年报增速<0%（景气证伪）"
+   },
+   "valuation_split": [
+    {
+     "part": "重装基本盘",
+     "value": "75-90亿",
+     "basis": "PE11-13×归母6.5亿"
+    },
+    {
+     "part": "核电/军工订单期权",
+     "value": "10-15亿",
+     "basis": "重大合同公告驱动"
+    }
+   ],
+   "scenarios": [
+    {
+     "name": "乐观",
+     "prob": "25%",
+     "range": "5.2-5.8元",
+     "trigger": "核电/军工>10亿大单+放量涨停站稳3日"
+    },
+    {
+     "name": "基准",
+     "prob": "55%",
+     "range": "4.3-5.0元",
+     "trigger": "缩量底部磨+订单平淡，低估防守",
+     "most_likely": true
+    },
+    {
+     "name": "悲观",
+     "prob": "20%",
+     "range": "3.8-4.2元",
+     "trigger": "跌破低点或年报增速<0%"
+    }
+   ],
+   "current_price_note": "现价4.56距低+5.3%深度贴低，PB1.07破净边缘提供类债底",
+   "weight_ranking": [
+    {
+     "change": "核电/军工/海工重大合同（>10亿）",
+     "level": "顶",
+     "contribution": "大盘股唯一弹性开关"
+    },
+    {
+     "change": "年报增速>25%",
+     "level": "顶",
+     "contribution": "景气延续确认"
+    },
+    {
+     "change": "破净修复",
+     "level": "底",
+     "contribution": "PB1.07→1.2≈+12%类债空间"
+    }
+   ],
+   "catalysts": [
+    {
+     "text": "核电/军工/海工重大合同公告（>10亿）",
+     "status": "⏳待兑现",
+     "note": "升档第一触发器"
+    },
+    {
+     "text": "2026年报（增速>25%验证）",
+     "status": "⏳2027-01",
+     "note": "#0触发器"
+    },
+    {
+     "text": "机器人减速器实质订单",
+     "status": "⏳大概率缺席",
+     "note": "标签转实据"
+    }
+   ],
+   "falsify": {
+    "condition": "跌破近期低点 或 年报增速<0% 或 题材全面冷却",
+    "status": "未触发"
+   },
+   "valid_nodes": [
+    {
+     "time": "滚动",
+     "event": "重大合同公告",
+     "verify": "单笔金额>10亿",
+     "miss_action": "无公告→底部磨"
+    },
+    {
+     "time": "2027-01",
+     "event": "年报",
+     "verify": "增速>25%",
+     "miss_action": "<0%→掉档"
+    }
+   ]
+  }
+ },
+ "matrix_L2": {
+  "active_risks": [
+   "88亿国企大盘弹性受限",
+   "新能源设备毛利7.2%拖累",
+   "订单周期长催化缺席",
+   "无信息时滞红利"
+  ],
+  "vetoes": [
+   "跌破近期低点",
+   "年报增速<0%"
+  ],
+  "extreme_day": false
+ },
+ "fusion": {
+  "direction": "中性偏弱",
+  "confidence": "中（低估真实但弹性弱+催化缺席）",
+  "form": "底部区弱势整理——低估防守型",
+  "verdict": "v0(0)×a(0)×q(0)→中性偏弱：低估+业绩真实托底，但无启动特征无催化，防守型"
+ },
+ "pricing": {
+  "target_price": {
+   "sources": [
+    {
+     "source": "基本面估值",
+     "range": "4.8~6.0元",
+     "basis": "PE11-13×归母6.5亿"
+    },
+    {
+     "source": "启动特征量度",
+     "range": "未生效",
+     "basis": "A底型=底部×2无平台未确认"
+    },
+    {
+     "source": "PB修复",
+     "range": "≈5.0-5.2元",
+     "basis": "PB1.07→1.2≈+12%"
+    }
+   ],
+   "overlap_zone": "4.8-5.2为防守+修复区；5.8+需合同催化",
+   "divergence_note": "低估不等于启动，大盘国企修复靠业绩持续验证",
+   "confidence": "中"
+  },
+  "timing": {
+   "timing_window": "无主动窗口；等合同公告/年报",
+   "strength_check": "缩量无聚合，量度不启动",
+   "tail_risk": "低估陷阱：长期无量阴跌"
+  }
+ },
+ "verdict": {
+  "summary": "大连重工是低估防守型底部票：PE13+PB1.07+业绩+17%都真实，但88亿国企盘没有信息时滞弹性，量比0.78说明市场没兴趣。焦点一个：核电/军工大单公告。有单=弹性开关打开看5.2-5.8；无单=低估底继续磨。坐标：z=0底部区×中性偏弱(g4)",
+  "dims_oneliner": {
+   "gene": "模式5中等3.5/5——龙头+拐点+景气真实，大盘弹性受限",
+   "state": "z=0骨架未成形：仅距低达标缩量左侧",
+   "report": "首诊；低估防守型，弹性靠订单",
+   "forecast": "v0(0)×a(0)×q(0)=中性偏弱：对冲归零防守型"
+  },
+  "key_risk": "低估陷阱：无催化的国企底可磨很久",
+  "tracking": "①重大合同公告②年报增速③破净修复"
+ },
+ "verification": null,
+ "view_gene": {
+  "total_lit": 4,
+  "total_partial": 2,
+  "total_vars": 11,
+  "top_pattern": "模式5景气共振型",
+  "note": "模式5中下匹配，先例结构差异=大盘分销无信息时滞",
+  "patterns": [
+   {
+    "id": "模式5",
+    "name": "景气共振型",
+    "top": true,
+    "lit_vars": 4,
+    "total_vars": 5,
+    "vars": [
+     {
+      "status": "lit",
+      "name": "主业龙头",
+      "evidence": "散料装卸/起重国内领先"
+     },
+     {
+      "status": "lit",
+      "name": "下游景气",
+      "evidence": "核电常态化+军工+海工"
+     },
+     {
+      "status": "lit",
+      "name": "业绩拐点",
+      "evidence": "前三季+17.1%"
+     },
+     {
+      "status": "part",
+      "name": "内生升级",
+      "evidence": "多条产品线无单一爆点"
+     },
+     {
+      "status": "part",
+      "name": "国产替代",
+      "evidence": "核电国产化非主角叙事"
+     }
+    ]
+   },
+   {
+    "id": "模式3",
+    "name": "技术概念型",
+    "top": false,
+    "lit_vars": 2,
+    "total_vars": 6,
+    "vars": [
+     {
+      "status": "lit",
+      "name": "主业不亏",
+      "evidence": "5.7亿归母"
+     },
+     {
+      "status": "none",
+      "name": "前沿技术",
+      "evidence": "机器人为既有产品线标签"
+     },
+     {
+      "status": "none",
+      "name": "概念热度",
+      "evidence": "量比0.78无追捧"
+     }
+    ]
+   }
+  ]
+ },
+ "view_state": {
+  "current_idx": 0,
+  "zones": [
+   {
+    "name": "底部区",
+    "range": "前低下方破位区"
+   },
+   {
+    "name": "横盘整理区",
+    "range": "4.3-4.9缩量底部磨"
+   },
+   {
+    "name": "放量突破区",
+    "range": "放量涨停站稳近月平台+合同催化"
+   },
+   {
+    "name": "主升区",
+    "range": "5.8元合同驱动目标"
+   },
+   {
+    "name": "退潮区",
+    "range": "跌破近期低点阴跌区"
+   }
+  ],
+  "judgment": [
+   {
+    "dim": "价量",
+    "status": "part",
+    "value": "缩量贴低",
+    "evidence": "量比0.78无启动"
+   },
+   {
+    "dim": "资金",
+    "status": "none",
+    "value": "冷却",
+    "evidence": "涨停1孤立"
+   },
+   {
+    "dim": "基本面",
+    "status": "lit",
+    "value": "+17.1%真实",
+    "evidence": "归母5.735亿"
+   },
+   {
+    "dim": "题材",
+    "status": "part",
+    "value": "核电军工真实",
+    "evidence": "年度主线但无新催化"
+   },
+   {
+    "dim": "环境",
+    "status": "none",
+    "value": "死叉第7日深水段",
+    "evidence": "pipeline 11-27"
+   },
+   {
+    "dim": "筹码",
+    "status": "lit",
+    "value": "PB1.07类债底",
+    "evidence": "破净边缘"
+   },
+   {
+    "dim": "事件",
+    "status": "none",
+    "value": "9-10拍卖意向非硬货",
+    "evidence": "无实质催化"
+   }
+  ],
+  "transitions": [
+   {
+    "from": "底部区",
+    "to": "横盘整理",
+    "conditions": [
+     {
+      "text": "横盘≥1月+均线粘合+平台确认",
+      "met": false
+     }
+    ]
+   },
+   {
+    "from": "底部区",
+    "to": "掉档",
+    "conditions": [
+     {
+      "text": "跌破近期低点或年报增速<0%",
+      "met": false
+     }
+    ]
+   }
+  ],
+  "note": "z0骨架未成形：低估防守等催化"
+ },
+ "daily_chain": [
+  {
+   "name": "① MACD底座",
+   "tag": "v₀",
+   "output": "中性",
+   "formula": "死叉深水×低估底=对冲",
+   "note": "PE13/PB1.07托底"
+  },
+  {
+   "name": "② 柱体油门",
+   "tag": "a_macd",
+   "output": "0",
+   "note": "缩量0.78无柱体"
+  },
+  {
+   "name": "③ 奇门修正",
+   "tag": "q_bias",
+   "output": "0",
+   "note": "满弓通道未起盘，q=0中性"
+  },
+  {
+   "name": "④ 合成定级",
+   "tag": "fusion",
+   "output": "中性偏弱",
+   "formula": "0+0+0=0→中性偏弱",
+   "note": "防守型"
+  },
+  {
+   "name": "⑤ 三源目标价",
+   "tag": "pricing",
+   "output": "基本面4.8-6.0·PB修复5.0",
+   "note": "量度未生效"
+  },
+  {
+   "name": "⑥ 对账回填",
+   "tag": "verification",
+   "output": "首诊无回填",
+   "note": "下次诊断回填本次预判"
+  }
+ ],
+ "todo_list": [
+  "重大合同公告跟踪",
+  "年报增速验证",
+  "破净修复观察",
+  "平台成形观察"
+ ],
+ "history": [
+  {
+   "date": "20261129",
+   "v0": 0,
+   "a_macd": 0,
+   "q_bias": 0,
+   "pred": "中性偏弱",
+   "actual": "--",
+   "hit": "待回填",
+   "error_type": "待回填",
+   "cell": "0_4"
+  }
+ ],
+ "prev_diagnose": null,
+ "timeline": [
+  {
+   "date": "20260910",
+   "type": "event",
+   "event": "股权拍卖对外投资达成意向（非硬货收购）",
+   "dims": {
+    "gene": null,
+    "state": null,
+    "forecast": null,
+    "report": "无实质催化"
+   }
+  },
+  {
+   "date": "20261028",
+   "type": "earnings",
+   "event": "三季报：归母5.735亿+17.1%",
+   "dims": {
+    "gene": null,
+    "state": "低估底",
+    "forecast": null,
+    "report": "业绩真实"
+   }
+  },
+  {
+   "date": "20261129",
+   "type": "diagnose",
+   "event": "首诊：底部区弱势整理×中性偏弱→观察档（z0×g4）满弓周更批量首诊通道",
+   "dims": {
+    "gene": "模式5中等(3.5/5)",
+    "state": "z=0·距低+5.3%",
+    "forecast": "中性偏弱",
+    "report": "低估防守型"
+   }
+  }
+ ]
+}

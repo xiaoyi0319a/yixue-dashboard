@@ -1,0 +1,482 @@
+{
+ "stock": "300022 吉峰科技",
+ "date": "20261129",
+ "generated": "个股诊断V1.3-patch13 · 首诊 · 看板档案补齐任务（满弓周更通道模块A+B既有结论转写：诊断_20261129.md）· 大盘时段背景：死叉第7日·深水段（pipeline 2026-11-27） · 弱基因+概念漂移drop首诊",
+ "version": "立体矩阵V0.1 · 诊断V1.3-patch13 · 看板V2",
+ "diagnose_meta": {
+  "snapshot_time": "20261129",
+  "snapshot_price": 7.28,
+  "snapshot_pct": 3.12,
+  "close": 7.28,
+  "change_pct": 3.12,
+  "market_cap": "36.0亿",
+  "pe_ttm": -115.8,
+  "pb": 7.17,
+  "trigger": "首诊(无历史档案)——满弓周更批量首诊通道（patch23看板补齐）",
+  "followed_qimen_version": "V4.1-patch50",
+  "baseline_ref": null,
+  "prev_diagnose": null,
+  "note": "drop档：模式9弱40-45%+PB7.17与连亏矛盾（无估值锚）+低空经济标签与农机流通主业概念漂移；2026Q3亏716万边际减亏但未出亏；整体基因强度弱"
+ },
+ "matrix_grid": {
+  "zones": [
+   "底部区",
+   "横盘整理",
+   "放量突破",
+   "主升",
+   "退潮"
+  ],
+  "grades": [
+   "偏多",
+   "偏强",
+   "中性偏强",
+   "无方向",
+   "中性偏弱",
+   "偏弱",
+   "偏空"
+  ],
+  "current": {
+   "z": 0,
+   "g": 5,
+   "label": "底部区 × 偏弱"
+  },
+  "cells": {},
+  "note": "距低+14.4%接近15%上限；空头排列（7.28<MA20 7.495<MA60 7.746）；量比1.26平量；z0未确认且弱结构（亏损+高PB无底）"
+ },
+ "matrix_L0": {
+  "v0": {
+   "value": -1,
+   "grade": "偏弱",
+   "detail": "死叉第7日深水段×连亏+高PB7.17无底结构+空头排列"
+  },
+  "a_macd": {
+   "value": 0,
+   "detail": "量比1.26平量微增，涨停0，无启动信号"
+  },
+  "q_bias": 0,
+  "q_detail": "满弓周更通道（模块A+B）首诊未起问事局，q_bias=0中性不作方向修正——后续点播重诊补起盘四问",
+  "cell": {
+   "key": "0_5 底部区×偏弱"
+  }
+ },
+ "matrix_L1": {
+  "prototype": {
+   "match": "A底部型画像形式符合但安全垫缺失（A型样本共性'低估/盈利'两者皆无）",
+   "score_detail": "距低✓14.4%接近上限/均线✗空头/量能✗平量/底✗无估值锚",
+   "full_detail": "距低+14.4%接近15%上限安全垫最薄；7.28<MA20 7.495<MA60 7.746完整空头；量比1.26平量；A底部型理论量度不适用——无有效底部锚（连亏+PB7.17）。"
+  },
+  "gene": {
+   "pattern": "模式9弱归属（约40-45%）",
+   "match_detail": "模式9弱40-45%主：小市值36亿✓/亏损✓（Q3亏716万）/题材标签✓（乡村振兴+农机+低空经济，低空与主业关联度低=概念漂移）；PB7.17偏高✗不符/营收+10.15%真实经营✗部分不符",
+   "full_detail": "vs神奇制药——同为小市值亏损题材票，但吉峰缺乏'板块热点正当时'触发环境（农机/乡村振兴非当期热点主线）。模式9弱归属+无触发环境=基因强度弱。PB7.17与连亏矛盾：市场已给出高于净资产定价，下行保护极弱。"
+  },
+  "report_update": {
+   "type": "none",
+   "trigger": "首诊（满弓通道模块A+B档案，无V4.7分析报告——建议排入队列）",
+   "prev_date": null,
+   "changed_fields": []
+  },
+  "report": {
+   "date": "20261129",
+   "standing": "首诊无历史假设。drop档定位：不参与的弱基因题材票；升档需年报出亏或实质订单/资产注入",
+   "plain_qa": {
+    "what": "农机流通商（商贸零售口径）：农机销售渠道主业，乡村振兴+农机+低空经济标签（低空与主业关联度低），市值36亿，2025亏3122万/2026Q3亏716万",
+    "expensive": "PE(TTM)-115.8（亏损）/PB7.17（远高于净资产）；36亿。无估值锚，PB7.17下行保护极弱",
+    "story": "真故事=无；贴标签=低空经济/乡村振兴；预期差=Q4或年报出亏（困境反转初证）——概率无证据",
+    "worst": "年报亏损扩大；跌破前低+量比<0.7资金撤离；低空标签被澄清"
+   },
+   "valuation_split": [
+    {
+     "part": "流通主业",
+     "value": "无法有效估值",
+     "basis": "连亏+PB7.17无锚"
+    },
+    {
+     "part": "重组/注入期权",
+     "value": "事件驱动",
+     "basis": "国资或资产注入公告才打开估值"
+    }
+   ],
+   "scenarios": [
+    {
+     "name": "乐观",
+     "prob": "15%",
+     "range": "8.2-9.0元",
+     "trigger": "Q4/年报出亏+低空/农机实质订单或资产注入公告"
+    },
+    {
+     "name": "基准",
+     "prob": "50%",
+     "range": "6.8-7.8元",
+     "trigger": "无催化弱整理，题材标签间歇脉冲",
+     "most_likely": true
+    },
+    {
+     "name": "悲观",
+     "prob": "35%",
+     "range": "5.8-6.5元",
+     "trigger": "年报亏损扩大或跌破前低资金撤离"
+    }
+   ],
+   "current_price_note": "现价7.28处MA20下方，距低+14.4%接近上限；PB7.17无估值保护",
+   "weight_ranking": [
+    {
+     "change": "Q4/年报归母转正",
+     "level": "顶",
+     "contribution": "困境反转初证=唯一升档路径"
+    },
+    {
+     "change": "低空/农机实质订单或资产注入",
+     "level": "噪",
+     "contribution": "题材由虚转实概率低"
+    },
+    {
+     "change": "PB回落至3倍以下",
+     "level": "底",
+     "contribution": "估值锚重建前提"
+    }
+   ],
+   "catalysts": [
+    {
+     "text": "2026年报（是否出亏）",
+     "status": "⏳2027-01",
+     "note": "唯一实质验证"
+    },
+    {
+     "text": "低空经济/农机公司级订单公告",
+     "status": "⏳大概率缺席",
+     "note": "题材转实据"
+    },
+    {
+     "text": "PB回落+量能持续放大",
+     "status": "⏳长期条件",
+     "note": "估值锚重建"
+    }
+   ],
+   "falsify": {
+    "condition": "年报亏损扩大 或 跌破前低且量比<0.7 或 低空标签被澄清",
+    "status": "未触发"
+   },
+   "valid_nodes": [
+    {
+     "time": "2027-01",
+     "event": "年报",
+     "verify": "归母是否转正",
+     "miss_action": "亏损扩大→维持drop"
+    },
+    {
+     "time": "滚动",
+     "event": "实质订单/注入公告",
+     "verify": "公司级公告",
+     "miss_action": "无→弱整理"
+    }
+   ]
+  }
+ },
+ "matrix_L2": {
+  "active_risks": [
+   "连亏+PB7.17无估值安全垫",
+   "低空经济标签概念漂移",
+   "农机/乡村振兴非当期热点无触发环境",
+   "营收+10.15%但无利润转化"
+  ],
+  "vetoes": [
+   "年报亏损扩大",
+   "跌破前低且量比<0.7"
+  ],
+  "extreme_day": false
+ },
+ "fusion": {
+  "direction": "偏弱",
+  "confidence": "中（弱基因+无锚+无环境三缺）",
+  "form": "底部区未确认且弱结构——无估值锚的亏损题材票",
+  "verdict": "v0(-1)×a(0)×q(0)→偏弱：模式9弱归属但无触发环境，PB7.17无保护，不参与"
+ },
+ "pricing": {
+  "target_price": {
+   "sources": [
+    {
+     "source": "基本面估值",
+     "range": "无法估值",
+     "basis": "连亏+PB7.17无锚"
+    },
+    {
+     "source": "启动特征量度",
+     "range": "不适用",
+     "basis": "A底型量度无有效底部锚"
+    },
+    {
+     "source": "翻倍基因先例",
+     "range": "不适用",
+     "basis": "模式9弱40-45%无先例结构"
+    }
+   ],
+   "overlap_zone": "无",
+   "divergence_note": "无估值锚无收敛区",
+   "confidence": "低"
+  },
+  "timing": {
+   "timing_window": "无窗口；等年报出亏或注入公告",
+   "strength_check": "无聚合",
+   "tail_risk": "高PB亏损票的阴跌无底风险"
+  }
+ },
+ "verdict": {
+  "summary": "吉峰是弱基因drop票：农机流通主业连亏，PB7.17说明市场给的是题材定价不是价值定价，低空经济标签和主业没什么关系，当期环境也不支持农机题材。焦点一个：年报能不能出亏。出亏=有讨论价值；不出=继续是无底阴跌结构。不参与。坐标：z=0底部区×偏弱(g5)",
+  "dims_oneliner": {
+   "gene": "模式9弱40-45%——亏损小市值+题材漂移，无触发环境基因强度弱",
+   "state": "z=0未确认弱结构：距低+14.4%接近上限+无估值锚",
+   "report": "首诊；无法有效估值，drop档不参与",
+   "forecast": "v0(-1)×a(0)×q(0)=偏弱：三缺组合"
+  },
+  "key_risk": "PB7.17×连亏：下行保护极弱的结构化风险",
+  "tracking": "①年报出亏与否②实质订单/注入公告③PB回落"
+ },
+ "verification": null,
+ "view_gene": {
+  "total_lit": 4,
+  "total_partial": 0,
+  "total_vars": 11,
+  "top_pattern": "模式9游资情绪驱动型(弱)",
+  "note": "模式9弱归属无触发环境，概念漂移标签",
+  "patterns": [
+   {
+    "id": "模式9",
+    "name": "游资情绪驱动型",
+    "top": true,
+    "lit_vars": 3,
+    "total_vars": 5,
+    "vars": [
+     {
+      "status": "lit",
+      "name": "小市值",
+      "evidence": "36亿<50亿"
+     },
+     {
+      "status": "lit",
+      "name": "亏损",
+      "evidence": "Q3亏716万"
+     },
+     {
+      "status": "lit",
+      "name": "题材标签",
+      "evidence": "乡村振兴+农机+低空（漂移）"
+     },
+     {
+      "status": "none",
+      "name": "板块热点正当时",
+      "evidence": "农机/乡村振兴非当期主线"
+     },
+     {
+      "status": "none",
+      "name": "低PB/低关注",
+      "evidence": "PB7.17偏高"
+     }
+    ]
+   },
+   {
+    "id": "模式4",
+    "name": "困境消息型",
+    "top": false,
+    "lit_vars": 1,
+    "total_vars": 6,
+    "vars": [
+     {
+      "status": "lit",
+      "name": "困境",
+      "evidence": "连亏"
+     },
+     {
+      "status": "none",
+      "name": "估值极低",
+      "evidence": "PB7.17远非极低"
+     },
+     {
+      "status": "none",
+      "name": "突发消息",
+      "evidence": "无"
+     }
+    ]
+   }
+  ]
+ },
+ "view_state": {
+  "current_idx": 0,
+  "zones": [
+   {
+    "name": "底部区",
+    "range": "前低下方破位区"
+   },
+   {
+    "name": "横盘整理区",
+    "range": "6.8-7.7弱整理带（空头排列内）"
+   },
+   {
+    "name": "放量突破区",
+    "range": "放量站稳MA20+实质订单"
+   },
+   {
+    "name": "主升区",
+    "range": "无有效量度"
+   },
+   {
+    "name": "退潮区",
+    "range": "跌破前低阴跌区"
+   }
+  ],
+  "judgment": [
+   {
+    "dim": "价量",
+    "status": "none",
+    "value": "平量",
+    "evidence": "量比1.26无启动"
+   },
+   {
+    "dim": "资金",
+    "status": "none",
+    "value": "无活动",
+    "evidence": "涨停0"
+   },
+   {
+    "dim": "基本面",
+    "status": "none",
+    "value": "连亏",
+    "evidence": "Q3亏716万"
+   },
+   {
+    "dim": "题材",
+    "status": "part",
+    "value": "漂移标签",
+    "evidence": "低空vs农机流通"
+   },
+   {
+    "dim": "环境",
+    "status": "none",
+    "value": "死叉第7日深水段",
+    "evidence": "pipeline 11-27"
+   },
+   {
+    "dim": "筹码",
+    "status": "none",
+    "value": "PB7.17无保护",
+    "evidence": "高于净资产定价"
+   },
+   {
+    "dim": "事件",
+    "status": "none",
+    "value": "无公告",
+    "evidence": "无订单/注入"
+   }
+  ],
+  "transitions": [
+   {
+    "from": "底部区",
+    "to": "横盘整理",
+    "conditions": [
+     {
+      "text": "放量站稳MA20+题材转实据",
+      "met": false
+     }
+    ]
+   },
+   {
+    "from": "底部区",
+    "to": "掉档",
+    "conditions": [
+     {
+      "text": "跌破前低且量比<0.7",
+      "met": false
+     },
+     {
+      "text": "年报亏损扩大",
+      "met": false
+     }
+    ]
+   }
+  ],
+  "note": "z0未确认弱结构：无估值锚"
+ },
+ "daily_chain": [
+  {
+   "name": "① MACD底座",
+   "tag": "v₀",
+   "output": "偏弱",
+   "formula": "死叉深水×连亏高PB=偏弱",
+   "note": "无估值锚"
+  },
+  {
+   "name": "② 柱体油门",
+   "tag": "a_macd",
+   "output": "0",
+   "note": "平量1.26无柱体"
+  },
+  {
+   "name": "③ 奇门修正",
+   "tag": "q_bias",
+   "output": "0",
+   "note": "满弓通道未起盘，q=0中性"
+  },
+  {
+   "name": "④ 合成定级",
+   "tag": "fusion",
+   "output": "偏弱",
+   "formula": "-1+0+0=-1→偏弱",
+   "note": "弱基因无环境"
+  },
+  {
+   "name": "⑤ 三源目标价",
+   "tag": "pricing",
+   "output": "无法估值",
+   "note": "无锚"
+  },
+  {
+   "name": "⑥ 对账回填",
+   "tag": "verification",
+   "output": "首诊无回填",
+   "note": "下次诊断回填本次预判"
+  }
+ ],
+ "todo_list": [
+  "年报出亏验证",
+  "实质订单/注入公告跟踪",
+  "PB回落观察"
+ ],
+ "history": [
+  {
+   "date": "20261129",
+   "v0": -1,
+   "a_macd": 0,
+   "q_bias": 0,
+   "pred": "偏弱",
+   "actual": "--",
+   "hit": "待回填",
+   "error_type": "待回填",
+   "cell": "0_5"
+  }
+ ],
+ "prev_diagnose": null,
+ "timeline": [
+  {
+   "date": "20261028",
+   "type": "earnings",
+   "event": "三季报：亏716万同比+2.11%边际减亏未出亏",
+   "dims": {
+    "gene": null,
+    "state": "连亏",
+    "forecast": null,
+    "report": "未出亏"
+   }
+  },
+  {
+   "date": "20261129",
+   "type": "diagnose",
+   "event": "首诊：底部区未确认弱结构×偏弱→掉档（z0×g5）满弓周更批量首诊通道",
+   "dims": {
+    "gene": "模式9弱(40-45%)",
+    "state": "z=0·距低+14.4%·PB7.17",
+    "forecast": "偏弱",
+    "report": "弱基因drop不参与"
+   }
+  }
+ ]
+}

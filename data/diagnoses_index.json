@@ -464,6 +464,270 @@
    "last_zone": "底部区",
    "last_gene": "模式9游资情绪驱动型(主4/5)",
    "last_grade": "偏弱"
+  },
+  {
+   "code": "000409",
+   "name": "云鼎科技",
+   "last_date": "20261129",
+   "count": 1,
+   "dates": [
+    "20261129"
+   ],
+   "last_zone": "底部区(z=0)",
+   "last_gene": "模式5弱归属",
+   "last_grade": "观察档(watch)"
+  },
+  {
+   "code": "000919",
+   "name": "金陵药业",
+   "last_date": "20261129",
+   "count": 1,
+   "dates": [
+    "20261129"
+   ],
+   "last_zone": "底部区(z=0)",
+   "last_gene": "模式9弱（无明确主模式）",
+   "last_grade": "观察档(watch)"
+  },
+  {
+   "code": "000948",
+   "name": "南天信息",
+   "last_date": "20261129",
+   "count": 1,
+   "dates": [
+    "20261129"
+   ],
+   "last_zone": "底部区(z=0)",
+   "last_gene": "模式5弱归属",
+   "last_grade": "观察档(watch)"
+  },
+  {
+   "code": "002035",
+   "name": "华帝股份",
+   "last_date": "20261129",
+   "count": 1,
+   "dates": [
+    "20261129"
+   ],
+   "last_zone": "底部区(z=0)",
+   "last_gene": "模式4弱+模式9弱（无明确主模式）",
+   "last_grade": "观察档(watch)"
+  },
+  {
+   "code": "002063",
+   "name": "远光软件",
+   "last_date": "20261129",
+   "count": 1,
+   "dates": [
+    "20261129"
+   ],
+   "last_zone": "底部区(z=0)",
+   "last_gene": "模式5（约60-65%缺业绩拐点）",
+   "last_grade": "观察档(watch)"
+  },
+  {
+   "code": "002204",
+   "name": "大连重工",
+   "last_date": "20261129",
+   "count": 1,
+   "dates": [
+    "20261129"
+   ],
+   "last_zone": "底部区(z=0)",
+   "last_gene": "模式5景气共振型",
+   "last_grade": "观察档(watch)"
+  },
+  {
+   "code": "002441",
+   "name": "众业达",
+   "last_date": "20261129",
+   "count": 1,
+   "dates": [
+    "20261129"
+   ],
+   "last_zone": "底部区(z=0)",
+   "last_gene": "模式5景气共振型（5F边缘分销变体）",
+   "last_grade": "观察档(watch)"
+  },
+  {
+   "code": "002609",
+   "name": "捷顺科技",
+   "last_date": "20261129",
+   "count": 1,
+   "dates": [
+    "20261129"
+   ],
+   "last_zone": "底部区(z=0)",
+   "last_gene": "模式5弱归属",
+   "last_grade": "观察档(watch)"
+  },
+  {
+   "code": "002755",
+   "name": "奥赛康",
+   "last_date": "20261129",
+   "count": 1,
+   "dates": [
+    "20261129"
+   ],
+   "last_zone": "底部区(z=0)",
+   "last_gene": "模式3弱归属",
+   "last_grade": "观察档(watch)"
+  },
+  {
+   "code": "003008",
+   "name": "开普检测",
+   "last_date": "20261129",
+   "count": 1,
+   "dates": [
+    "20261129"
+   ],
+   "last_zone": "底部区(z=0)",
+   "last_gene": "模式5弱归属",
+   "last_grade": "观察档(watch)"
+  },
+  {
+   "code": "300022",
+   "name": "吉峰科技",
+   "last_date": "20261129",
+   "count": 1,
+   "dates": [
+    "20261129"
+   ],
+   "last_zone": "底部区(z=0)",
+   "last_gene": "模式9弱归属（约40-45%）",
+   "last_grade": "掉档(drop)"
+  },
+  {
+   "code": "300370",
+   "name": "安控科技",
+   "last_date": "20261129",
+   "count": 1,
+   "dates": [
+    "20261129"
+   ],
+   "last_zone": "底部区(z=0)",
+   "last_gene": "模式9反面教材型（约50-55%）",
+   "last_grade": "掉档(drop)"
+  },
+  {
+   "code": "301185",
+   "name": "鸥玛软件",
+   "last_date": "20261129",
+   "count": 1,
+   "dates": [
+    "20261129"
+   ],
+   "last_zone": "底部区(z=0)",
+   "last_gene": "模式5弱归属约40-45%",
+   "last_grade": "观察档(watch)"
+  },
+  {
+   "code": "600551",
+   "name": "时代出版",
+   "last_date": "20261129",
+   "count": 1,
+   "dates": [
+    "20261129"
+   ],
+   "last_zone": "底部区(z=0)",
+   "last_gene": "模式9弱脉冲画像（无明确主模式）",
+   "last_grade": "观察档(watch)"
+  },
+  {
+   "code": "600576",
+   "name": "祥源文旅",
+   "last_date": "20261129",
+   "count": 1,
+   "dates": [
+    "20261129"
+   ],
+   "last_zone": "底部区(z=0)",
+   "last_gene": "模式9游资情绪驱动型（避开特征组合）",
+   "last_grade": "掉档(drop)"
+  },
+  {
+   "code": "600609",
+   "name": "金杯汽车",
+   "last_date": "20261129",
+   "count": 1,
+   "dates": [
+    "20261129"
+   ],
+   "last_zone": "底部区(z=0)",
+   "last_gene": "模式8控股股东变更型",
+   "last_grade": "观察档(watch)"
+  },
+  {
+   "code": "600640",
+   "name": "国脉文化",
+   "last_date": "20261129",
+   "count": 1,
+   "dates": [
+    "20261129"
+   ],
+   "last_zone": "底部区(z=0)",
+   "last_gene": "模式9情绪型（3/5弱归属）+模式8待验证",
+   "last_grade": "观察档(watch)"
+  },
+  {
+   "code": "600681",
+   "name": "百川能源",
+   "last_date": "20261129",
+   "count": 1,
+   "dates": [
+    "20261129"
+   ],
+   "last_zone": "底部区(z=0)",
+   "last_gene": "模式7类债型",
+   "last_grade": "观察档(watch)"
+  },
+  {
+   "code": "603617",
+   "name": "君禾股份",
+   "last_date": "20261129",
+   "count": 1,
+   "dates": [
+    "20261129"
+   ],
+   "last_zone": "底部区(z=0)",
+   "last_gene": "模式3（约55-60%液冷泵未定型）",
+   "last_grade": "观察档(watch)"
+  },
+  {
+   "code": "603927",
+   "name": "中科软",
+   "last_date": "20261129",
+   "count": 1,
+   "dates": [
+    "20261129"
+   ],
+   "last_zone": "底部区(z=0)",
+   "last_gene": "模式5弱归属",
+   "last_grade": "观察档(watch)"
+  },
+  {
+   "code": "688083",
+   "name": "中望软件",
+   "last_date": "20261129",
+   "count": 1,
+   "dates": [
+    "20261129"
+   ],
+   "last_zone": "底部区(z=0)",
+   "last_gene": "模式5（约70-75%拐点前兆已现）",
+   "last_grade": "第一梯队(first)"
+  },
+  {
+   "code": "688638",
+   "name": "誉辰智能",
+   "last_date": "20261129",
+   "count": 1,
+   "dates": [
+    "20261129"
+   ],
+   "last_zone": "底部区(z=0)",
+   "last_gene": "模式9约50-55%+模式5次约45-50%",
+   "last_grade": "观察档(watch)"
   }
  ]
 }
