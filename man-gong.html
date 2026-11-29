@@ -460,7 +460,7 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
         });
 
     /* 诊断分层数据：失败静默跳过（诊断块不显示），不影响主数据 */
-    fetch('data/man_gong_diagnose.json', { cache: 'no-store' })
+    fetch('data/man_gong_diagnose.json?t=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { return r.ok ? r.json() : null; })
         .then(function (d) { diagData = d; tryRender(); })
         .catch(function () { /* 无诊断数据时静默 */ });
