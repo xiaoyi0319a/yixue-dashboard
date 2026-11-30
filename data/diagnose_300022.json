@@ -232,7 +232,10 @@
   "key_risk": "PB7.17×连亏：下行保护极弱的结构化风险",
   "tracking": "①年报出亏与否②实质订单/注入公告③PB回落"
  },
- "verification": null,
+ "verification": {
+  "hit": "❌",
+  "note": "批量回填：历史1次对账 ✅0/⚠️0/❌1"
+ },
  "view_gene": {
   "total_lit": 4,
   "total_partial": 0,
@@ -448,8 +451,8 @@
    "a_macd": 0,
    "q_bias": 0,
    "pred": "偏弱",
-   "actual": "--",
-   "hit": "待回填",
+   "actual": "2.75%(实际档)",
+   "hit": "❌",
    "error_type": "待回填",
    "cell": "0_5"
   }

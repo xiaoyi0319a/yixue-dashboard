@@ -232,7 +232,10 @@
   "key_risk": "AI基建资本开支β退潮：分销无独立α，业绩同步衰减",
   "tracking": "①年报数据中心占比②头部客户公告③AI资本开支数据"
  },
- "verification": null,
+ "verification": {
+  "hit": "❌",
+  "note": "批量回填：历史1次对账 ✅0/⚠️0/❌1"
+ },
  "view_gene": {
   "total_lit": 5,
   "total_partial": 1,
@@ -450,8 +453,8 @@
    "a_macd": 0,
    "q_bias": 0,
    "pred": "中性偏弱",
-   "actual": "--",
-   "hit": "待回填",
+   "actual": "1.63%(实际档)",
+   "hit": "❌",
    "error_type": "待回填",
    "cell": "0_4"
   }

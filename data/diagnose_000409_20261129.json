@@ -233,7 +233,10 @@
   "key_risk": "左侧追脉冲：新低次日涨停=最弱确认结构，题材退潮回落快",
   "tracking": "①7.29守卫②涨停次日确认③昇腾/AIDC订单公告"
  },
- "verification": null,
+ "verification": {
+  "hit": "❌",
+  "note": "批量回填：历史1次对账 ✅0/⚠️0/❌1"
+ },
  "view_gene": {
   "total_lit": 4,
   "total_partial": 2,
@@ -466,8 +469,8 @@
    "a_macd": 1,
    "q_bias": 0,
    "pred": "中性偏弱",
-   "actual": "--",
-   "hit": "待回填",
+   "actual": "9.98%(实际档)",
+   "hit": "❌",
    "error_type": "待回填",
    "cell": "0_4"
   }

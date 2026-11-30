@@ -232,7 +232,10 @@
   "key_risk": "预期证伪：沈阳汽车澄清无注入计划=高争民爆式急跌",
   "tracking": "①沈阳汽车集团公告（决定性）②年报扣非③脉冲持续性"
  },
- "verification": null,
+ "verification": {
+  "hit": "❌",
+  "note": "批量回填：历史1次对账 ✅0/⚠️0/❌1"
+ },
  "view_gene": {
   "total_lit": 5,
   "total_partial": 2,
@@ -454,8 +457,8 @@
    "a_macd": 1,
    "q_bias": 0,
    "pred": "中性偏弱",
-   "actual": "--",
-   "hit": "待回填",
+   "actual": "2.51%(实际档)",
+   "hit": "❌",
    "error_type": "待回填",
    "cell": "0_4"
   }

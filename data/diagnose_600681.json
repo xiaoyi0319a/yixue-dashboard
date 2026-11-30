@@ -232,7 +232,10 @@
   "key_risk": "冬季气价倒挂：Q4双位数下滑风险",
   "tracking": "①顺价政策公告②3.43粘合带收复③冬季气量数据"
  },
- "verification": null,
+ "verification": {
+  "hit": "⚠️",
+  "note": "批量回填：历史1次对账 ✅0/⚠️1/❌0"
+ },
  "view_gene": {
   "total_lit": 2,
   "total_partial": 1,
@@ -440,8 +443,8 @@
    "a_macd": 0,
    "q_bias": 0,
    "pred": "无方向",
-   "actual": "--",
-   "hit": "待回填",
+   "actual": "1.23%(实际档)",
+   "hit": "⚠️",
    "error_type": "待回填",
    "cell": "0_3"
   }

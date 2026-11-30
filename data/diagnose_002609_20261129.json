@@ -233,7 +233,10 @@
   "key_risk": "筹码冲突：基金减仓背景下的脉冲易被回吐",
   "tracking": "①6.53守卫②涨停次日确认③数据要素合同公告"
  },
- "verification": null,
+ "verification": {
+  "hit": "✅",
+  "note": "批量回填：历史1次对账 ✅1/⚠️0/❌0"
+ },
  "view_gene": {
   "total_lit": 5,
   "total_partial": 1,
@@ -460,8 +463,8 @@
    "a_macd": 1,
    "q_bias": 0,
    "pred": "中性偏弱",
-   "actual": "--",
-   "hit": "待回填",
+   "actual": "-1.38%(实际档)",
+   "hit": "✅",
    "error_type": "待回填",
    "cell": "0_4"
   }

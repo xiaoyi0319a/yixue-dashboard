@@ -233,7 +233,10 @@
   "key_risk": "催化剂空窗+基金减仓叠加：安全垫在利润下行期变薄",
   "tracking": "①管线公告（III期/NDA/获批）②基金持仓变动③Q4降幅收窄"
  },
- "verification": null,
+ "verification": {
+  "hit": "❌",
+  "note": "批量回填：历史1次对账 ✅0/⚠️0/❌1"
+ },
  "view_gene": {
   "total_lit": 3,
   "total_partial": 2,
@@ -450,8 +453,8 @@
    "a_macd": 0,
    "q_bias": 0,
    "pred": "偏弱",
-   "actual": "--",
-   "hit": "待回填",
+   "actual": "2.04%(实际档)",
+   "hit": "❌",
    "error_type": "待回填",
    "cell": "0_5"
   }

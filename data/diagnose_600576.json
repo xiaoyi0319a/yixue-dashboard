@@ -233,7 +233,10 @@
   "key_risk": "A杀启动：跌破4.36后模式9风险地图全适用（速度快无承接）",
   "tracking": "①4.36守卫②关注函/风险提示动态③概念接力断裂信号"
  },
- "verification": null,
+ "verification": {
+  "hit": "❌",
+  "note": "批量回填：历史1次对账 ✅0/⚠️0/❌1"
+ },
  "view_gene": {
   "total_lit": 4,
   "total_partial": 2,
@@ -445,8 +448,8 @@
    "a_macd": 0,
    "q_bias": 0,
    "pred": "偏弱",
-   "actual": "--",
-   "hit": "待回填",
+   "actual": "3.85%(实际档)",
+   "hit": "❌",
    "error_type": "待回填",
    "cell": "0_5"
   }

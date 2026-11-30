@@ -232,7 +232,10 @@
   "key_risk": "变量证伪：控股股东字段异常若为数据缺口，模式8故事归零+估值高位回落",
   "tracking": "①变更公告核实（人工）②AI实质订单③年报扣非"
  },
- "verification": null,
+ "verification": {
+  "hit": "❌",
+  "note": "批量回填：历史1次对账 ✅0/⚠️0/❌1"
+ },
  "view_gene": {
   "total_lit": 2,
   "total_partial": 2,
@@ -445,8 +448,8 @@
    "a_macd": 0,
    "q_bias": 0,
    "pred": "中性偏弱",
-   "actual": "--",
-   "hit": "待回填",
+   "actual": "1.86%(实际档)",
+   "hit": "❌",
    "error_type": "待回填",
    "cell": "0_4"
   }

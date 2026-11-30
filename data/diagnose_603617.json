@@ -232,7 +232,10 @@
   "key_risk": "增收不增利的质量恶化：应收存货快于营收+扣非归零",
   "tracking": "①液冷泵定型/订单公告②Q4扣非③汇率与营运资本"
  },
- "verification": null,
+ "verification": {
+  "hit": "❌",
+  "note": "批量回填：历史1次对账 ✅0/⚠️0/❌1"
+ },
  "view_gene": {
   "total_lit": 6,
   "total_partial": 1,
@@ -455,8 +458,8 @@
    "a_macd": 0,
    "q_bias": 0,
    "pred": "中性偏弱",
-   "actual": "--",
-   "hit": "待回填",
+   "actual": "1.63%(实际档)",
+   "hit": "❌",
    "error_type": "待回填",
    "cell": "0_4"
   }

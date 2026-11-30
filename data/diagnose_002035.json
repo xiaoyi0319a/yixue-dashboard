@@ -232,7 +232,10 @@
   "key_risk": "一日游A杀：单日1.8量比无持续性证据，跌破脉冲起点即证伪",
   "tracking": "①脉冲次日确认②年报Q4降幅③机器人标签澄清风险"
  },
- "verification": null,
+ "verification": {
+  "hit": "❌",
+  "note": "批量回填：历史1次对账 ✅0/⚠️0/❌1"
+ },
  "view_gene": {
   "total_lit": 4,
   "total_partial": 0,
@@ -445,8 +448,8 @@
    "a_macd": 1,
    "q_bias": 0,
    "pred": "中性偏弱",
-   "actual": "--",
-   "hit": "待回填",
+   "actual": "0.98%(实际档)",
+   "hit": "❌",
    "error_type": "待回填",
    "cell": "0_4"
   }

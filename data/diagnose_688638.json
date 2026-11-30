@@ -232,7 +232,10 @@
   "key_risk": "题材漂移：AI眼镜标签与主业无关，固态电池无中标公告则纯情绪",
   "tracking": "①年报单季扭亏②固态电池中标公告③锂电扩产数据"
  },
- "verification": null,
+ "verification": {
+  "hit": "❌",
+  "note": "批量回填：历史1次对账 ✅0/⚠️0/❌1"
+ },
  "view_gene": {
   "total_lit": 6,
   "total_partial": 1,
@@ -455,8 +458,8 @@
    "a_macd": 1,
    "q_bias": 0,
    "pred": "中性偏弱",
-   "actual": "--",
-   "hit": "待回填",
+   "actual": "3.56%(实际档)",
+   "hit": "❌",
    "error_type": "待回填",
    "cell": "0_4"
   }

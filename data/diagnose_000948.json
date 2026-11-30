@@ -232,7 +232,10 @@
   "key_risk": "低基数数学放大：+472%若Q4不延续即证伪，回落速度快",
   "tracking": "①MA20守卫+补量②Q4扣非延续性③数字货币/财税订单"
  },
- "verification": null,
+ "verification": {
+  "hit": "⚠️",
+  "note": "批量回填：历史1次对账 ✅0/⚠️1/❌0"
+ },
  "view_gene": {
   "total_lit": 4,
   "total_partial": 0,
@@ -455,8 +458,8 @@
    "a_macd": 1,
    "q_bias": 0,
    "pred": "中性偏强",
-   "actual": "--",
-   "hit": "待回填",
+   "actual": "2.55%(实际档)",
+   "hit": "⚠️",
    "error_type": "待回填",
    "cell": "0_2"
   }

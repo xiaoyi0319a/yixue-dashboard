@@ -232,7 +232,10 @@
   "key_risk": "估值透支：PE144×亏损现实，年报不扭亏则回归压力大",
   "tracking": "①年报Q4单季归母转正（决定性）②信创大单公告③信创预算节奏"
  },
- "verification": null,
+ "verification": {
+  "hit": "❌",
+  "note": "批量回填：历史1次对账 ✅0/⚠️0/❌1"
+ },
  "view_gene": {
   "total_lit": 6,
   "total_partial": 1,
@@ -454,8 +457,8 @@
    "a_macd": 1,
    "q_bias": 0,
    "pred": "无方向",
-   "actual": "--",
-   "hit": "待回填",
+   "actual": "2.64%(实际档)",
+   "hit": "❌",
    "error_type": "待回填",
    "cell": "0_3"
   }

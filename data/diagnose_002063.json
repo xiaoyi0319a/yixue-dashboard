@@ -232,7 +232,10 @@
   "key_risk": "拐点后移：年报仍负则模式5归属悬空，戴维斯双杀",
   "tracking": "①年报单季归母转正≥+15%②国网中标/政策公告③信创板块β"
  },
- "verification": null,
+ "verification": {
+  "hit": "❌",
+  "note": "批量回填：历史1次对账 ✅0/⚠️0/❌1"
+ },
  "view_gene": {
   "total_lit": 5,
   "total_partial": 1,
@@ -445,8 +448,8 @@
    "a_macd": 0,
    "q_bias": 0,
    "pred": "中性偏弱",
-   "actual": "--",
-   "hit": "待回填",
+   "actual": "0.60%(实际档)",
+   "hit": "❌",
    "error_type": "待回填",
    "cell": "0_4"
   }
