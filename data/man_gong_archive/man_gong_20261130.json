@@ -3,16 +3,16 @@
  "env": "非弱市（盘前日更）",
  "version": "满弓扫描V1.0-patch14",
  "clusters": {
-  "消费/食品/零售": 20,
+  "消费/食品/零售": 27,
   "机器人/人形机器人": 35,
   "电力/能源": 21,
   "创新药/医药": 12,
-  "金融参股/化债": 4,
+  "金融参股/化债": 6,
   "AI应用/传媒/语料": 15,
-  "算力/AIDC/信创": 19,
+  "算力/AIDC/信创": 20,
   "固态电池/锂电": 4,
-  "AI硬件/眼镜/端侧": 4,
-  "军工/商业航天/低空": 5,
+  "AI硬件/眼镜/端侧": 6,
+  "军工/商业航天/低空": 6,
   "光刻/半导体": 5,
   "旅游/酒店": 2
  },
@@ -29,7 +29,7 @@
    "volr": 0.3,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002204",
@@ -43,7 +43,7 @@
    "volr": 0.78,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "601952",
@@ -57,7 +57,7 @@
    "volr": 0.46,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600982",
@@ -71,7 +71,7 @@
    "volr": 0.45,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000037",
@@ -85,7 +85,7 @@
    "volr": 0.51,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000631",
@@ -99,7 +99,7 @@
    "volr": 0.97,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002035",
@@ -113,7 +113,7 @@
    "volr": 1.8,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600894",
@@ -141,7 +141,7 @@
    "volr": 0.82,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000998",
@@ -155,7 +155,7 @@
    "volr": 0.46,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600621",
@@ -169,7 +169,7 @@
    "volr": 0.69,
    "limit_up": 2,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000151",
@@ -183,7 +183,7 @@
    "volr": 0.8,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600551",
@@ -197,7 +197,7 @@
    "volr": 0.43,
    "limit_up": 3,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002441",
@@ -211,7 +211,7 @@
    "volr": 0.8,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600405",
@@ -225,7 +225,7 @@
    "volr": 1.4,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600643",
@@ -239,7 +239,7 @@
    "volr": 1.11,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600640",
@@ -253,7 +253,7 @@
    "volr": 0.71,
    "limit_up": 2,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600609",
@@ -267,7 +267,7 @@
    "volr": 1.23,
    "limit_up": 3,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002835",
@@ -281,7 +281,7 @@
    "volr": 0.68,
    "limit_up": 2,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603383",
@@ -295,7 +295,7 @@
    "volr": 0.78,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600071",
@@ -309,7 +309,7 @@
    "volr": 1.26,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603927",
@@ -323,7 +323,7 @@
    "volr": 1.12,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002609",
@@ -337,7 +337,7 @@
    "volr": 0.96,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600975",
@@ -351,7 +351,7 @@
    "volr": 0.9,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002587",
@@ -365,7 +365,7 @@
    "volr": 0.81,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000409",
@@ -379,7 +379,7 @@
    "volr": 1.03,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002755",
@@ -393,7 +393,7 @@
    "volr": 0.58,
    "limit_up": 2,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002103",
@@ -407,7 +407,7 @@
    "volr": 0.99,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600310",
@@ -421,7 +421,7 @@
    "volr": 0.52,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002406",
@@ -435,7 +435,7 @@
    "volr": 1.46,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600826",
@@ -449,7 +449,7 @@
    "volr": 0.87,
    "limit_up": 2,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002037",
@@ -477,7 +477,7 @@
    "volr": 1.24,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603297",
@@ -505,7 +505,7 @@
    "volr": 1.39,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000810",
@@ -519,7 +519,7 @@
    "volr": 1.17,
    "limit_up": 3,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000948",
@@ -533,7 +533,7 @@
    "volr": 0.82,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600576",
@@ -547,7 +547,7 @@
    "volr": 1.51,
    "limit_up": 2,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000829",
@@ -561,7 +561,7 @@
    "volr": 0.72,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002582",
@@ -575,7 +575,7 @@
    "volr": 1.11,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002483",
@@ -589,7 +589,7 @@
    "volr": 0.73,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002291",
@@ -603,7 +603,7 @@
    "volr": 1.14,
    "limit_up": 2,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603602",
@@ -617,7 +617,7 @@
    "volr": 1.19,
    "limit_up": 2,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000156",
@@ -631,7 +631,7 @@
    "volr": 1.37,
    "limit_up": 3,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000595",
@@ -645,7 +645,7 @@
    "volr": 1.53,
    "limit_up": 4,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600882",
@@ -659,7 +659,7 @@
    "volr": 1.23,
    "limit_up": 1,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600223",
@@ -673,7 +673,7 @@
    "volr": 4.12,
    "limit_up": 1,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600960",
@@ -701,7 +701,7 @@
    "volr": 1.0,
    "limit_up": 4,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002219",
@@ -715,7 +715,7 @@
    "volr": 1.31,
    "limit_up": 1,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603215",
@@ -743,7 +743,7 @@
    "volr": 1.25,
    "limit_up": 1,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600202",
@@ -757,7 +757,7 @@
    "volr": 1.35,
    "limit_up": 5,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "601177",
@@ -771,7 +771,7 @@
    "volr": 2.41,
    "limit_up": 1,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002387",
@@ -785,7 +785,7 @@
    "volr": 2.8,
    "limit_up": 1,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600628",
@@ -799,7 +799,7 @@
    "volr": 2.74,
    "limit_up": 1,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "601330",
@@ -813,7 +813,7 @@
    "volr": 0.7,
    "limit_up": 1,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002876",
@@ -827,7 +827,7 @@
    "volr": 1.24,
    "limit_up": 2,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002825",
@@ -841,7 +841,7 @@
    "volr": 1.31,
    "limit_up": 1,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002286",
@@ -855,7 +855,7 @@
    "volr": 0.72,
    "limit_up": 2,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603948",
@@ -869,7 +869,7 @@
    "volr": 3.92,
    "limit_up": 2,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000888",
@@ -883,7 +883,7 @@
    "volr": 1.62,
    "limit_up": 1,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600258",
@@ -897,7 +897,7 @@
    "volr": 0.95,
    "limit_up": 1,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000716",
@@ -911,7 +911,7 @@
    "volr": 0.58,
    "limit_up": 2,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603081",
@@ -925,7 +925,7 @@
    "volr": 1.36,
    "limit_up": 2,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603166",
@@ -939,7 +939,7 @@
    "volr": 3.15,
    "limit_up": 3,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600094",
@@ -953,7 +953,7 @@
    "volr": 0.91,
    "limit_up": 2,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002420",
@@ -981,7 +981,7 @@
    "volr": 7.01,
    "limit_up": 1,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603004",
@@ -1009,7 +1009,7 @@
    "volr": 1.09,
    "limit_up": 1,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "001283",
@@ -1023,7 +1023,7 @@
    "volr": 1.19,
    "limit_up": 3,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603206",
@@ -1051,7 +1051,7 @@
    "volr": 4.91,
    "limit_up": 1,
    "grade": "B平台候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002042",
@@ -1177,7 +1177,7 @@
    "volr": 1.33,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300181",
@@ -1219,7 +1219,7 @@
    "volr": 1.22,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000563",
@@ -1275,7 +1275,7 @@
    "volr": 1.33,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688526",
@@ -1303,7 +1303,7 @@
    "volr": 1.59,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002705",
@@ -1387,7 +1387,7 @@
    "volr": 1.27,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603617",
@@ -1401,7 +1401,7 @@
    "volr": 1.22,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300360",
@@ -1415,7 +1415,7 @@
    "volr": 1.43,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600106",
@@ -1443,7 +1443,7 @@
    "volr": 1.63,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300415",
@@ -1471,7 +1471,7 @@
    "volr": 1.23,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002139",
@@ -1485,7 +1485,7 @@
    "volr": 1.21,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000028",
@@ -1499,7 +1499,7 @@
    "volr": 1.26,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600834",
@@ -1541,7 +1541,7 @@
    "volr": 1.26,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300375",
@@ -1555,7 +1555,7 @@
    "volr": 1.3,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300370",
@@ -1569,7 +1569,7 @@
    "volr": 1.23,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600201",
@@ -1583,7 +1583,7 @@
    "volr": 1.26,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600257",
@@ -1611,7 +1611,7 @@
    "volr": 1.23,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600269",
@@ -1681,7 +1681,7 @@
    "volr": 1.27,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300654",
@@ -1723,7 +1723,7 @@
    "volr": 1.26,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600033",
@@ -1765,7 +1765,7 @@
    "volr": 1.28,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603915",
@@ -1793,7 +1793,7 @@
    "volr": 1.38,
    "limit_up": 0,
    "grade": "B平台候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002697",
@@ -1821,7 +1821,7 @@
    "volr": 1.44,
    "limit_up": 0,
    "grade": "B平台候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300310",
@@ -1863,7 +1863,7 @@
    "volr": 1.94,
    "limit_up": 0,
    "grade": "B平台候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301109",
@@ -1919,7 +1919,7 @@
    "volr": 2.42,
    "limit_up": 0,
    "grade": "B平台候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688443",
@@ -1961,7 +1961,7 @@
    "volr": 1.33,
    "limit_up": 0,
    "grade": "B平台候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603998",
@@ -1975,7 +1975,7 @@
    "volr": 1.33,
    "limit_up": 0,
    "grade": "B平台候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301331",
@@ -1989,7 +1989,7 @@
    "volr": 2.18,
    "limit_up": 0,
    "grade": "B平台候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002567",
@@ -2059,7 +2059,7 @@
    "volr": 1.33,
    "limit_up": 0,
    "grade": "B平台候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300467",
@@ -2073,7 +2073,7 @@
    "volr": 1.5,
    "limit_up": 0,
    "grade": "B平台候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300920",
@@ -2101,7 +2101,7 @@
    "volr": 1.3,
    "limit_up": 0,
    "grade": "B平台候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300770",
@@ -2115,7 +2115,7 @@
    "volr": 1.4,
    "limit_up": 0,
    "grade": "B平台候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "601028",
@@ -2129,7 +2129,7 @@
    "volr": 4.82,
    "limit_up": 0,
    "grade": "B平台候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300287",
@@ -2171,6 +2171,342 @@
    "volr": 1.88,
    "limit_up": 0,
    "grade": "B平台候选",
+   "is_new": false
+  },
+  {
+   "code": "002327",
+   "name": "富安娜",
+   "mcap": 43.1,
+   "last": 5.17,
+   "theme": "家纺+婴童+电商",
+   "dist_low": 3.2,
+   "dist_high": -34.7,
+   "ret20": -3.7,
+   "volr": 1.35,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
+  },
+  {
+   "code": "605377",
+   "name": "华旺科技",
+   "mcap": 39.9,
+   "last": 7.16,
+   "theme": "造纸印刷",
+   "dist_low": 3.5,
+   "dist_high": -31.6,
+   "ret20": -4.9,
+   "volr": 1.59,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
+  },
+  {
+   "code": "600662",
+   "name": "外服控股",
+   "mcap": 92.2,
+   "last": 4.04,
+   "theme": "人力资源+财税数字化+职业教育",
+   "dist_low": 4.9,
+   "dist_high": -41.3,
+   "ret20": -3.1,
+   "volr": 1.4,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
+  },
+  {
+   "code": "600125",
+   "name": "铁龙物流",
+   "mcap": 69.5,
+   "last": 5.32,
+   "theme": "铁路物流+冷链物流+中俄贸易",
+   "dist_low": 6.0,
+   "dist_high": -25.9,
+   "ret20": 3.7,
+   "volr": 1.21,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
+  },
+  {
+   "code": "002191",
+   "name": "劲嘉股份",
+   "mcap": 42.0,
+   "last": 2.97,
+   "theme": "电子烟+包装材料+新消费",
+   "dist_low": 6.1,
+   "dist_high": -37.6,
+   "ret20": -4.2,
+   "volr": 1.27,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
+  },
+  {
+   "code": "600128",
+   "name": "苏豪弘业",
+   "mcap": 18.7,
+   "last": 7.42,
+   "theme": "创投+参股期货+跨境电商",
+   "dist_low": 6.3,
+   "dist_high": -43.4,
+   "ret20": -2.2,
+   "volr": 1.78,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
+  },
+  {
+   "code": "000404",
+   "name": "长虹华意",
+   "mcap": 43.3,
+   "last": 6.22,
+   "theme": "家电+智能家居+汽车热管理",
+   "dist_low": 6.5,
+   "dist_high": -37.9,
+   "ret20": 0.6,
+   "volr": 1.33,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
+  },
+  {
+   "code": "300218",
+   "name": "安利股份",
+   "mcap": 25.4,
+   "last": 11.72,
+   "theme": "消费电子+苹果小米华为链",
+   "dist_low": 7.2,
+   "dist_high": -35.4,
+   "ret20": -3.3,
+   "volr": 1.39,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
+  },
+  {
+   "code": "001338",
+   "name": "永顺泰",
+   "mcap": 40.0,
+   "last": 7.98,
+   "theme": "啤酒+央国企",
+   "dist_low": 7.8,
+   "dist_high": -44.5,
+   "ret20": 0.4,
+   "volr": 1.32,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
+  },
+  {
+   "code": "601002",
+   "name": "晋亿实业",
+   "mcap": 42.1,
+   "last": 4.38,
+   "theme": "高铁+铁路基建+一带一路",
+   "dist_low": 9.8,
+   "dist_high": -35.7,
+   "ret20": -4.2,
+   "volr": 1.21,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
+  },
+  {
+   "code": "600751",
+   "name": "海航科技",
+   "mcap": 77.4,
+   "last": 2.67,
+   "theme": "供应链+航运物流+天津自贸",
+   "dist_low": 9.9,
+   "dist_high": -44.9,
+   "ret20": -0.7,
+   "volr": 1.53,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
+  },
+  {
+   "code": "600579",
+   "name": "中化装备",
+   "mcap": 42.7,
+   "last": 6.2,
+   "theme": "化工装备+工业母机+3D打印",
+   "dist_low": 10.1,
+   "dist_high": -36.1,
+   "ret20": -2.8,
+   "volr": 1.36,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
+  },
+  {
+   "code": "601968",
+   "name": "宝钢包装",
+   "mcap": 53.5,
+   "last": 4.19,
+   "theme": "包装材料+央国企",
+   "dist_low": 10.3,
+   "dist_high": -35.2,
+   "ret20": 4.5,
+   "volr": 1.7,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
+  },
+  {
+   "code": "603515",
+   "name": "欧普照明",
+   "mcap": 117.8,
+   "last": 15.87,
+   "theme": "LED照明+智能家居+智慧城市",
+   "dist_low": 10.3,
+   "dist_high": -27.3,
+   "ret20": 8.6,
+   "volr": 3.53,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
+  },
+  {
+   "code": "300320",
+   "name": "海达股份",
+   "mcap": 43.1,
+   "last": 7.17,
+   "theme": "光伏+新能源车+大飞机+高铁",
+   "dist_low": 10.6,
+   "dist_high": -40.0,
+   "ret20": -2.6,
+   "volr": 2.17,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
+  },
+  {
+   "code": "300441",
+   "name": "鲍斯股份",
+   "mcap": 40.3,
+   "last": 6.26,
+   "theme": "压缩机+燃料电池+光伏",
+   "dist_low": 10.8,
+   "dist_high": -25.9,
+   "ret20": -3.5,
+   "volr": 1.27,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
+  },
+  {
+   "code": "603187",
+   "name": "海容冷链",
+   "mcap": 40.3,
+   "last": 10.43,
+   "theme": "冷链物流+物联网",
+   "dist_low": 11.1,
+   "dist_high": -39.6,
+   "ret20": 6.9,
+   "volr": 1.8,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
+  },
+  {
+   "code": "300894",
+   "name": "火星人",
+   "mcap": 35.2,
+   "last": 8.69,
+   "theme": "厨电+网红经济+智能家居",
+   "dist_low": 11.8,
+   "dist_high": -33.9,
+   "ret20": -0.1,
+   "volr": 1.24,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
+  },
+  {
+   "code": "600807",
+   "name": "济高发展",
+   "mcap": 19.6,
+   "last": 2.21,
+   "theme": "医疗器械+园区开发",
+   "dist_low": 12.2,
+   "dist_high": -42.7,
+   "ret20": -3.5,
+   "volr": 1.56,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
+  },
+  {
+   "code": "002845",
+   "name": "同兴达",
+   "mcap": 37.9,
+   "last": 11.58,
+   "theme": "消费电子+OLED+先进封装+AI手机+机器人",
+   "dist_low": 13.2,
+   "dist_high": -33.8,
+   "ret20": 6.5,
+   "volr": 2.39,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
+  },
+  {
+   "code": "300527",
+   "name": "中船应急",
+   "mcap": 64.8,
+   "last": 6.37,
+   "theme": "军工+应急装备+核电+军民融合",
+   "dist_low": 13.3,
+   "dist_high": -31.2,
+   "ret20": -2.2,
+   "volr": 1.23,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
+  },
+  {
+   "code": "603848",
+   "name": "好太太",
+   "mcap": 49.7,
+   "last": 12.34,
+   "theme": "智能家居+电商",
+   "dist_low": 13.4,
+   "dist_high": -42.3,
+   "ret20": 4.6,
+   "volr": 2.16,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
+  },
+  {
+   "code": "000419",
+   "name": "通程控股",
+   "mcap": 25.9,
+   "last": 4.76,
+   "theme": "零售+新零售+参股银行",
+   "dist_low": 14.7,
+   "dist_high": -32.5,
+   "ret20": 1.1,
+   "volr": 1.41,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
+  },
+  {
+   "code": "688058",
+   "name": "宝兰德",
+   "mcap": 14.6,
+   "last": 19.22,
+   "theme": "信创+华为欧拉+AI应用+云计算",
+   "dist_low": 15.1,
+   "dist_high": -44.1,
+   "ret20": -4.6,
+   "volr": 1.21,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
    "is_new": true
   }
  ],
@@ -2187,7 +2523,7 @@
    "volr": 0.78,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002035",
@@ -2201,7 +2537,7 @@
    "volr": 1.8,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600894",
@@ -2229,7 +2565,7 @@
    "volr": 0.82,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600551",
@@ -2243,7 +2579,7 @@
    "volr": 0.43,
    "limit_up": 3,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002441",
@@ -2257,7 +2593,7 @@
    "volr": 0.8,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600640",
@@ -2271,7 +2607,7 @@
    "volr": 0.71,
    "limit_up": 2,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600609",
@@ -2285,7 +2621,7 @@
    "volr": 1.23,
    "limit_up": 3,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603383",
@@ -2299,7 +2635,7 @@
    "volr": 0.78,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603927",
@@ -2313,7 +2649,7 @@
    "volr": 1.12,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002609",
@@ -2327,7 +2663,7 @@
    "volr": 0.96,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002587",
@@ -2341,7 +2677,7 @@
    "volr": 0.81,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000409",
@@ -2355,7 +2691,7 @@
    "volr": 1.03,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002755",
@@ -2369,7 +2705,7 @@
    "volr": 0.58,
    "limit_up": 2,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603297",
@@ -2397,7 +2733,7 @@
    "volr": 1.17,
    "limit_up": 3,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000948",
@@ -2411,7 +2747,7 @@
    "volr": 0.82,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600576",
@@ -2425,7 +2761,7 @@
    "volr": 1.51,
    "limit_up": 2,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002291",
@@ -2439,7 +2775,7 @@
    "volr": 1.14,
    "limit_up": 2,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600211",
@@ -2481,7 +2817,7 @@
    "volr": 1.33,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300181",
@@ -2537,7 +2873,7 @@
    "volr": 1.33,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "003008",
@@ -2551,7 +2887,7 @@
    "volr": 1.59,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002705",
@@ -2593,7 +2929,7 @@
    "volr": 1.27,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603617",
@@ -2607,7 +2943,7 @@
    "volr": 1.22,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300415",
@@ -2635,7 +2971,7 @@
    "volr": 1.21,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300022",
@@ -2649,7 +2985,7 @@
    "volr": 1.26,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300370",
@@ -2663,7 +2999,7 @@
    "volr": 1.23,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002892",
@@ -2705,7 +3041,7 @@
    "volr": 1.27,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300654",
@@ -2733,7 +3069,7 @@
    "volr": 1.26,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000837",
@@ -2761,7 +3097,7 @@
    "volr": 1.28,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603915",
@@ -2776,6 +3112,20 @@
    "limit_up": 0,
    "grade": "A底部候选",
    "is_new": false
+  },
+  {
+   "code": "002845",
+   "name": "同兴达",
+   "mcap": 37.9,
+   "last": 11.58,
+   "theme": "消费电子+OLED+先进封装+AI手机+机器人",
+   "dist_low": 13.2,
+   "dist_high": -33.8,
+   "ret20": 6.5,
+   "volr": 2.39,
+   "limit_up": 0,
+   "grade": "A底部候选·点火",
+   "is_new": true
   }
  ],
  "mid_count": 103,
@@ -2791,7 +3141,7 @@
    "dist_high": -34.7,
    "volr": 1.35,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -2804,7 +3154,7 @@
    "dist_high": -31.6,
    "volr": 1.59,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -2817,7 +3167,7 @@
    "dist_high": -41.3,
    "volr": 1.4,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -2830,7 +3180,7 @@
    "dist_high": -25.9,
    "volr": 1.21,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -2843,7 +3193,7 @@
    "dist_high": -37.6,
    "volr": 1.27,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -2856,7 +3206,7 @@
    "dist_high": -43.4,
    "volr": 1.78,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -2869,7 +3219,7 @@
    "dist_high": -37.9,
    "volr": 1.33,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -2882,7 +3232,7 @@
    "dist_high": -35.4,
    "volr": 1.39,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -2895,7 +3245,7 @@
    "dist_high": -44.5,
    "volr": 1.32,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -2908,7 +3258,7 @@
    "dist_high": -35.7,
    "volr": 1.21,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -2921,7 +3271,7 @@
    "dist_high": -44.9,
    "volr": 1.53,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -2934,7 +3284,7 @@
    "dist_high": -36.1,
    "volr": 1.36,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -2947,7 +3297,7 @@
    "dist_high": -35.2,
    "volr": 1.7,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -2960,7 +3310,7 @@
    "dist_high": -27.3,
    "volr": 3.53,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -2973,7 +3323,7 @@
    "dist_high": -40.0,
    "volr": 2.17,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -2986,7 +3336,7 @@
    "dist_high": -25.9,
    "volr": 1.27,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -2999,7 +3349,7 @@
    "dist_high": -39.6,
    "volr": 1.8,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -3012,7 +3362,7 @@
    "dist_high": -33.9,
    "volr": 1.24,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -3025,7 +3375,7 @@
    "dist_high": -42.7,
    "volr": 1.56,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -3038,7 +3388,7 @@
    "dist_high": -30.8,
    "volr": 1.42,
    "limit_up": 0,
-   "grade": "",
+   "grade": "未入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -3051,7 +3401,7 @@
    "dist_high": -33.8,
    "volr": 2.39,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -3064,7 +3414,7 @@
    "dist_high": -31.2,
    "volr": 1.23,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -3077,7 +3427,7 @@
    "dist_high": -42.3,
    "volr": 2.16,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -3090,7 +3440,7 @@
    "dist_high": -33.4,
    "volr": 1.74,
    "limit_up": 0,
-   "grade": "",
+   "grade": "未入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -3103,7 +3453,7 @@
    "dist_high": -42.2,
    "volr": 2.27,
    "limit_up": 0,
-   "grade": "",
+   "grade": "未入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -3116,7 +3466,7 @@
    "dist_high": -32.5,
    "volr": 1.41,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -3129,7 +3479,7 @@
    "dist_high": -43.0,
    "volr": 1.74,
    "limit_up": 0,
-   "grade": "",
+   "grade": "未入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -3142,7 +3492,7 @@
    "dist_high": -43.7,
    "volr": 1.49,
    "limit_up": 0,
-   "grade": "",
+   "grade": "未入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -3155,7 +3505,7 @@
    "dist_high": -44.1,
    "volr": 1.21,
    "limit_up": 0,
-   "grade": "",
+   "grade": "入池",
    "theme": "待贴标",
    "is_new": true
   },
@@ -3168,7 +3518,7 @@
    "dist_high": -36.0,
    "volr": 3.43,
    "limit_up": 0,
-   "grade": "",
+   "grade": "未入池",
    "theme": "待贴标",
    "is_new": true
   },
