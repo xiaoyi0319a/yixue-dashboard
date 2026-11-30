@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T06:52:00+08:00",
+  "A": "pipeline_shadow_20261130.json",
+  "B": "pipeline_20261130.json",
+  "summary": {
+    "total_fields": 564,
+    "same": 555,
+    "only_in_A": 8,
+    "only_in_B": 0,
+    "value_diff": 1
+  },
+  "only_in_A": [
+    {"path": "fusion.v0_grade", "A": 3},
+    {"path": "macd.grade_label_map.1", "A": "略偏多"},
+    {"path": "macd.grade_label_map.2", "A": "中多"},
+    {"path": "macd.grade_label_map.3", "A": "偏多"},
+    {"path": "macd.grade_label_map.4", "A": "极强"},
+    {"path": "qimen.layer_coef.力量", "A": 1.0},
+    {"path": "qimen.layer_coef.核心", "A": 1.5},
+    {"path": "qimen.layer_coef.衍生", "A": 0.5}
+  ],
+  "only_in_B": [],
+  "value_diff": [
+    {
+      "path": "output.full_judgment",
+      "A": "近三天盘面先砸后拉，周五一根长阳拔起来。空方的劲松到底了，柱子收成一丁点，拐头也出来了，今天 slightest 一涨就",
+      "B": "先砸后拉三天，周五一根长阳拔起来。空方的劲松到底，柱子收成一丁点，今天一涨就是翻段窗口。外盘送顺风纳指涨俩点多，国常会再"
+    }
+  ],
+  "note": "仅A有的8项均为组装器内嵌常量（grade_label_map/layer_coef/v0_grade），直写版未冗余写入，属结构性差异非格式漂移；唯一值差异为 full_judgment 文本表述不同（语义相近），直写版为权威口径。"
+}
