@@ -670,7 +670,7 @@ slots: {
     ${d.generated&&String(d.generated).indexOf('V4.0重算')>=0?`<div style="background:rgba(63,185,80,.08);border:1px solid rgba(63,185,80,.4);color:#3fb950;font-size:11px;padding:6px 10px;border-radius:6px;margin-bottom:8px">✅ 本节四时段已按V4.0重推（底色=偏弱·9.4规则重跑：伏吟日中性化+空亡逢值引动修正）——旧档存档于预测报告MD</div>`:''}
     <p class="note" style="margin:2px 0 6px;font-size:11px;color:#8b949e">示意=5锚点·强弱档水位（V3.0·11-17拍板）：点位=该时辰全天相对强弱水平（0.5×定级档·同档同高·不累加）；P0=开盘情景缺口档（低开-1/平开0/高开+1）；P4=全天定级落点；段内怎么动归引动/振幅/判语</p>
     ${modeTag}
-    ${slotsSVG(d.four_slots,520,190,d.actual_curve,slotCtx(d))}
+    ${slotsSVG(d.four_slots,520,190,(d.actual_curve&&d.actual_curve.date===d.date?d.actual_curve:null),slotCtx(d))}
     </div>
     <div class="detail-section"><h4>时段依据</h4>
     <table>
@@ -728,7 +728,7 @@ function renderPipeline(d){
     {key:'output',active:true,html:`
       <span class="k">v_final = </span><span class="v ${d.fusion.v_final>0?'pos':d.fusion.v_final<0?'neg':'zero'}">${d.fusion.v_final>0?'+':''}${d.fusion.v_final}</span>${(()=>{const nf=d.nine_fields&&typeof d.nine_fields.final_grade==='number'?d.nine_fields.final_grade:null;const cl=d.fusion.combo_lookup||'';if(nf!==null&&nf!==d.fusion.v_final&&/压|升档|调整/.test(cl))return ` <span class="k" style="color:#d29922">→ ${nf>0?'+':''}${nf} 生效</span>`;return '';})()} <span class="k">→ 表4-A →</span> <span class="v ${d.fusion.v_final<0?'neg':'pos'}" style="font-size:14px">${d.fusion.final_grade}</span>${d.nine_fields&&d.nine_fields.weak_base_dir?`<br><span class="k" style="color:#d29922">-W底座方向记账</span> <span class="v">${d.nine_fields.weak_base_dir<0?'偏空':d.nine_fields.weak_base_dir>0?'偏多':'中性'}（弱底座·低置信·修正层剥离）</span>`:''}<br>
       <span class="path-label">路径：${d.path}</span>${d.shape?`<br><span class="k">${d.shape.close_label||d.shape.three_value_label||'—'}</span> ｜ <span class="k">形态</span> <span class="v">${d.shape.pattern||'—'}</span> ｜ <span class="k">实体</span> <span class="v">${d.shape.body_grade||'—'}</span> ｜ <span class="k">振幅</span> <span class="v">${fmtAmpGrade(d.shape.amplitude_grade,(d.volatility&&d.volatility.range)||'')}</span>`:''}`},
-    ...(d.four_slots?[{key:'slots',active:true,html:slotsSVG(d.four_slots,340,105,d.actual_curve,slotCtx(d))}]:[])
+    ...(d.four_slots?[{key:'slots',active:true,html:slotsSVG(d.four_slots,340,105,(d.actual_curve&&d.actual_curve.date===d.date?d.actual_curve:null),slotCtx(d))}]:[])
   ];
 
   const names={macd:'MACD 数据',v0:'MACD矩阵底座',qimen:'奇门层',fusion:'叉积融合',adjust:'微调修正（b）',output:'定级输出',slots:'⏰ 四时段'};
