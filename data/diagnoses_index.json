@@ -731,6 +731,18 @@
    "last_zone": "底部区(z=0)",
    "last_gene": "模式9约50-55%+模式5次约45-50%",
    "last_grade": "观察档(watch)"
+  },
+  {
+   "code": "603338",
+   "name": "浙江鼎力",
+   "last_date": "20261201",
+   "count": 1,
+   "dates": [
+    "20261201"
+   ],
+   "last_zone": "横盘整理",
+   "last_gene": "模式5景气共振型(4/5)",
+   "last_grade": "无方向"
   }
  ]
 }
