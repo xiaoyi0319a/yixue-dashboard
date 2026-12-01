@@ -44,6 +44,10 @@ def main():
             v = shape.get(k)
             if v and "%" not in str(v):
                 print(f"  ⚠️ warn: shape.{k}（{label}）缺幅度标注（patch46红线）: {v}")
+        # ⭐12-02 warn（patch12/C-031）：actual_curve门控键检查——非null必带date，缺=前端宁缺毋假不画线
+        ac = data.get("actual_curve")
+        if ac and not ac.get("date"):
+            print(f"  ⚠️ warn: actual_curve缺date门控键（前端按date===d.date门控，缺=不画实际线）: note={str(ac.get('note',''))[:40]}")
         sys.exit(0)
 
     # 错误分组报告
