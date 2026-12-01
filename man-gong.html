@@ -125,6 +125,8 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
 
 /* 图例 */
 .legend { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 12px; font-size: .78em; color: var(--text-dim); }
+.glory-empty { padding: 28px 16px; text-align: center; color: var(--text-dim); font-family: var(--serif); letter-spacing: .12em; border: 1px dashed rgba(232,196,106,.35); border-radius: 12px; margin-top: 10px; }
+.glory-box td.pos { color: #e8c46a; font-weight: 600; }
 .legend span { display: inline-flex; align-items: center; gap: 6px; }
 .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; }
 
@@ -387,53 +389,45 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
             if (diag.note) html += '<div class="diag-note">' + diag.note + '</div>';
         }
 
-        /* ---- 主体表格 ---- */
-        var rows = d.strong || [];
-        html += '<div class="kicker">强信号名单<span class="cnt">' + rows.length + ' 只 · A档在前B档在后</span></div>';
-        if (rows.length) {
-            html += '<div class="table-wrap"><table><thead><tr>' +
-                '<th class="l">代码</th><th class="l">名称</th><th class="l">题材</th>' +
-                '<th>市值(亿)</th><th>现价</th><th>距低点%</th><th>回撤%</th>' +
-                '<th>20日%</th><th>量比</th><th>涨停数</th><th class="l">档位</th>' +
-                '</tr></thead><tbody>';
-            rows.forEach(function (s) {
-                var isA = (s.grade || '').charAt(0) === 'A';
-                var volrCls = s.volr < 0.83 ? 'volr-low' : (s.volr > 1.2 ? 'volr-high' : '');
-                var hotTheme = s.limit_up >= 2;
-                html += '<tr>' +
-                    '<td class="l"><a class="code-link" href="stock.html">' + s.code + '</a></td>' +
-                    '<td class="l name-cell">' + s.name + (s.is_new ? '<span class="new-badge">新</span>' : '') + '</td>' +
-                    '<td class="l theme-cell' + (hotTheme ? ' hot' : '') + '">' + s.theme + '</td>' +
-                    '<td>' + fmt(s.mcap) + '</td>' +
-                    '<td>' + fmt(s.last, 2) + '</td>' +
-                    '<td class="' + cls(s.dist_low) + '">' + fmt(s.dist_low) + '</td>' +
-                    '<td class="' + cls(s.dist_high) + '">' + fmt(s.dist_high) + '</td>' +
-                    '<td class="' + cls(s.ret20) + '">' + fmt(s.ret20) + '</td>' +
-                    '<td class="' + volrCls + '">' + fmt(s.volr, 2) + '</td>' +
-                    '<td><span class="lu-badge' + (hotTheme ? ' hot' : '') + '">' + s.limit_up + '</span></td>' +
-                    '<td class="l"><span class="grade ' + (isA ? 'grade-a' : 'grade-b') + '">' + s.grade + '</span></td>' +
-                    '</tr>';
-            });
-            html += '</tbody></table></div>';
-            html += '<div class="legend">' +
-                '<span style="flex-basis:100%;color:#c9c4b0;font-family:var(--serif);letter-spacing:.06em">' +
-                '🏹 A底部候选＝距年内低点&lt;15%的刚抬头位置（80样本A类：启动→翻倍耗时中位约17个交易日，慢但天花板最高）· ' +
-                'B平台候选＝距低点15~40%的平台蓄势位（B类耗时中位约14天）＝翻倍速度统计，非启动时间预测</span>' +
-                '<span><i style="background:#7ed491"></i>量比&lt;0.83 缩量偏多</span>' +
-                '<span><i style="background:#f0a35c"></i>量比&gt;1.2 放量试盘</span>' +
-                '<span><i style="background:#ffd98a"></i>涨停数≥2 题材高亮</span>' +
-                '<span><i style="background:#c84637"></i>新=当日有变动（新入档/升降档）</span>' +
-                '</div>';
-        }
+        /* ---- 强信号名单区块已下线（2026-12-01老师09:01拍板"满弓看板没必要再显示强信号名单"——数据层strong[]照常产出供内部/归因使用,仅前端不渲染名单） ---- */
 
         /* ---- 汇总卡 ---- */
         html += '<div class="summary">' +
-            '<div class="sum-card gold"><div class="n">' + rows.length + '</div><div class="t">强信号</div></div>' +
+            '<div class="sum-card gold"><div class="n">' + (d.strong || []).length + '</div><div class="t">强信号</div></div>' +
             '<div class="sum-card cyan"><div class="n">' + (d.mid_count || 0) + '</div><div class="t">中信号</div></div>' +
             '<div class="sum-card dim"><div class="n">' + (d.weak_count || 0) + '</div><div class="t">弱信号</div></div>' +
             '</div>';
 
+        /* ---- 荣耀榜（2026-12-01老师09:01拍板：从精选层跑出来的翻倍票挂页面最下方） ---- */
+        html += '<div id="glory-box"></div>';
+
         box.innerHTML = html;
+        renderGlory();
+    }
+
+    var gloryData = null;
+    function renderGlory() {
+        var gb = document.getElementById('glory-box');
+        if (!gb) return;
+        var g = gloryData || { items: [] };
+        var h = '<div class="kicker">荣耀榜<span class="cnt">从精选层跑出来的翻倍票 · 由火源任务确认写入</span></div>';
+        if (g.items && g.items.length) {
+            h += '<div class="table-wrap"><table><thead><tr>' +
+                '<th class="l">代码</th><th class="l">名称</th><th>精选层入选</th><th>点火日</th><th>翻倍确认</th><th>最高涨幅</th><th class="l">题材</th><th class="l">一句话</th>' +
+                '</tr></thead><tbody>';
+            g.items.forEach(function (it) {
+                h += '<tr><td class="l">' + it.code + '</td><td class="l name-cell">' + it.name + '</td>' +
+                    '<td>' + (it.entry_date || '-') + '</td><td>' + (it.fire_date || '-') + '</td>' +
+                    '<td>' + (it.double_date || '-') + '</td>' +
+                    '<td class="pos">' + (it.gain_pct != null ? '+' + it.gain_pct + '%' : '-') + '</td>' +
+                    '<td class="l theme-cell">' + (it.theme || '') + '</td><td class="l">' + (it.note || '') + '</td></tr>';
+            });
+            h += '</tbody></table></div>';
+        } else {
+            h += '<div class="glory-empty">🏹 虚位以待——等待第一位从精选层翻倍的选手</div>';
+        }
+        if (g.note) h += '<div class="legend"><span style="flex-basis:100%">' + g.note + '</span></div>';
+        gb.innerHTML = h;
     }
 
     var mainData = null, diagData = null;
@@ -458,6 +452,12 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
         .catch(function (e) {
             emptyState('本周扫描未产生数据', String(e && e.message || e));
         });
+
+    /* 荣耀榜数据：失败静默跳过 */
+    fetch('data/man_gong_glory.json?t=' + Date.now(), { cache: 'no-store' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (d) { gloryData = d; tryRender(); })
+        .catch(function () { /* 无荣耀数据时静默 */ });
 
     /* 诊断分层数据：失败静默跳过（诊断块不显示），不影响主数据 */
     fetch('data/man_gong_diagnose.json?t=' + Date.now(), { cache: 'no-store' })
