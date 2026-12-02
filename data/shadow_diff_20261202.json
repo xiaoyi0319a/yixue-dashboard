@@ -1,0 +1,11 @@
+对账结果：454/462 字段一致 ｜ 仅A有 8 ｜ 仅B有 0 ｜ 值不同 0
+
+--- 仅A有 ---
+  A: fusion.v0_grade = 1
+  A: macd.grade_label_map.1 = 略偏多
+  A: macd.grade_label_map.2 = 中多
+  A: macd.grade_label_map.3 = 偏多
+  A: macd.grade_label_map.4 = 极强
+  A: qimen.layer_coef.力量 = 1.0
+  A: qimen.layer_coef.核心 = 1.5
+  A: qimen.layer_coef.衍生 = 0.5
