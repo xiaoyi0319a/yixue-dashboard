@@ -25,7 +25,7 @@ canvas{max-height:260px}
 </head>
 <body>
 <h1>交易心电图</h1>
-<div class="sub">2026-07-23 ~ 10-30 ｜ 129笔已平仓 ｜ 每月底更新</div>
+<div class="sub">2026-07-23 ~ 11-30 ｜ 230笔 ｜ 每月底更新 ｜ 2026-11月：101笔/20标的/已实现-62,578 → 报告_2026-11.md</div>
 
 <div class="cards">
   <div class="stat"><div class="n neg" id="c-total">--</div><div class="l">已实现盈亏</div></div>
@@ -51,7 +51,7 @@ canvas{max-height:260px}
 
 <script>
 function loadAudit(retries){
-fetch('data/audit_20261030.json?t='+Date.now()).then(r=>{if(!r.ok)throw new Error('HTTP'+r.status);return r.json()}).then(D=>{
+fetch('data/audit_20261202.json?t='+Date.now()).then(r=>{if(!r.ok)throw new Error('HTTP'+r.status);return r.json()}).then(D=>{
 document.getElementById('c-total').textContent=(D.total/10000).toFixed(1)+'万';
 document.getElementById('c-wr').textContent=D.win_rate+'%';
 document.getElementById('c-win30').textContent='+'+D.win30.toLocaleString();
