@@ -35,10 +35,9 @@ canvas{max-height:260px}
   <div class="stat"><div class="n neg" id="c-loss30">--</div><div class="l">16-30天死扛均亏</div></div>
 </div>
 
-<div class="rule"><b>三条铁律（审计产物）</b><br>① 一口回到5万（盲目加的40%退回去）<br>② 月交易≤15笔（9月55笔=每天2.5笔，失控）<br>③ DIF&lt;-50深水区，底分型信号不执行（接飞刀信号）</div>
+<div class="rule"><b>交易铁律（2026-12更新版·每条带血账）</b><br>① 一口5万——超口的诺禾6.9万口=本月最大单笔-23,743<br>② 月交易≤15只标的——11月20只，仍超；华策单票47笔做T=利润碎末<br>③ DIF&lt;-50深水区，底分型信号不执行（接飞刀信号）<br>④ 脉冲后5个交易日内禁买——11-05诺禾+11.6%脉冲，第6天接力仍-11%<br>⑤ 单笔亏&gt;1万的票重进前写一页纸——微芯-32,717后重进7万浮亏中<br>⑥ 止盈目标&lt;止损空间×2的交易不做——11月盈亏比1:2，赚的碎亏的整</div>
 
-<div class="chart-box"><h3>⓪ 行为纠正跟踪 —— 改进动作执行状态</h3><div id="actions"></div>
-<div class="note">每月动作带【执行检查+结果检查】双检查点（飞轮铁律）。✅已验证 🆕当月生效 ⚠️部分执行 ⏳待确认——这就是你要看的<b>交易行为纠正的变化</b>，每月2日随报告更新。</div></div>
+<div class="rule" style="border-left:3px solid #3fb950;background:#3fb95012"><b>12月交易建议（首份心电图产物）</b><br>Ⓐ 微芯的7万先补一页纸：当时为什么亏/这次什么变了/止损写在哪——没写不动<br>Ⓑ 月内新开票≤15只，每口5万；脉冲票（单日&gt;8%）5日内只看不买<br>Ⓒ 动手前算盈亏比：止盈到不了止损2倍空间的，宁可错过<br>Ⓓ 不做日内T——趋势票拿波段，调整靠止损不靠做T</div>
 
 <div class="chart-box"><h3>① 净值曲线 —— 连亏的坡度一眼可见</h3><canvas id="eq"></canvas>
 <div class="note">9月的下坡 = 频率55笔×胜率25.5%。坡度最陡处就是你自审的"仓位没降+脑子发热"叠加区。</div></div>
@@ -59,12 +58,6 @@ document.getElementById('c-total').textContent=(D.total/10000).toFixed(1)+'万';
 document.getElementById('c-wr').textContent=D.win_rate+'%';
 document.getElementById('c-win30').textContent='+'+D.win30.toLocaleString();
 document.getElementById('c-loss30').textContent=D.loss30.toLocaleString();
-/* ⭐行为纠正跟踪：actions=分析产物（月度报告同步写入json） */
-const AM={done:'✅',active:'🆕',partial:'⚠️',pending:'⏳'};
-const abox=document.getElementById('actions');
-if(abox&&D.actions&&D.actions.length){
-  abox.innerHTML=D.actions.map(a=>`<div style="padding:7px 0;border-bottom:1px solid #21262d"><b>${AM[a.status]||''} ${a.id}</b> ${a.text}<div style="color:#8b949e;font-size:11px;margin-top:2px">${a.result}&ensp;｜&ensp;检查点：${a.check}</div></div>`).join('');
-}
 const C={grid:{color:'#21262d'},ticks:{color:'#8b949e',font:{size:10}}};
 const TT={backgroundColor:'#161b22',borderColor:'#30363d',borderWidth:1,titleColor:'#f0f6fc',bodyColor:'#c9d1d9',font:{size:11}};
 
