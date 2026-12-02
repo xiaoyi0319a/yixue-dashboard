@@ -51,7 +51,7 @@ canvas{max-height:260px}
 
 <script>
 function loadAudit(retries){
-fetch('data/audit_20261202.json?t='+Date.now()).then(r=>{if(!r.ok)throw new Error('HTTP'+r.status);return r.json()}).then(D=>{
+fetch('data/audit_latest.json?t='+Date.now()).then(r=>{if(!r.ok)throw new Error('HTTP'+r.status);return r.json()}).then(D=>{
 document.getElementById('c-total').textContent=(D.total/10000).toFixed(1)+'万';
 document.getElementById('c-wr').textContent=D.win_rate+'%';
 document.getElementById('c-win30').textContent='+'+D.win30.toLocaleString();
