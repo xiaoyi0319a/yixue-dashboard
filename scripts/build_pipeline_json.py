@@ -102,9 +102,18 @@ def check_arithmetic(d):
         if abs(exp_vc - vc) > 0.01:
             errs.append(f"v_cross({vc}) ≠ clip(v0_int({v0})+a_total({at}),±4)={exp_vc}")
     if None not in (vc, bx, vf):
-        exp_vf = max(-4, min(4, vc + bx))
+        # ⭐表3-B v₀=0特例（2026-12-04首案例实锤）：v₀=0时a总±2打折±1，±1/0→0，再叠b微调
+        # 例：v0=0,a总=+2→v=+1→+b(+1)→v_final=+2（与verify_qimen_report.py V2.3查表复算同口径，契约C-007族）
+        if abs(v0) < 0.01:
+            base_v = 1 if at == 2 else (-1 if at == -2 else 0)
+            if base_v == 0 or (base_v > 0 and base_v + bx <= 0) or (base_v < 0 and base_v + bx >= 0):
+                exp_vf = float(base_v)
+            else:
+                exp_vf = max(-4, min(4, base_v + bx))
+        else:
+            exp_vf = max(-4, min(4, vc + bx))
         if abs(exp_vf - vf) > 0.01:
-            errs.append(f"v_final({vf}) ≠ clip(v_cross({vc})+b_value({bx}),±4)={exp_vf}")
+            errs.append(f"v_final({vf}) ≠ 表3-B/3-D链({vc}+b{bx})={exp_vf}")
     qa, am = num(q.get("a_total")), num(f.get("a_macd"))
     if None not in (qa, am) and f.get("a_total") is not None and abs(qa - num(f.get("a_total"))) > 0.01:
         errs.append(f"fusion.a_total({f.get('a_total')}) ≠ qimen.a_total({qa})")
