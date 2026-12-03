@@ -67,7 +67,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "市值71.3亿<100、点火(lu=1/volr=0)",
-   "tier_reason": "结构不完整：均线发散趋势未收敛"
+   "tier_reason": "结构不完整：均线发散趋势未收敛",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "000407",
@@ -89,7 +91,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "市值33.4亿<100、点火(lu=1/volr=0)",
-   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "000523",
@@ -111,7 +115,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "市值51.2亿<100、点火(lu=2/volr=0)",
-   "tier_reason": "基因弱/悬空：多条件不满足"
+   "tier_reason": "基因弱/悬空：多条件不满足",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "000715",
@@ -133,7 +139,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "市值27.5亿<100、点火(lu=1/volr=0)",
-   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "000839",
@@ -155,7 +163,9 @@
    "is_new": true,
    "proto": "B平台突破型",
    "match_reasons": "题材6个、主线集群、点火(lu=1/volr=0)",
-   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "000848",
@@ -177,7 +187,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "市值78.0亿<100、距低6.6%、点火(lu=0/volr=2.09)",
-   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
+   "fire_score": 0,
+   "fire_note": "线索0分+集群0分"
   },
   {
    "code": "000910",
@@ -199,7 +211,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "市值26.4亿<100、点火(lu=4/volr=0)",
-   "tier_reason": "基因弱/悬空：多条件不满足"
+   "tier_reason": "基因弱/悬空：多条件不满足",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "000930",
@@ -221,7 +235,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "题材5个、主线集群、市值84.5亿<100、距低7.3%、点火(lu=2/volr=0)",
-   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象"
+   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "001322",
@@ -243,7 +259,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "主线集群、市值57.5亿<100、距低6.1%、点火(lu=2/volr=0)",
-   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象"
+   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "002021",
@@ -265,7 +283,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "市值26.4亿<100、距低9.1%、点火(lu=2/volr=0)",
-   "tier_reason": "基因弱/悬空：多条件不满足"
+   "tier_reason": "基因弱/悬空：多条件不满足",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "002041",
@@ -287,7 +307,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "题材5个、市值75.4亿<100、点火(lu=1/volr=0)",
-   "tier_reason": "基因弱/悬空：多条件不满足"
+   "tier_reason": "基因弱/悬空：多条件不满足",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "002063",
@@ -309,7 +331,9 @@
    "is_new": false,
    "proto": "A底部型",
    "match_reasons": "题材14个、主线集群",
-   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号"
+   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号",
+   "fire_score": 3,
+   "fire_note": "线索2分+集群1分"
   },
   {
    "code": "002091",
@@ -331,7 +355,9 @@
    "is_new": false,
    "proto": "A底部型",
    "match_reasons": "主线集群、距低4.4%",
-   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号"
+   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "002096",
@@ -353,7 +379,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "主线集群、距低5.3%、点火(lu=1/volr=1.23)",
-   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象"
+   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "002321",
@@ -375,7 +403,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "题材5个、市值37.5亿<100、距低9.4%、点火(lu=3/volr=0)",
-   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "002441",
@@ -397,7 +427,9 @@
    "is_new": false,
    "proto": "A底部型",
    "match_reasons": "题材9个、主线集群、市值44.9亿<100、点火(lu=1/volr=0)",
-   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象"
+   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "002449",
@@ -419,7 +451,9 @@
    "is_new": false,
    "proto": "A底部型",
    "match_reasons": "题材10个、主线集群、市值36.1亿<100、距低9.7%",
-   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "002593",
@@ -441,7 +475,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "题材5个、市值31.4亿<100、距低9.7%、点火(lu=2/volr=0)",
-   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "002609",
@@ -463,7 +499,9 @@
    "is_new": false,
    "proto": "A底部型",
    "match_reasons": "题材12个、主线集群、市值47.2亿<100",
-   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号"
+   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号",
+   "fire_score": 4,
+   "fire_note": "线索3分+集群1分"
   },
   {
    "code": "300022",
@@ -485,7 +523,9 @@
    "is_new": false,
    "proto": "A底部型",
    "match_reasons": "题材6个、主线集群、市值36.7亿<100",
-   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号"
+   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "300181",
@@ -507,7 +547,9 @@
    "is_new": false,
    "proto": "A底部型",
    "match_reasons": "市值85.4亿<100、距低2.3%",
-   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号"
+   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "301049",
@@ -529,7 +571,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "题材5个、市值16.1亿<100、距低8.7%、点火(lu=0/volr=1.89)",
-   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
+   "fire_score": 5,
+   "fire_note": "线索4分+集群1分"
   },
   {
    "code": "600101",
@@ -551,7 +595,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "题材7个、市值39.5亿<100",
-   "tier_reason": "基因弱/悬空：多条件不满足"
+   "tier_reason": "基因弱/悬空：多条件不满足",
+   "fire_score": 3,
+   "fire_note": "线索2分+集群1分"
   },
   {
    "code": "600257",
@@ -573,7 +619,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "题材7个、市值22.2亿<100、点火(lu=0/volr=1.69)",
-   "tier_reason": "基因弱/悬空：多条件不满足"
+   "tier_reason": "基因弱/悬空：多条件不满足",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "600300",
@@ -595,7 +643,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "题材7个、市值50.6亿<100、点火(lu=0/volr=1.65)",
-   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
+   "fire_score": 2,
+   "fire_note": "线索1分+集群1分"
   },
   {
    "code": "600310",
@@ -617,7 +667,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "题材8个、主线集群、市值60.2亿<100、点火(lu=1/volr=0)",
-   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象"
+   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "600461",
@@ -639,7 +691,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "距低0.9%",
-   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "600609",
@@ -661,7 +715,9 @@
    "is_new": false,
    "proto": "A底部型",
    "match_reasons": "主线集群、市值41.2亿<100、距低8.6%、点火(lu=3/volr=0)",
-   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象"
+   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "600621",
@@ -683,7 +739,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "距低5.7%、点火(lu=2/volr=0)",
-   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
+   "fire_score": 3,
+   "fire_note": "线索2分+集群1分"
   },
   {
    "code": "600894",
@@ -705,7 +763,9 @@
    "is_new": false,
    "proto": "A底部型",
    "match_reasons": "题材8个、主线集群、市值64.3亿<100、距低8.4%、点火(lu=1/volr=0)",
-   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象"
+   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "600975",
@@ -727,7 +787,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "市值57.4亿<100、点火(lu=1/volr=0)",
-   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "600982",
@@ -749,7 +811,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "主线集群、市值48.8亿<100、距低6.3%、点火(lu=1/volr=0)",
-   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "603227",
@@ -771,7 +835,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "市值74.6亿<100、距低6.2%、点火(lu=1/volr=1.41)",
-   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "603515",
@@ -793,7 +859,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "距低8.5%、点火(lu=0/volr=1.85)",
-   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   },
   {
    "code": "603848",
@@ -815,7 +883,9 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "市值48.1亿<100、点火(lu=0/volr=2.11)",
-   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
+   "fire_score": 3,
+   "fire_note": "线索2分+集群1分"
   },
   {
    "code": "688526",
@@ -837,8 +907,263 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "市值53.4亿<100、距低8.7%",
-   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号"
+   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号",
+   "fire_score": 1,
+   "fire_note": "线索0分+集群1分"
   }
  ],
- "exited_archive": []
+ "exited_archive": [
+  {
+   "code": "000919",
+   "name": "金陵药业",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "中药+创新药+医美",
+   "dist_low": 5.8
+  },
+  {
+   "code": "000948",
+   "name": "南天信息",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "数字货币+信创+DeepSeek+鸿蒙+财税数字化",
+   "dist_low": 13.8
+  },
+  {
+   "code": "002035",
+   "name": "华帝股份",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "新零售+机器人概念+智能家居",
+   "dist_low": 6.0
+  },
+  {
+   "code": "002139",
+   "name": "拓邦股份",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "人形机器人+机器人+储能+液冷+AIDC+华为",
+   "dist_low": 10.9
+  },
+  {
+   "code": "002204",
+   "name": "大连重工",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "军工+核能核电+机器人+海工装备",
+   "dist_low": 5.1
+  },
+  {
+   "code": "002219",
+   "name": "新里程",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "创新药+AI制药+AI应用+人脑工程+并购重组",
+   "dist_low": 11.9
+  },
+  {
+   "code": "002291",
+   "name": "遥望科技",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "AIGC+AI应用+短剧+新消费+虚拟数字人",
+   "dist_low": 13.3
+  },
+  {
+   "code": "002533",
+   "name": "金杯电工",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "可控核聚变+核能核电+特高压+雅下水电+AIDC",
+   "dist_low": 5.2
+  },
+  {
+   "code": "002587",
+   "name": "奥拓电子",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "AI应用+AIGC+元宇宙+英伟达+裸眼3D",
+   "dist_low": 10.6
+  },
+  {
+   "code": "002705",
+   "name": "新宝股份",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "智能家居+小米+机器人概念+小红书+宠物经济",
+   "dist_low": 6.5
+  },
+  {
+   "code": "002737",
+   "name": "葵花药业",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "中药+创新药+流感+婴童",
+   "dist_low": 4.3
+  },
+  {
+   "code": "002755",
+   "name": "奥赛康",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "创新药+单抗+幽门螺杆菌",
+   "dist_low": 11.0
+  },
+  {
+   "code": "002845",
+   "name": "同兴达",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "消费电子+OLED+先进封装+AI手机+机器人",
+   "dist_low": 13.7
+  },
+  {
+   "code": "002984",
+   "name": "森麒麟",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "低空经济+无人机+通用航空+大飞机",
+   "dist_low": 13.5
+  },
+  {
+   "code": "003008",
+   "name": "开普检测",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "智能电网+特高压+储能+机器人",
+   "dist_low": 9.5
+  },
+  {
+   "code": "300370",
+   "name": "安控科技",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "油气+页岩气+机器人+数字经济",
+   "dist_low": 12.5
+  },
+  {
+   "code": "300415",
+   "name": "伊之密",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "机器人+工业母机+一体化压铸",
+   "dist_low": 12.7
+  },
+  {
+   "code": "300654",
+   "name": "世纪天鸿",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "AI语料+AIGC+AI应用+AI智能体+在线教育",
+   "dist_low": 8.6
+  },
+  {
+   "code": "600210",
+   "name": "紫江企业",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "固态电池+低空经济+刀片电池+包装材料",
+   "dist_low": 7.9
+  },
+  {
+   "code": "600211",
+   "name": "西藏药业",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "创新药+中药+独家药品+生物疫苗",
+   "dist_low": 5.5
+  },
+  {
+   "code": "600551",
+   "name": "时代出版",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "AI应用+传媒+影视",
+   "dist_low": 6.6
+  },
+  {
+   "code": "600576",
+   "name": "祥源文旅",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "旅游+谷子经济+冰雪+低空经济+eVTOL",
+   "dist_low": 13.8
+  },
+  {
+   "code": "600640",
+   "name": "国脉文化",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "AI眼镜+AI应用+元宇宙+Sora+AI视频",
+   "dist_low": 8.9
+  },
+  {
+   "code": "603194",
+   "name": "中力股份",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "锂电池+新能源车+储能+机器人",
+   "dist_low": 7.4
+  },
+  {
+   "code": "603383",
+   "name": "顶点软件",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "信创+数据要素+AI智能体+金融科技",
+   "dist_low": 10.7
+  },
+  {
+   "code": "603602",
+   "name": "纵横通信",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "算力+AIDC+低空经济+AIGC+5G",
+   "dist_low": 13.4
+  },
+  {
+   "code": "603927",
+   "name": "中科软",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "数字货币+信创+鸿蒙+DeepSeek+跨境支付",
+   "dist_low": 10.6
+  },
+  {
+   "code": "688083",
+   "name": "中望软件",
+   "tier": "exited",
+   "exit_date": "2026-12-03",
+   "exit_reason": "sc_exit",
+   "theme": "信创+国产软件+工业软件+AI",
+   "dist_low": 13.8
+  }
+ ]
 }
