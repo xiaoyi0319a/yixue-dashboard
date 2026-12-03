@@ -89,18 +89,120 @@
   },
   "report": {
    "date": "2026-12-03",
-   "status": "首诊建档(轻量版·V4.7全量分析排队列)",
+   "standing": "假设成立中——Q3复苏+AI叙事,但利润质量待Q4验证",
+   "plain_qa": {
+    "what": "国产研发设计工业软件龙头——二维CAD(自主内核)+三维ZW3D悟空(2027版参数化重构)+CAE/CAM(CAx一体化),近三十年积累,研发费率30%+",
+    "expensive": "PE(LYR)395——极贵;唯一解释路径=ZW3D三维收入+30%持续+AI收入单列后切换PS成长股定价",
+    "story": "国产CAD替代(信创)+AI+工业软件(CAx智能体平台9-16发布)——AI应用本周最热集群(49票),中望在风口但非龙头",
+    "worst": "Q4扣非转负(净利+84%疑含非经常项证伪)+跌破41.53前低(双底变新低)"
+   },
+   "valuation_split": [
+    {
+     "part": "二维CAD基本盘",
+     "value": "现金牛但低增速",
+     "basis": "营收+7.8%——稳定器非发动机",
+     "highlight": false
+    },
+    {
+     "part": "ZW3D三维(收入+30%)",
+     "value": "估值切换核心",
+     "basis": "三维CAD收入同比+近30%,订单更快——若连续4季=成长股定价",
+     "highlight": true
+    },
+    {
+     "part": "AI+CAx平台",
+     "value": "期权未定价",
+     "basis": "9-16发布,AI收入未单列——题材β",
+     "highlight": false
+    },
+    {
+     "part": "技术量度(B平台)",
+     "value": "62.5元(远期83.6)",
+     "basis": "站上MA60(51.92)后1:1量度;前高83.6",
+     "highlight": false
+    }
+   ],
+   "scenarios": [
+    {
+     "name": "右侧确认主升",
+     "prob": "30%",
+     "range": "62.5-83.6",
+     "trigger": "放量站上MA60(51.92)+Q4扣非高增+AI收入单列",
+     "most_likely": false
+    },
+    {
+     "name": "修复带横盘",
+     "prob": "45%",
+     "range": "47.5-51.9",
+     "trigger": "无新催化——MA20与MA60夹缝横盘,Q4验证期等待",
+     "most_likely": true
+    },
+    {
+     "name": "杀估值回落",
+     "prob": "25%",
+     "range": "破41.53",
+     "trigger": "Q4扣非转负+AI集群退潮+跌破前低",
+     "most_likely": false
+    }
+   ],
    "catalysts": [
-    "Q3营收+7.8%/ZW3D悟空三维+30%",
-    "中望CAx智能体平台(AI+CAD战略)",
-    "信创+国产替代政策"
+    {
+     "text": "Q4扣非净利润(2027-01预告)",
+     "status": "⏳待披露",
+     "note": "净利+84%质量裁决——含非经常项与否"
+    },
+    {
+     "text": "ZW3D悟空2027版订单/客户反馈",
+     "status": "⏳跟踪中",
+     "note": "三维+30%连续性能否维持"
+    },
+    {
+     "text": "AI收入首次单列披露",
+     "status": "⏳待出现",
+     "note": "出现即催化剂——AI定价从题材转业绩"
+    },
+    {
+     "text": "放量站上MA60(51.92)",
+     "status": "⏳待确认",
+     "note": "右侧信号"
+    }
    ],
-   "falsify": [
-    "Q4营收增速<+5%=复苏证伪",
-    "跌破46元前低=修复失败"
+   "falsify": {
+    "condition": "Q4扣非转负或营收增速<+5%",
+    "status": "未证伪"
+   },
+   "valid_nodes": [
+    {
+     "time": "2027-01上旬",
+     "event": "Q4业绩预告",
+     "verify": "扣非高增=多方胜;转负=杀估值",
+     "miss_action": "不及预期=减仓观察"
+    },
+    {
+     "time": "持续",
+     "event": "AI应用集群热度",
+     "verify": "集群热度延续=β在",
+     "miss_action": "集群退潮=题材溢价消失"
+    }
    ],
-   "standing": "复苏中——营收改善+AI叙事,但成本>营收利润未释放",
-   "weight_ranking": null
+   "weight_ranking": [
+    {
+     "change": "ZW3D三维收入+30%",
+     "level": "底",
+     "contribution": "商业化验证——估值切换唯一路径"
+    },
+    {
+     "change": "Q3净利+84%(成本>营收)",
+     "level": "噪",
+     "contribution": "疑含非经常项——Q4裁决前不作锚"
+    },
+    {
+     "change": "CAx智能体平台发布",
+     "level": "顶",
+     "contribution": "题材催化节点已兑现(9月),后续看收入"
+    }
+   ],
+   "current_price_note": "48.30——站上MA20(47.49)第一步,MA60(49.45)+MA120(51.91)两重压力未过"
   }
  },
  "matrix_L2": {
@@ -188,29 +290,68 @@
  "view_gene": {
   "total_lit": 3,
   "total_partial": 3,
-  "total_vars": 10,
+  "total_vars": 8,
   "top_pattern": "模式3技术概念型",
   "patterns": [
    {
-    "name": "模式3技术概念型",
-    "lit": 3,
-    "partial": 2,
+    "id": "模式3",
+    "name": "技术概念型",
+    "lit_vars": 3,
     "total_vars": 6,
-    "note": "自主内核+ZW3D悟空商业化验证+AI平台发布——三要素齐,与宝丽迪/圣阳案例差异=利润率兑现未走完"
+    "top": true,
+    "vars": [
+     {
+      "name": "技术壁垒",
+      "status": "lit",
+      "evidence": "自主三维几何建模引擎,国内领先"
+     },
+     {
+      "name": "产业叙事",
+      "status": "lit",
+      "evidence": "国产替代+AI+工业软件——叙事正且政策加持"
+     },
+     {
+      "name": "商业化验证",
+      "status": "lit",
+      "evidence": "ZW3D悟空三维收入+近30%——三票中最实"
+     },
+     {
+      "name": "利润兑现",
+      "status": "partial",
+      "evidence": "净利+84%但成本>营收=质量存疑"
+     },
+     {
+      "name": "催化事件",
+      "status": "partial",
+      "evidence": "CAx平台发布(9月)——已兑现节点,待收入"
+     },
+     {
+      "name": "估值消化",
+      "status": "none",
+      "evidence": "PE395——需4季高增才能消化"
+     }
+    ],
+    "completion": "Q4扣非转正+AI收入单列:利润兑现→lit,匹配度3/5→4/5"
    },
    {
-    "name": "模式5景气共振型",
-    "lit": 0,
-    "partial": 1,
+    "id": "模式5",
+    "name": "景气共振型",
+    "lit_vars": 0,
     "total_vars": 2,
-    "note": "国产替代政策共振——辅匹配"
-   },
-   {
-    "name": "模式1收购硬货型",
-    "lit": 0,
-    "partial": 1,
-    "total_vars": 2,
-    "note": "历史并购整合(IPX等)——弱参考"
+    "top": false,
+    "vars": [
+     {
+      "name": "政策共振",
+      "status": "partial",
+      "evidence": "信创采购——辅"
+     },
+     {
+      "name": "量价齐升",
+      "status": "none",
+      "evidence": "无量价齐升事件"
+     }
+    ],
+    "completion": null
    }
   ],
   "note": "模式3主归属(3/5)——本次诊断因Q3财报触发重跑(10-27披露),首次判定无沿用"
