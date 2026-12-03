@@ -511,23 +511,15 @@
    "current": "寅日窗口12月中旬(新盘马星寅)",
    "changed": true
   },
-  "indicators": [
-   {
-    "name": "问事局盘",
-    "prev": "20:27戊戌",
-    "current": "23:38庚子",
-    "delta": "按点播时刻重起",
-    "changed": true
-   }
-  ],
-  "summary": "同日复诊矩阵零变化;问事局按铁律重起——变盘窗口由申日改寅日(12月中旬),其余沿用首诊",
+  "indicators": [],
+  "summary": "",
   "prev_z": 1,
   "prev_g": 4
  },
  "timeline": [
   {
    "date": "20260806",
-   "type": "buyback",
+   "type": "market_event",
    "event": "董事会通过回购方案(≤12元/股,3000-6000万)",
    "dims": {
     "gene": null,
@@ -536,7 +528,7 @@
   },
   {
    "date": "20261202",
-   "type": "buyback_progress",
+   "type": "market_event",
    "event": "累计回购440.9万股(1.88%)最高10.89/最低8.45",
    "dims": {
     "gene": null,
@@ -555,7 +547,7 @@
   },
   {
    "date": "2026-07-21",
-   "type": "price",
+   "type": "market_event",
    "event": "250日低点6.92",
    "dims": {
     "gene": null,
@@ -564,7 +556,7 @@
   },
   {
    "date": "2026-07-28",
-   "type": "pulse",
+   "type": "market_event",
    "event": "+13.7%量2093万——UV/光固化反弹启动点",
    "dims": {
     "gene": null,
@@ -573,7 +565,7 @@
   },
   {
    "date": "2026-11-02",
-   "type": "pulse",
+   "type": "market_event",
    "event": "+10.4%量3116万——光刻胶概念轮动",
    "dims": {
     "gene": null,
@@ -582,7 +574,7 @@
   },
   {
    "date": "2026-11-27",
-   "type": "pulse",
+   "type": "market_event",
    "event": "+10.1%量1529万——概念再脉冲(量减半=衰竭)",
    "dims": {
     "gene": null,
@@ -591,7 +583,7 @@
   },
   {
    "date": "2026-12-03",
-   "type": "diagnose_patch",
+   "type": "diagnose",
    "event": "数据补全:250日K线/资金/财务/大盘背景(金叉新多段)校正",
    "dims": {
     "gene": null,
@@ -600,7 +592,7 @@
   },
   {
    "date": "2026-12-03",
-   "type": "rediag",
+   "type": "diagnose",
    "event": "同日复诊(23:38点播):问事局重起庚子盘,变盘窗口申日→寅日(12月中旬)",
    "dims": {
     "gene": "沿用模式3(2/5)",
