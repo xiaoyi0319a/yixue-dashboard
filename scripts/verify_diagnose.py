@@ -64,6 +64,55 @@ def check_gate(d, errs):
         errs.append("门禁④report为现场版且三字段非null（7.0b硬凑拦截）")
 
 
+
+# ⭐Step7.4 Schema契约断言（2026-12-04老师"为什么视而不见"——物理防呆：键名错=exit非0）
+SCHEMA_CONTRACT = {
+    # (路径, 键, 类型) —— 对照workflow/个股诊断工作流.md Step7.4内嵌模板
+    'matrix_L2': ['active_risks', 'vetoes', 'extreme_day'],
+    'matrix_L1.report_update': ['type', 'trigger', 'prev_date', 'changed_fields'],
+}
+CONTRACT_BANS = {
+    # 禁用的自创键名（历史事故：我曾用这些替代模板键）
+    'matrix_L2': ['veto_points'],
+    'matrix_L1.gene': ['reasons'],
+    'daily_chain': [],  # 节点名检查走下方固定6节点
+}
+DAILY_CHAIN_FIXED = ['MACD底座', '柱体油门', '奇门修正', '合成定级', '三源目标价', '对账回填']
+
+
+def check_schema_contract(d, errs):
+    """Step7.4模板契约断言——防'凭印象写JSON'事故（12-04立）"""
+    for path, keys in SCHEMA_CONTRACT.items():
+        obj = d
+        for seg in path.split('.'):
+            obj = (obj or {}).get(seg, {})
+        if not isinstance(obj, dict):
+            errs.append(f'⭐Schema契约:{path}非对象')
+            continue
+        for k in keys:
+            if k not in obj:
+                errs.append(f'⭐Schema契约:{path}缺模板键[{k}]')
+    for path, banned in CONTRACT_BANS.items():
+        obj = d
+        for seg in path.split('.'):
+            obj = (obj or {}).get(seg, {}) if isinstance(obj, dict) else {}
+        if isinstance(obj, dict):
+            for b in banned:
+                if b in obj:
+                    errs.append(f'⭐Schema契约:{path}含禁用自创键[{b}]——按Step7.4模板改名')
+    chain = d.get('daily_chain') or []
+    if len(chain) != 6:
+        errs.append(f'⭐Schema契约:daily_chain非6节点({len(chain)})')
+    else:
+        for node, expect in zip(chain, DAILY_CHAIN_FIXED):
+            if expect not in (node.get('name') or ''):
+                errs.append(f'⭐Schema契约:daily_chain节点应为[{expect}]实=[{node.get("name")}]——模板固定6节点,禁混入L1/L2内容')
+                break
+    v = d.get('verification')
+    if d.get('history') and len(d.get('history', [])) <= 1 and v is not None:
+        errs.append('⭐Schema契约:首诊verification应为null（模板:首诊null）')
+
+
 def check_schema(d, errs):
     L0 = d.get("matrix_L0", {})
     for k in ("v0", "a_macd"):
@@ -200,6 +249,7 @@ def main():
         check_dates(d, date, errs)
         check_gate(d, errs)
         check_schema(d, errs)
+        check_schema_contract(d, errs)
         check_consistency(d, errs)
         check_index_sync(code, errs)
         check_judgment_fresh(d, code, date, errs)
