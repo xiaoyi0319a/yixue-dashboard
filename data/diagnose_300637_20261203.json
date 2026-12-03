@@ -485,20 +485,42 @@
  ],
  "prev_diagnose": {
   "date": "2026-12-03",
-  "prev_z": 1,
-  "prev_g": 4,
-  "zone": "横盘整理(z=1·压缩待变)",
-  "gene": "模式3-技术概念型2/5",
-  "grade": "中性偏弱(g=4)",
-  "target_price": "11.1~13.3元(量度)/13.9~17.8(先例)",
-  "timing": "申日窗口12月上旬",
-  "summary": "首诊当日矩阵无变化;问事局换盘后变盘窗口由\"申日\"改\"寅日窗口\"——时柱变化所致,窗口判断以新盘为准",
-  "inds": {
-   "dist_low": 43.06,
-   "volr": 0.9,
-   "tight": 1.03,
-   "mcap": 23.24
-  }
+  "days_ago": 0,
+  "zone": {
+   "prev": "横盘整理(z=1·压缩待变)",
+   "current": "横盘整理(z=1·压缩待变)",
+   "changed": false
+  },
+  "gene": {
+   "prev": "模式3-技术概念型2/5",
+   "current": "模式3-技术概念型2/5",
+   "changed": false
+  },
+  "grade": {
+   "prev": "中性偏弱(g=4)",
+   "current": "中性偏弱(g=4)",
+   "changed": false
+  },
+  "target_price": {
+   "prev": "11.1~13.3元(量度)",
+   "current": "11.1~13.3元(量度)",
+   "changed": false
+  },
+  "timing": {
+   "prev": "申日窗口12月上旬",
+   "current": "寅日窗口12月中旬(新盘马星寅)",
+   "changed": true
+  },
+  "indicators": [
+   {
+    "name": "问事局盘",
+    "prev": "20:27戊戌",
+    "current": "23:38庚子",
+    "delta": "按点播时刻重起",
+    "changed": true
+   }
+  ],
+  "summary": "同日复诊矩阵零变化;问事局按铁律重起——变盘窗口由申日改寅日(12月中旬),其余沿用首诊"
  },
  "timeline": [
   {
