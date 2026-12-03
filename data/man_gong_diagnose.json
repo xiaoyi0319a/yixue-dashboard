@@ -69,7 +69,8 @@
    "match_reasons": "市值71.3亿<100、点火(lu=1/volr=0)",
    "tier_reason": "结构不完整：均线发散趋势未收敛",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "孤立题材"
   },
   {
    "code": "000407",
@@ -93,7 +94,8 @@
    "match_reasons": "市值33.4亿<100、点火(lu=1/volr=0)",
    "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "孤立题材"
   },
   {
    "code": "000523",
@@ -115,9 +117,10 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "市值51.2亿<100、点火(lu=2/volr=0)",
-   "tier_reason": "基因弱/悬空：多条件不满足",
+   "tier_reason": "基因弱/悬空：多条件不满足 | 隶属集群[消费]",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "消费"
   },
   {
    "code": "000715",
@@ -141,7 +144,8 @@
    "match_reasons": "市值27.5亿<100、点火(lu=1/volr=0)",
    "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "孤立题材"
   },
   {
    "code": "000839",
@@ -163,9 +167,10 @@
    "is_new": true,
    "proto": "B平台突破型",
    "match_reasons": "题材6个、主线集群、点火(lu=1/volr=0)",
-   "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号 | 隶属集群[AI应用]",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "AI应用"
   },
   {
    "code": "000848",
@@ -187,9 +192,10 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "市值78.0亿<100、距低6.6%、点火(lu=0/volr=2.09)",
-   "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号 | 隶属集群[消费]",
    "fire_score": 0,
-   "fire_note": "线索0分+集群0分"
+   "fire_note": "线索0分+集群0分",
+   "cluster": "消费"
   },
   {
    "code": "000910",
@@ -213,12 +219,13 @@
    "match_reasons": "市值26.4亿<100、点火(lu=4/volr=0)",
    "tier_reason": "基因弱/悬空：多条件不满足",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "孤立题材"
   },
   {
    "code": "000930",
    "name": "中粮科技",
-   "tier": "first",
+   "tier": "watch",
    "theme": "新能源+节能环保+白酒+降解塑料+代糖",
    "dist_low": 7.3,
    "dist_high": -44.1,
@@ -235,14 +242,15 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "题材5个、主线集群、市值84.5亿<100、距低7.3%、点火(lu=2/volr=0)",
-   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象",
+   "tier_reason": "集群内[电力]但f1无启动迹象——等启动确认",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "电力"
   },
   {
    "code": "001322",
    "name": "箭牌家居",
-   "tier": "first",
+   "tier": "watch",
    "theme": "智能家居+华为概念+节能环保",
    "dist_low": 6.1,
    "dist_high": -44.6,
@@ -259,9 +267,10 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "主线集群、市值57.5亿<100、距低6.1%、点火(lu=2/volr=0)",
-   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象",
+   "tier_reason": "集群外孤立题材[智能家居+华为概]——板块不热点火没用，f1留watch等集群",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "孤立题材"
   },
   {
    "code": "002021",
@@ -285,7 +294,8 @@
    "match_reasons": "市值26.4亿<100、距低9.1%、点火(lu=2/volr=0)",
    "tier_reason": "基因弱/悬空：多条件不满足",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "孤立题材"
   },
   {
    "code": "002041",
@@ -309,12 +319,13 @@
    "match_reasons": "题材5个、市值75.4亿<100、点火(lu=1/volr=0)",
    "tier_reason": "基因弱/悬空：多条件不满足",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "孤立题材"
   },
   {
    "code": "002063",
    "name": "远光软件",
-   "tier": "watch",
+   "tier": "first",
    "theme": "军工+云计算+智能电网+光伏+大数据+网络安全+人工智能+区块链+信创+DeepSeek+AI应用+华为鲲鹏+虚拟电厂+碳交易",
    "dist_low": 10.5,
    "dist_high": -32.9,
@@ -331,9 +342,10 @@
    "is_new": false,
    "proto": "A底部型",
    "match_reasons": "题材14个、主线集群",
-   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号",
+   "tier_reason": "集群[AI应用]+启动迹象f3+压缩1.054——板块热+个股活",
    "fire_score": 3,
-   "fire_note": "线索2分+集群1分"
+   "fire_note": "线索2分+集群1分",
+   "cluster": "AI应用"
   },
   {
    "code": "002091",
@@ -355,14 +367,15 @@
    "is_new": false,
    "proto": "A底部型",
    "match_reasons": "主线集群、距低4.4%",
-   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号",
+   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号 | 隶属集群[固态电池]",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "固态电池"
   },
   {
    "code": "002096",
    "name": "易普力",
-   "tier": "first",
+   "tier": "watch",
    "theme": "军工+军民融合+民爆+机器人概念",
    "dist_low": 5.3,
    "dist_high": -41.6,
@@ -379,9 +392,10 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "主线集群、距低5.3%、点火(lu=1/volr=1.23)",
-   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象",
+   "tier_reason": "集群内[机器人]但f1无启动迹象——等启动确认",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "机器人"
   },
   {
    "code": "002321",
@@ -403,14 +417,15 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "题材5个、市值37.5亿<100、距低9.4%、点火(lu=3/volr=0)",
-   "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号 | 隶属集群[消费]",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "消费"
   },
   {
    "code": "002441",
    "name": "众业达",
-   "tier": "first",
+   "tier": "watch",
    "theme": "物联网+智能电网+电商+充电桩+新能源车+数据中心+机器人概念+DeepSeek+电网",
    "dist_low": 12.0,
    "dist_high": -29.4,
@@ -427,9 +442,10 @@
    "is_new": false,
    "proto": "A底部型",
    "match_reasons": "题材9个、主线集群、市值44.9亿<100、点火(lu=1/volr=0)",
-   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象",
+   "tier_reason": "集群内[机器人]但f1无启动迹象——等启动确认",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "机器人"
   },
   {
    "code": "002449",
@@ -451,9 +467,10 @@
    "is_new": false,
    "proto": "A底部型",
    "match_reasons": "题材10个、主线集群、市值36.1亿<100、距低9.7%",
-   "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号 | 隶属集群[AI硬件]",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "AI硬件"
   },
   {
    "code": "002593",
@@ -477,7 +494,8 @@
    "match_reasons": "题材5个、市值31.4亿<100、距低9.7%、点火(lu=2/volr=0)",
    "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "孤立题材"
   },
   {
    "code": "002609",
@@ -499,9 +517,10 @@
    "is_new": false,
    "proto": "A底部型",
    "match_reasons": "题材12个、主线集群、市值47.2亿<100",
-   "tier_reason": "样本锚修正: fire=4启动迹象强+tight=1.057压缩优+题材[物联网+智慧城市]——80只样本的启动临近态",
+   "tier_reason": "样本锚修正: fire=4启动迹象强+tight=1.057压缩优+题材[物联网+智慧城市]——80只样本的启动临近态 | 隶属集群[AI应用]",
    "fire_score": 4,
-   "fire_note": "线索3分+集群1分"
+   "fire_note": "线索3分+集群1分",
+   "cluster": "AI应用"
   },
   {
    "code": "300022",
@@ -523,9 +542,10 @@
    "is_new": false,
    "proto": "A底部型",
    "match_reasons": "题材6个、主线集群、市值36.7亿<100",
-   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号",
+   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号 | 隶属集群[军工]",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "军工"
   },
   {
    "code": "300181",
@@ -547,14 +567,15 @@
    "is_new": false,
    "proto": "A底部型",
    "match_reasons": "市值85.4亿<100、距低2.3%",
-   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号",
+   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号 | 隶属集群[创新药]",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "创新药"
   },
   {
    "code": "301049",
    "name": "超越科技",
-   "tier": "first",
+   "tier": "watch",
    "theme": "节能环保+垃圾分类+医废处理+汽车拆解+动力电池回收",
    "dist_low": 8.7,
    "dist_high": -39.7,
@@ -571,9 +592,10 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "题材5个、市值16.1亿<100、距低8.7%、点火(lu=0/volr=1.89)",
-   "tier_reason": "样本锚修正: fire=5启动迹象强+tight=1.021压缩优+题材[节能环保+垃圾分]——80只样本的启动临近态",
+   "tier_reason": "集群外孤立题材[节能环保+垃圾分]——板块不热点火没用，f5留watch等集群",
    "fire_score": 5,
-   "fire_note": "线索4分+集群1分"
+   "fire_note": "线索4分+集群1分",
+   "cluster": "孤立题材"
   },
   {
    "code": "600101",
@@ -595,9 +617,10 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "题材7个、市值39.5亿<100",
-   "tier_reason": "基因弱/悬空：多条件不满足",
+   "tier_reason": "基因弱/悬空：多条件不满足 | 隶属集群[电力]",
    "fire_score": 3,
-   "fire_note": "线索2分+集群1分"
+   "fire_note": "线索2分+集群1分",
+   "cluster": "电力"
   },
   {
    "code": "600257",
@@ -621,7 +644,8 @@
    "match_reasons": "题材7个、市值22.2亿<100、点火(lu=0/volr=1.69)",
    "tier_reason": "基因弱/悬空：多条件不满足",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "孤立题材"
   },
   {
    "code": "600300",
@@ -645,12 +669,13 @@
    "match_reasons": "题材7个、市值50.6亿<100、点火(lu=0/volr=1.65)",
    "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
    "fire_score": 2,
-   "fire_note": "线索1分+集群1分"
+   "fire_note": "线索1分+集群1分",
+   "cluster": "孤立题材"
   },
   {
    "code": "600310",
    "name": "广西能源",
-   "tier": "first",
+   "tier": "watch",
    "theme": "创投+光伏+西部大开发+风能+储能+抽水蓄能+绿色电力+并购重组",
    "dist_low": 11.7,
    "dist_high": -43.3,
@@ -667,9 +692,10 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "题材8个、主线集群、市值60.2亿<100、点火(lu=1/volr=0)",
-   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象",
+   "tier_reason": "集群内[电力]但f1无启动迹象——等启动确认",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "电力"
   },
   {
    "code": "600461",
@@ -693,12 +719,13 @@
    "match_reasons": "距低0.9%",
    "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "孤立题材"
   },
   {
    "code": "600609",
    "name": "金杯汽车",
-   "tier": "first",
+   "tier": "watch",
    "theme": "新能源车+机器人概念+数据要素+小米汽车",
    "dist_low": 8.6,
    "dist_high": -39.3,
@@ -715,9 +742,10 @@
    "is_new": false,
    "proto": "A底部型",
    "match_reasons": "主线集群、市值41.2亿<100、距低8.6%、点火(lu=3/volr=0)",
-   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象",
+   "tier_reason": "集群内[机器人]但f1无启动迹象——等启动确认",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "机器人"
   },
   {
    "code": "600621",
@@ -741,12 +769,13 @@
    "match_reasons": "距低5.7%、点火(lu=2/volr=0)",
    "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
    "fire_score": 3,
-   "fire_note": "线索2分+集群1分"
+   "fire_note": "线索2分+集群1分",
+   "cluster": "孤立题材"
   },
   {
    "code": "600894",
    "name": "广日股份",
-   "tier": "first",
+   "tier": "watch",
    "theme": "物联网+LED+铁路基建+智慧城市+大数据+人工智能+新能源车+机器人概念",
    "dist_low": 8.4,
    "dist_high": -27.2,
@@ -763,9 +792,10 @@
    "is_new": false,
    "proto": "A底部型",
    "match_reasons": "题材8个、主线集群、市值64.3亿<100、距低8.4%、点火(lu=1/volr=0)",
-   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象",
+   "tier_reason": "集群内[机器人]但f1无启动迹象——等启动确认",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "机器人"
   },
   {
    "code": "600975",
@@ -789,7 +819,8 @@
    "match_reasons": "市值57.4亿<100、点火(lu=1/volr=0)",
    "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "孤立题材"
   },
   {
    "code": "600982",
@@ -811,9 +842,10 @@
    "is_new": true,
    "proto": "A底部型",
    "match_reasons": "主线集群、市值48.8亿<100、距低6.3%、点火(lu=1/volr=0)",
-   "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号 | 隶属集群[电力]",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "电力"
   },
   {
    "code": "603227",
@@ -837,7 +869,8 @@
    "match_reasons": "市值74.6亿<100、距低6.2%、点火(lu=1/volr=1.41)",
    "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "孤立题材"
   },
   {
    "code": "603515",
@@ -861,7 +894,8 @@
    "match_reasons": "距低8.5%、点火(lu=0/volr=1.85)",
    "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "孤立题材"
   },
   {
    "code": "603848",
@@ -885,7 +919,8 @@
    "match_reasons": "市值48.1亿<100、点火(lu=0/volr=2.11)",
    "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
    "fire_score": 3,
-   "fire_note": "线索2分+集群1分"
+   "fire_note": "线索2分+集群1分",
+   "cluster": "孤立题材"
   },
   {
    "code": "688526",
@@ -909,7 +944,8 @@
    "match_reasons": "市值53.4亿<100、距低8.7%",
    "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号",
    "fire_score": 1,
-   "fire_note": "线索0分+集群1分"
+   "fire_note": "线索0分+集群1分",
+   "cluster": "孤立题材"
   }
  ],
  "exited_archive": [
