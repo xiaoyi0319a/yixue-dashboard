@@ -4,31 +4,31 @@
  "note": "规范分档：first=结构完整只差启动点(基因高+平台压缩+启动迹象) / watch=骨架成立等信号 / drop=基因弱或结构不完整",
  "tiers": {
   "first": [
-   "000930",
-   "001322",
-   "002096",
-   "002441",
-   "600310",
-   "600609",
-   "600894"
+   "002063",
+   "002609"
   ],
   "watch": [
    "000407",
    "000715",
    "000839",
    "000848",
-   "002063",
+   "000930",
+   "001322",
    "002091",
+   "002096",
    "002321",
+   "002441",
    "002449",
    "002593",
-   "002609",
    "300022",
    "300181",
    "301049",
    "600300",
+   "600310",
    "600461",
+   "600609",
    "600621",
+   "600894",
    "600975",
    "600982",
    "603227",
@@ -70,7 +70,8 @@
    "tier_reason": "结构不完整：均线发散趋势未收敛",
    "fire_score": 1,
    "fire_note": "线索0分+集群1分",
-   "cluster": "孤立题材"
+   "cluster": "孤立题材",
+   "pool_flow": "cluster_exit·等轮动"
   },
   {
    "code": "000407",
@@ -95,7 +96,8 @@
    "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
    "fire_score": 1,
    "fire_note": "线索0分+集群1分",
-   "cluster": "孤立题材"
+   "cluster": "孤立题材",
+   "pool_flow": "cluster_exit·等轮动"
   },
   {
    "code": "000523",
@@ -145,7 +147,8 @@
    "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
    "fire_score": 1,
    "fire_note": "线索0分+集群1分",
-   "cluster": "孤立题材"
+   "cluster": "孤立题材",
+   "pool_flow": "cluster_exit·等轮动"
   },
   {
    "code": "000839",
@@ -220,7 +223,8 @@
    "tier_reason": "基因弱/悬空：多条件不满足",
    "fire_score": 1,
    "fire_note": "线索0分+集群1分",
-   "cluster": "孤立题材"
+   "cluster": "孤立题材",
+   "pool_flow": "cluster_exit·等轮动"
   },
   {
    "code": "000930",
@@ -270,7 +274,8 @@
    "tier_reason": "集群外孤立题材[智能家居+华为概]——板块不热点火没用，f1留watch等集群",
    "fire_score": 1,
    "fire_note": "线索0分+集群1分",
-   "cluster": "孤立题材"
+   "cluster": "孤立题材",
+   "pool_flow": "cluster_exit·等轮动"
   },
   {
    "code": "002021",
@@ -295,7 +300,8 @@
    "tier_reason": "基因弱/悬空：多条件不满足",
    "fire_score": 1,
    "fire_note": "线索0分+集群1分",
-   "cluster": "孤立题材"
+   "cluster": "孤立题材",
+   "pool_flow": "cluster_exit·等轮动"
   },
   {
    "code": "002041",
@@ -320,7 +326,8 @@
    "tier_reason": "基因弱/悬空：多条件不满足",
    "fire_score": 1,
    "fire_note": "线索0分+集群1分",
-   "cluster": "孤立题材"
+   "cluster": "孤立题材",
+   "pool_flow": "cluster_exit·等轮动"
   },
   {
    "code": "002063",
@@ -495,7 +502,8 @@
    "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
    "fire_score": 1,
    "fire_note": "线索0分+集群1分",
-   "cluster": "孤立题材"
+   "cluster": "孤立题材",
+   "pool_flow": "cluster_exit·等轮动"
   },
   {
    "code": "002609",
@@ -595,7 +603,8 @@
    "tier_reason": "集群外孤立题材[节能环保+垃圾分]——板块不热点火没用，f5留watch等集群",
    "fire_score": 5,
    "fire_note": "线索4分+集群1分",
-   "cluster": "孤立题材"
+   "cluster": "孤立题材",
+   "pool_flow": "cluster_exit·等轮动"
   },
   {
    "code": "600101",
@@ -645,7 +654,8 @@
    "tier_reason": "基因弱/悬空：多条件不满足",
    "fire_score": 1,
    "fire_note": "线索0分+集群1分",
-   "cluster": "孤立题材"
+   "cluster": "孤立题材",
+   "pool_flow": "cluster_exit·等轮动"
   },
   {
    "code": "600300",
@@ -670,7 +680,8 @@
    "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
    "fire_score": 2,
    "fire_note": "线索1分+集群1分",
-   "cluster": "孤立题材"
+   "cluster": "孤立题材",
+   "pool_flow": "cluster_exit·等轮动"
   },
   {
    "code": "600310",
@@ -720,7 +731,8 @@
    "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
    "fire_score": 1,
    "fire_note": "线索0分+集群1分",
-   "cluster": "孤立题材"
+   "cluster": "孤立题材",
+   "pool_flow": "cluster_exit·等轮动"
   },
   {
    "code": "600609",
@@ -770,7 +782,8 @@
    "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
    "fire_score": 3,
    "fire_note": "线索2分+集群1分",
-   "cluster": "孤立题材"
+   "cluster": "孤立题材",
+   "pool_flow": "cluster_exit·等轮动"
   },
   {
    "code": "600894",
@@ -820,7 +833,8 @@
    "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
    "fire_score": 1,
    "fire_note": "线索0分+集群1分",
-   "cluster": "孤立题材"
+   "cluster": "孤立题材",
+   "pool_flow": "cluster_exit·等轮动"
   },
   {
    "code": "600982",
@@ -870,7 +884,8 @@
    "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
    "fire_score": 1,
    "fire_note": "线索0分+集群1分",
-   "cluster": "孤立题材"
+   "cluster": "孤立题材",
+   "pool_flow": "cluster_exit·等轮动"
   },
   {
    "code": "603515",
@@ -895,7 +910,8 @@
    "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
    "fire_score": 1,
    "fire_note": "线索0分+集群1分",
-   "cluster": "孤立题材"
+   "cluster": "孤立题材",
+   "pool_flow": "cluster_exit·等轮动"
   },
   {
    "code": "603848",
@@ -920,7 +936,8 @@
    "tier_reason": "骨架成立：部分条件满足，等待可验证信号",
    "fire_score": 3,
    "fire_note": "线索2分+集群1分",
-   "cluster": "孤立题材"
+   "cluster": "孤立题材",
+   "pool_flow": "cluster_exit·等轮动"
   },
   {
    "code": "688526",
@@ -945,7 +962,8 @@
    "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号",
    "fire_score": 1,
    "fire_note": "线索0分+集群1分",
-   "cluster": "孤立题材"
+   "cluster": "孤立题材",
+   "pool_flow": "cluster_exit·等轮动"
   }
  ],
  "exited_archive": [
