@@ -2,18 +2,18 @@
  "date": "2026-12-03",
  "env": "非弱市（盘前日更）",
  "version": "满弓扫描V1.0-patch14",
- "clusters": [
-  "AI应用/算力/AIDC/信创",
-  "AI硬件/眼镜/端侧",
-  "固态电池/锂电",
-  "消费/食品/零售",
-  "电力/能源",
-  "资源品涨价",
-  "机器人/人形机器人",
-  "军工/商业航天/低空",
-  "创新药/医药",
-  "雅下水电/民爆"
- ],
+ "clusters": {
+  "AI应用/算力/AIDC/信创": 49,
+  "AI硬件/眼镜/端侧": 32,
+  "固态电池/锂电": 26,
+  "消费/食品/零售": 19,
+  "电力/能源": 14,
+  "资源品涨价": 13,
+  "机器人/人形机器人": 10,
+  "军工/商业航天/低空": 8,
+  "创新药/医药": 9,
+  "雅下水电/民爆": 3
+ },
  "strong": [
   {
    "code": "600251",
@@ -3420,7 +3420,11 @@
    "mcap": 72.0,
    "cluster": "固态电池/锂电",
    "tier": "watch",
-   "fire_score": 6.0
+   "fire_score": 6.0,
+   "theme": "固态电池/锂电",
+   "volr": 1.04,
+   "limit_up": "本周1板",
+   "is_new": true
   },
   {
    "code": "600810",
@@ -3429,7 +3433,11 @@
    "mcap": 49.4,
    "cluster": "军工/商业航天/低空",
    "tier": "watch",
-   "fire_score": 6.0
+   "fire_score": 6.0,
+   "theme": "军工/商业航天/低空",
+   "volr": 1.03,
+   "limit_up": "本周1板",
+   "is_new": true
   },
   {
    "code": "001322",
@@ -3438,7 +3446,11 @@
    "mcap": 52.2,
    "cluster": "消费/食品/零售",
    "tier": "first",
-   "fire_score": 6.0
+   "fire_score": 6.0,
+   "theme": "消费/食品/零售",
+   "volr": 1.77,
+   "limit_up": "本周1板",
+   "is_new": true
   },
   {
    "code": "603227",
@@ -3447,7 +3459,11 @@
    "mcap": 69.4,
    "cluster": "电力/能源",
    "tier": "first",
-   "fire_score": 6.0
+   "fire_score": 6.0,
+   "theme": "电力/能源",
+   "volr": 0.99,
+   "limit_up": "本周1板",
+   "is_new": true
   },
   {
    "code": "",
@@ -3456,7 +3472,11 @@
    "mcap": 60.1,
    "cluster": "孤立题材",
    "tier": "watch",
-   "fire_score": 3
+   "fire_score": 3,
+   "theme": "孤立题材",
+   "volr": 1.51,
+   "limit_up": "本周1板",
+   "is_new": true
   },
   {
    "code": "600500",
@@ -3465,7 +3485,11 @@
    "mcap": 141.0,
    "cluster": "孤立题材",
    "tier": "watch",
-   "fire_score": 3.0
+   "fire_score": 3.0,
+   "theme": "孤立题材",
+   "volr": 1.45,
+   "limit_up": "本周1板",
+   "is_new": true
   },
   {
    "code": "002783",
@@ -3474,7 +3498,11 @@
    "mcap": 33.9,
    "cluster": "固态电池/锂电",
    "tier": "first",
-   "fire_score": 6.0
+   "fire_score": 6.0,
+   "theme": "固态电池/锂电",
+   "volr": 1.18,
+   "limit_up": "本周1板",
+   "is_new": true
   },
   {
    "code": "300641",
@@ -3483,7 +3511,11 @@
    "mcap": 58.8,
    "cluster": "固态电池/锂电",
    "tier": "watch",
-   "fire_score": 6.0
+   "fire_score": 6.0,
+   "theme": "固态电池/锂电",
+   "volr": 0.84,
+   "limit_up": "本周1板",
+   "is_new": true
   },
   {
    "code": "600212",
@@ -3492,7 +3524,11 @@
    "mcap": 27.2,
    "cluster": "固态电池/锂电",
    "tier": "watch",
-   "fire_score": 6.0
+   "fire_score": 6.0,
+   "theme": "固态电池/锂电",
+   "volr": 0.88,
+   "limit_up": "本周1板",
+   "is_new": true
   },
   {
    "code": "603169",
@@ -3501,7 +3537,11 @@
    "mcap": 61.5,
    "cluster": "电力/能源",
    "tier": "watch",
-   "fire_score": 6.0
+   "fire_score": 6.0,
+   "theme": "电力/能源",
+   "volr": 0.76,
+   "limit_up": "本周1板",
+   "is_new": true
   },
   {
    "code": "601678",
@@ -3510,7 +3550,11 @@
    "mcap": 92.7,
    "cluster": "固态电池/锂电",
    "tier": "watch",
-   "fire_score": 6.0
+   "fire_score": 6.0,
+   "theme": "固态电池/锂电",
+   "volr": 0.98,
+   "limit_up": "本周1板",
+   "is_new": true
   },
   {
    "code": "600470",
@@ -3519,7 +3563,11 @@
    "mcap": 22.6,
    "cluster": "资源品涨价",
    "tier": "watch",
-   "fire_score": 6.0
+   "fire_score": 6.0,
+   "theme": "资源品涨价",
+   "volr": 1.4,
+   "limit_up": "本周1板",
+   "is_new": true
   },
   {
    "code": "600579",
@@ -3528,7 +3576,11 @@
    "mcap": 43.0,
    "cluster": "机器人/人形机器人",
    "tier": "first",
-   "fire_score": 6.0
+   "fire_score": 6.0,
+   "theme": "机器人/人形机器人",
+   "volr": 1.06,
+   "limit_up": "本周1板",
+   "is_new": true
   },
   {
    "code": "002809",
@@ -3537,7 +3589,11 @@
    "mcap": 15.7,
    "cluster": "孤立题材",
    "tier": "watch",
-   "fire_score": 3.0
+   "fire_score": 3.0,
+   "theme": "孤立题材",
+   "volr": 1.67,
+   "limit_up": "本周1板",
+   "is_new": true
   },
   {
    "code": "600560",
@@ -3546,7 +3602,11 @@
    "mcap": 22.5,
    "cluster": "AI应用/算力/AIDC/信创",
    "tier": "first",
-   "fire_score": 6.0
+   "fire_score": 6.0,
+   "theme": "AI应用/算力/AIDC/信创",
+   "volr": 0.9,
+   "limit_up": "本周1板",
+   "is_new": true
   },
   {
    "code": "003017",
@@ -3555,7 +3615,11 @@
    "mcap": 18.6,
    "cluster": "AI硬件/眼镜/端侧",
    "tier": "watch",
-   "fire_score": 6.0
+   "fire_score": 6.0,
+   "theme": "AI硬件/眼镜/端侧",
+   "volr": 0.69,
+   "limit_up": "本周1板",
+   "is_new": true
   },
   {
    "code": "301212",
@@ -3564,7 +3628,11 @@
    "mcap": 20.3,
    "cluster": "孤立题材",
    "tier": "watch",
-   "fire_score": 3.0
+   "fire_score": 3.0,
+   "theme": "孤立题材",
+   "volr": 1.07,
+   "limit_up": "本周1板",
+   "is_new": true
   },
   {
    "code": "301518",
@@ -3573,7 +3641,11 @@
    "mcap": 27.2,
    "cluster": "孤立题材",
    "tier": "watch",
-   "fire_score": 3.0
+   "fire_score": 3.0,
+   "theme": "孤立题材",
+   "volr": 0.76,
+   "limit_up": "本周1板",
+   "is_new": true
   },
   {
    "code": "002383",
@@ -3582,7 +3654,11 @@
    "mcap": 45.6,
    "cluster": "AI应用/算力/AIDC/信创",
    "tier": "watch",
-   "fire_score": 6.0
+   "fire_score": 6.0,
+   "theme": "AI应用/算力/AIDC/信创",
+   "volr": 0.55,
+   "limit_up": "本周1板",
+   "is_new": true
   }
  ],
  "mid_count": 103,
