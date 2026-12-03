@@ -314,8 +314,8 @@
    "mcap": 36.1,
    "limit_up": 0,
    "volr": 1.23,
-   "target": "0.00元(现价的1.5倍)",
-   "shortboard": "量能不足，需等待放量确认",
+   "target": "",
+   "shortboard": "",
    "trigger": "升档=fire_score≥5且三因子不降级; 掉档=跌破0.00元(平台底×0.97)或启动点20交易日超时",
    "note": "score=1/3"
   },
@@ -410,8 +410,8 @@
    "mcap": 39.5,
    "limit_up": 0,
    "volr": 1.31,
-   "target": "0.00元(现价的1.5倍)",
-   "shortboard": "量能不足，需等待放量确认",
+   "target": "",
+   "shortboard": "",
    "trigger": "升档=fire_score≥5且三因子不降级; 掉档=跌破0.00元(平台底×0.97)或启动点20交易日超时",
    "note": "score=1/3"
   },
@@ -618,8 +618,8 @@
    "mcap": 53.4,
    "limit_up": 0,
    "volr": 1.31,
-   "target": "0.00元(现价的1.5倍)",
-   "shortboard": "量能不足，需等待放量确认",
+   "target": "",
+   "shortboard": "",
    "trigger": "升档=fire_score≥5且三因子不降级; 掉档=跌破0.00元(平台底×0.97)或启动点20交易日超时",
    "note": "score=1/3"
   }
