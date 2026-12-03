@@ -64,7 +64,8 @@
    "note": "score=2/3",
    "mode": "模式9-游资情绪驱动型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "000407",
@@ -83,7 +84,8 @@
    "note": "score=3/3",
    "mode": "模式8-控股股东变更型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "000523",
@@ -102,7 +104,8 @@
    "note": "score=2/3",
    "mode": "模式4-困境消息型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "000715",
@@ -121,7 +124,8 @@
    "note": "score=3/3",
    "mode": "模式4-困境消息型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "000839",
@@ -140,7 +144,8 @@
    "note": "score=2/3",
    "mode": "模式3-技术概念型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "B平台突破型"
   },
   {
    "code": "000848",
@@ -159,7 +164,8 @@
    "note": "score=3/3",
    "mode": "模式4-困境消息型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "000910",
@@ -178,7 +184,8 @@
    "note": "score=2/3",
    "mode": "模式9-游资情绪驱动型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "000930",
@@ -197,7 +204,8 @@
    "note": "score=2/3",
    "mode": "模式5-景气共振型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "001322",
@@ -216,7 +224,8 @@
    "note": "score=2/3",
    "mode": "模式3-技术概念型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "002021",
@@ -235,7 +244,8 @@
    "note": "score=2/3",
    "mode": "模式6-资源品涨价型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "002041",
@@ -254,7 +264,8 @@
    "note": "score=2/3",
    "mode": "模式6-资源品涨价型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "002063",
@@ -273,7 +284,8 @@
    "note": "score=2/3",
    "mode": "模式1-收购硬货型",
    "match": "3/5",
-   "is_new": false
+   "is_new": false,
+   "proto": "A底部型"
   },
   {
    "code": "002091",
@@ -292,7 +304,8 @@
    "note": "score=2/3",
    "mode": "模式9-游资情绪驱动型",
    "match": "3/5",
-   "is_new": false
+   "is_new": false,
+   "proto": "A底部型"
   },
   {
    "code": "002096",
@@ -311,7 +324,8 @@
    "note": "score=3/3",
    "mode": "模式1-收购硬货型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "002321",
@@ -330,7 +344,8 @@
    "note": "score=3/3",
    "mode": "模式6-资源品涨价型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "002441",
@@ -349,7 +364,8 @@
    "note": "score=3/3",
    "mode": "模式5-景气共振型",
    "match": "3/5",
-   "is_new": false
+   "is_new": false,
+   "proto": "A底部型"
   },
   {
    "code": "002449",
@@ -368,7 +384,8 @@
    "note": "score=1/3",
    "mode": "模式3-技术概念型",
    "match": "3/5",
-   "is_new": false
+   "is_new": false,
+   "proto": "A底部型"
   },
   {
    "code": "002593",
@@ -387,7 +404,8 @@
    "note": "score=3/3",
    "mode": "模式9-游资情绪驱动型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "002609",
@@ -406,7 +424,8 @@
    "note": "score=2/3",
    "mode": "模式3-技术概念型",
    "match": "3/5",
-   "is_new": false
+   "is_new": false,
+   "proto": "A底部型"
   },
   {
    "code": "300022",
@@ -425,7 +444,8 @@
    "note": "score=2/3",
    "mode": "模式3-技术概念型",
    "match": "3/5",
-   "is_new": false
+   "is_new": false,
+   "proto": "A底部型"
   },
   {
    "code": "300181",
@@ -444,7 +464,8 @@
    "note": "score=2/3",
    "mode": "模式4-困境消息型",
    "match": "3/5",
-   "is_new": false
+   "is_new": false,
+   "proto": "A底部型"
   },
   {
    "code": "301049",
@@ -463,7 +484,8 @@
    "note": "score=3/3",
    "mode": "模式4-困境消息型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "600101",
@@ -482,7 +504,8 @@
    "note": "score=1/3",
    "mode": "模式5-景气共振型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "600257",
@@ -501,7 +524,8 @@
    "note": "score=2/3",
    "mode": "模式4-困境消息型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "600300",
@@ -520,7 +544,8 @@
    "note": "score=3/3",
    "mode": "模式6-资源品涨价型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "600310",
@@ -539,7 +564,8 @@
    "note": "score=3/3",
    "mode": "模式5-景气共振型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "600461",
@@ -558,7 +584,8 @@
    "note": "score=2/3",
    "mode": "模式6-资源品涨价型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "600609",
@@ -577,7 +604,8 @@
    "note": "score=3/3",
    "mode": "模式5-景气共振型",
    "match": "3/5",
-   "is_new": false
+   "is_new": false,
+   "proto": "A底部型"
   },
   {
    "code": "600621",
@@ -596,7 +624,8 @@
    "note": "score=2/3",
    "mode": "模式5-景气共振型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "600894",
@@ -615,7 +644,8 @@
    "note": "score=3/3",
    "mode": "模式5-景气共振型",
    "match": "3/5",
-   "is_new": false
+   "is_new": false,
+   "proto": "A底部型"
   },
   {
    "code": "600975",
@@ -634,7 +664,8 @@
    "note": "score=3/3",
    "mode": "模式6-资源品涨价型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "600982",
@@ -653,7 +684,8 @@
    "note": "score=2/3",
    "mode": "模式5-景气共振型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "603227",
@@ -672,7 +704,8 @@
    "note": "score=2/3",
    "mode": "模式6-资源品涨价型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "603515",
@@ -691,7 +724,8 @@
    "note": "score=3/3",
    "mode": "模式3-技术概念型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "603848",
@@ -710,7 +744,8 @@
    "note": "score=2/3",
    "mode": "模式3-技术概念型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   },
   {
    "code": "688526",
@@ -729,7 +764,8 @@
    "note": "score=1/3",
    "mode": "模式9-游资情绪驱动型",
    "match": "3/5",
-   "is_new": true
+   "is_new": true,
+   "proto": "A底部型"
   }
  ],
  "exited_archive": []
