@@ -346,16 +346,14 @@
   {
    "code": "002984",
    "name": "森麒麟",
-   "last_date": "20261123",
+   "last_date": "20261203",
    "count": 1,
    "dates": [
     "20261123"
    ],
-   "last_zone": "底部区(初段拐头)",
+   "last_zone": "底部区(z=0贴线)",
    "last_gene": "模式7(3/5)+模式4(2/6)",
-   "last_grade": "无方向",
-   "date": "2026-12-03",
-   "tier": "first"
+   "last_grade": "中性偏弱"
   },
   {
    "code": "002223",
@@ -713,16 +711,14 @@
   {
    "code": "688083",
    "name": "中望软件",
-   "last_date": "20261129",
+   "last_date": "20261203",
    "count": 1,
    "dates": [
     "20261129"
    ],
-   "last_zone": "底部区(z=0)",
+   "last_zone": "横盘整理(修复初段·MA60未过)",
    "last_gene": "模式5（约70-75%拐点前兆已现）",
-   "last_grade": "第一梯队(first)",
-   "date": "2026-12-03",
-   "tier": "watch"
+   "last_grade": "中性偏弱"
   },
   {
    "code": "688638",
@@ -751,8 +747,10 @@
   {
    "code": "300637",
    "name": "扬帆新材",
-   "date": "2026-12-03",
-   "tier": "watch"
+   "last_date": "20261203",
+   "last_zone": "横盘整理(压缩待变·tight=1.03)",
+   "last_grade": "中性偏弱",
+   "count": 1
   }
  ]
 }
