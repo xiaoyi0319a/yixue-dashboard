@@ -381,12 +381,30 @@
    {
     "from": "底部区",
     "to": "放量突破",
-    "trigger": "放量(量比>1.2)站上13.8元"
+    "conditions": [
+     {
+      "text": "放量(量比>1.2)站上13.8元",
+      "met": false
+     },
+     {
+      "text": "Q4利润止跌确认",
+      "met": false
+     }
+    ]
    },
    {
     "from": "底部区",
     "to": "退潮",
-    "trigger": "跌破11.65低点"
+    "conditions": [
+     {
+      "text": "跌破11.65低点",
+      "met": false
+     },
+     {
+      "text": "Q4净利再降>30%",
+      "met": false
+     }
+    ]
    }
   ]
  },

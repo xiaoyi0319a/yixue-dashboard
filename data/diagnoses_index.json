@@ -353,7 +353,9 @@
    ],
    "last_zone": "底部区(初段拐头)",
    "last_gene": "模式7(3/5)+模式4(2/6)",
-   "last_grade": "无方向"
+   "last_grade": "无方向",
+   "date": "2026-12-03",
+   "tier": "first"
   },
   {
    "code": "002223",
@@ -718,7 +720,9 @@
    ],
    "last_zone": "底部区(z=0)",
    "last_gene": "模式5（约70-75%拐点前兆已现）",
-   "last_grade": "第一梯队(first)"
+   "last_grade": "第一梯队(first)",
+   "date": "2026-12-03",
+   "tier": "watch"
   },
   {
    "code": "688638",
@@ -747,7 +751,7 @@
   {
    "code": "300637",
    "name": "扬帆新材",
-   "date": "20261203",
+   "date": "2026-12-03",
    "tier": "watch"
   }
  ]

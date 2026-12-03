@@ -387,12 +387,30 @@
    {
     "from": "横盘整理",
     "to": "放量突破",
-    "trigger": "放量站上MA60(51.92)+量比>1.2"
+    "conditions": [
+     {
+      "text": "放量站上MA60(51.92)+量比>1.2",
+      "met": false
+     },
+     {
+      "text": "Q4扣非高增确认",
+      "met": false
+     }
+    ]
    },
    {
     "from": "横盘整理",
     "to": "退潮",
-    "trigger": "跌破46元前低"
+    "conditions": [
+     {
+      "text": "跌破46元前低",
+      "met": false
+     },
+     {
+      "text": "Q4扣非转负",
+      "met": false
+     }
+    ]
    }
   ]
  },
