@@ -4,12 +4,15 @@
  "version": "满弓扫描V1.0-patch14",
  "clusters": [
   "AI应用/算力/AIDC/信创",
-  "消费/食品/零售",
-  "固态电池/锂电",
   "AI硬件/眼镜/端侧",
+  "固态电池/锂电",
+  "消费/食品/零售",
   "电力/能源",
+  "资源品涨价",
+  "机器人/人形机器人",
+  "军工/商业航天/低空",
   "创新药/医药",
-  "资源品涨价"
+  "雅下水电/民爆"
  ],
  "strong": [
   {
@@ -3411,44 +3414,175 @@
  ],
  "elite": [
   {
-   "code": "002096",
-   "name": "易普力",
-   "dist_low": 5.3,
-   "mcap": 106.1,
-   "cluster": "雅下水电/民爆",
+   "code": "600328",
+   "name": "中盐化工",
+   "dist_low": 3.8,
+   "mcap": 72.0,
+   "cluster": "固态电池/锂电",
+   "tier": "watch",
    "fire_score": 6.0
   },
   {
-   "code": "000788",
-   "name": "北大医药",
-   "dist_low": 5.7,
-   "mcap": 27.8,
-   "cluster": "创新药/医药",
-   "fire_score": 4.0
+   "code": "600810",
+   "name": "神马股份",
+   "dist_low": 5.1,
+   "mcap": 49.4,
+   "cluster": "军工/商业航天/低空",
+   "tier": "watch",
+   "fire_score": 6.0
+  },
+  {
+   "code": "001322",
+   "name": "箭牌家居",
+   "dist_low": 6.1,
+   "mcap": 52.2,
+   "cluster": "消费/食品/零售",
+   "tier": "first",
+   "fire_score": 6.0
+  },
+  {
+   "code": "603227",
+   "name": "雪峰科技",
+   "dist_low": 6.2,
+   "mcap": 69.4,
+   "cluster": "电力/能源",
+   "tier": "first",
+   "fire_score": 6.0
   },
   {
    "code": "",
    "name": "深赛格",
    "dist_low": 7.2,
    "mcap": 60.1,
-   "cluster": "金融参股/化债",
-   "fire_score": 4
+   "cluster": "孤立题材",
+   "tier": "watch",
+   "fire_score": 3
   },
   {
-   "code": "002054",
-   "name": "德美化工",
-   "dist_low": 10.7,
-   "mcap": 29.6,
-   "cluster": "资源品涨价",
-   "fire_score": 4.0
+   "code": "600500",
+   "name": "中化国际",
+   "dist_low": 7.7,
+   "mcap": 141.0,
+   "cluster": "孤立题材",
+   "tier": "watch",
+   "fire_score": 3.0
   },
   {
-   "code": "003042",
-   "name": "中农联合",
-   "dist_low": 13.7,
-   "mcap": 16.4,
+   "code": "002783",
+   "name": "凯龙股份",
+   "dist_low": 8.1,
+   "mcap": 33.9,
+   "cluster": "固态电池/锂电",
+   "tier": "first",
+   "fire_score": 6.0
+  },
+  {
+   "code": "300641",
+   "name": "正丹股份",
+   "dist_low": 8.1,
+   "mcap": 58.8,
+   "cluster": "固态电池/锂电",
+   "tier": "watch",
+   "fire_score": 6.0
+  },
+  {
+   "code": "600212",
+   "name": "绿能慧充",
+   "dist_low": 8.4,
+   "mcap": 27.2,
+   "cluster": "固态电池/锂电",
+   "tier": "watch",
+   "fire_score": 6.0
+  },
+  {
+   "code": "603169",
+   "name": "兰石重装",
+   "dist_low": 8.5,
+   "mcap": 61.5,
+   "cluster": "电力/能源",
+   "tier": "watch",
+   "fire_score": 6.0
+  },
+  {
+   "code": "601678",
+   "name": "滨化股份",
+   "dist_low": 8.5,
+   "mcap": 92.7,
+   "cluster": "固态电池/锂电",
+   "tier": "watch",
+   "fire_score": 6.0
+  },
+  {
+   "code": "600470",
+   "name": "六国化工",
+   "dist_low": 10.5,
+   "mcap": 22.6,
    "cluster": "资源品涨价",
-   "fire_score": 4.0
+   "tier": "watch",
+   "fire_score": 6.0
+  },
+  {
+   "code": "600579",
+   "name": "中化装备",
+   "dist_low": 10.8,
+   "mcap": 43.0,
+   "cluster": "机器人/人形机器人",
+   "tier": "first",
+   "fire_score": 6.0
+  },
+  {
+   "code": "002809",
+   "name": "红墙股份",
+   "dist_low": 12.4,
+   "mcap": 15.7,
+   "cluster": "孤立题材",
+   "tier": "watch",
+   "fire_score": 3.0
+  },
+  {
+   "code": "600560",
+   "name": "金自天正",
+   "dist_low": 13.0,
+   "mcap": 22.5,
+   "cluster": "AI应用/算力/AIDC/信创",
+   "tier": "first",
+   "fire_score": 6.0
+  },
+  {
+   "code": "003017",
+   "name": "大洋生物",
+   "dist_low": 13.2,
+   "mcap": 18.6,
+   "cluster": "AI硬件/眼镜/端侧",
+   "tier": "watch",
+   "fire_score": 6.0
+  },
+  {
+   "code": "301212",
+   "name": "联盛化学",
+   "dist_low": 14.1,
+   "mcap": 20.3,
+   "cluster": "孤立题材",
+   "tier": "watch",
+   "fire_score": 3.0
+  },
+  {
+   "code": "301518",
+   "name": "长华化学",
+   "dist_low": 14.7,
+   "mcap": 27.2,
+   "cluster": "孤立题材",
+   "tier": "watch",
+   "fire_score": 3.0
+  },
+  {
+   "code": "002383",
+   "name": "合众思壮",
+   "dist_low": 14.9,
+   "mcap": 45.6,
+   "cluster": "AI应用/算力/AIDC/信创",
+   "tier": "watch",
+   "fire_score": 6.0
   }
  ],
  "mid_count": 103,
@@ -9208,6 +9342,6 @@
   "elapsed_sec": 103.4
  },
  "scan_source": "ifind_v2_get_stock_performance",
- "data_status": "W临时周更版·周一~周四窗口(12-03 14:25)——涨停池路径，量比池+题材全覆盖待明早日更补全",
+ "data_status": "W临时周更终版·周一~周四201只全量(12-03 15:10)——涨停池∪量比收紧全链路",
  "valid_from": "2026-12-04T07:15:00+08:00"
 }
