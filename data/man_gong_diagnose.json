@@ -1,56 +1,56 @@
 {
  "date": "2026-12-03",
  "version": "v2_simplified",
- "note": "V2.0匹配度分档：first=≥4/5, watch=2-3/5, drop=≤1/5",
+ "note": "规范分档：first=结构完整只差启动点(基因高+平台压缩+启动迹象) / watch=骨架成立等信号 / drop=基因弱或结构不完整",
  "tiers": {
   "first": [
    "000930",
    "001322",
-   "002321",
+   "002096",
    "002441",
-   "002449",
-   "002593",
-   "301049",
    "600310",
    "600609",
-   "600894",
-   "600982"
+   "600894"
   ],
   "watch": [
-   "000059",
    "000407",
-   "000523",
    "000715",
    "000839",
    "000848",
-   "000910",
-   "002021",
-   "002041",
    "002063",
    "002091",
-   "002096",
+   "002321",
+   "002449",
+   "002593",
    "002609",
    "300022",
    "300181",
-   "600101",
-   "600257",
+   "301049",
    "600300",
+   "600461",
    "600621",
    "600975",
+   "600982",
    "603227",
    "603515",
    "603848",
    "688526"
   ],
   "drop": [
-   "600461"
+   "000059",
+   "000523",
+   "000910",
+   "002021",
+   "002041",
+   "600101",
+   "600257"
   ]
  },
  "stocks": [
   {
    "code": "000059",
    "name": "华锦股份",
-   "tier": "watch",
+   "tier": "drop",
    "theme": "化工原料+东北振兴+中特估+破净",
    "dist_low": 13.6,
    "dist_high": -39.3,
@@ -58,15 +58,16 @@
    "mcap": 71.3,
    "limit_up": 1,
    "volr": 0,
-   "target": "6.81元(底部×1.5)",
-   "shortboard": "均线发散，趋势未收敛",
+   "target": "",
+   "shortboard": "",
    "trigger": "升档=fire_score≥5且三因子不降级; 掉档=跌破4.40元(平台底×0.97)或启动点20交易日超时",
    "note": "score=2/3",
    "mode": "模式9-游资情绪驱动型",
    "match": "2/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "市值71.3亿<100、点火(lu=1/volr=0)"
+   "match_reasons": "市值71.3亿<100、点火(lu=1/volr=0)",
+   "tier_reason": "结构不完整：均线发散趋势未收敛"
   },
   {
    "code": "000407",
@@ -87,12 +88,13 @@
    "match": "2/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "市值33.4亿<100、点火(lu=1/volr=0)"
+   "match_reasons": "市值33.4亿<100、点火(lu=1/volr=0)",
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
   },
   {
    "code": "000523",
    "name": "红棉股份",
-   "tier": "watch",
+   "tier": "drop",
    "theme": "新零售+代糖+啤酒概念+粤港自贸",
    "dist_low": 12.0,
    "dist_high": -41.7,
@@ -100,15 +102,16 @@
    "mcap": 51.2,
    "limit_up": 2,
    "volr": 0,
-   "target": "4.20元(底部×1.5)",
-   "shortboard": "均线发散，趋势未收敛",
+   "target": "",
+   "shortboard": "",
    "trigger": "升档=fire_score≥5且三因子不降级; 掉档=跌破2.72元(平台底×0.97)或启动点20交易日超时",
    "note": "score=2/3",
    "mode": "模式4-困境消息型",
    "match": "2/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "市值51.2亿<100、点火(lu=2/volr=0)"
+   "match_reasons": "市值51.2亿<100、点火(lu=2/volr=0)",
+   "tier_reason": "基因弱/悬空：多条件不满足"
   },
   {
    "code": "000715",
@@ -129,7 +132,8 @@
    "match": "2/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "市值27.5亿<100、点火(lu=1/volr=0)"
+   "match_reasons": "市值27.5亿<100、点火(lu=1/volr=0)",
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
   },
   {
    "code": "000839",
@@ -150,7 +154,8 @@
    "match": "3/5",
    "is_new": true,
    "proto": "B平台突破型",
-   "match_reasons": "题材6个、主线集群、点火(lu=1/volr=0)"
+   "match_reasons": "题材6个、主线集群、点火(lu=1/volr=0)",
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
   },
   {
    "code": "000848",
@@ -171,12 +176,13 @@
    "match": "3/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "市值78.0亿<100、距低6.6%、点火(lu=0/volr=2.09)"
+   "match_reasons": "市值78.0亿<100、距低6.6%、点火(lu=0/volr=2.09)",
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
   },
   {
    "code": "000910",
    "name": "大亚圣象",
-   "tier": "watch",
+   "tier": "drop",
    "theme": "破净+长期破净+风险提示",
    "dist_low": 14.0,
    "dist_high": -42.3,
@@ -184,15 +190,16 @@
    "mcap": 26.4,
    "limit_up": 4,
    "volr": 0,
-   "target": "7.26元(底部×1.5)",
-   "shortboard": "距低点偏远，安全边际薄",
+   "target": "",
+   "shortboard": "",
    "trigger": "升档=fire_score≥5且三因子不降级; 掉档=跌破4.69元(平台底×0.97)或启动点20交易日超时",
    "note": "score=2/3",
    "mode": "模式9-游资情绪驱动型",
    "match": "2/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "市值26.4亿<100、点火(lu=4/volr=0)"
+   "match_reasons": "市值26.4亿<100、点火(lu=4/volr=0)",
+   "tier_reason": "基因弱/悬空：多条件不满足"
   },
   {
    "code": "000930",
@@ -213,7 +220,8 @@
    "match": "5/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "题材5个、主线集群、市值84.5亿<100、距低7.3%、点火(lu=2/volr=0)"
+   "match_reasons": "题材5个、主线集群、市值84.5亿<100、距低7.3%、点火(lu=2/volr=0)",
+   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象"
   },
   {
    "code": "001322",
@@ -234,12 +242,13 @@
    "match": "4/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "主线集群、市值57.5亿<100、距低6.1%、点火(lu=2/volr=0)"
+   "match_reasons": "主线集群、市值57.5亿<100、距低6.1%、点火(lu=2/volr=0)",
+   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象"
   },
   {
    "code": "002021",
    "name": "中捷资源",
-   "tier": "watch",
+   "tier": "drop",
    "theme": "电商+猪肉概念+低价股",
    "dist_low": 9.1,
    "dist_high": -44.5,
@@ -247,20 +256,21 @@
    "mcap": 26.4,
    "limit_up": 2,
    "volr": 0,
-   "target": "3.30元(底部×1.5)",
-   "shortboard": "量能不足，需等待放量确认",
+   "target": "",
+   "shortboard": "",
    "trigger": "升档=fire_score≥5且三因子不降级; 掉档=跌破2.13元(平台底×0.97)或启动点20交易日超时",
    "note": "score=2/3",
    "mode": "模式6-资源品涨价型",
    "match": "3/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "市值26.4亿<100、距低9.1%、点火(lu=2/volr=0)"
+   "match_reasons": "市值26.4亿<100、距低9.1%、点火(lu=2/volr=0)",
+   "tier_reason": "基因弱/悬空：多条件不满足"
   },
   {
    "code": "002041",
    "name": "登海种业",
-   "tier": "watch",
+   "tier": "drop",
    "theme": "生态农业+乡村振兴+农业种植+转基因+粮食概念",
    "dist_low": 10.5,
    "dist_high": -32.1,
@@ -268,15 +278,16 @@
    "mcap": 75.4,
    "limit_up": 1,
    "volr": 0,
-   "target": "12.87元(底部×1.5)",
-   "shortboard": "量能不足，需等待放量确认",
+   "target": "",
+   "shortboard": "",
    "trigger": "升档=fire_score≥5且三因子不降级; 掉档=跌破8.32元(平台底×0.97)或启动点20交易日超时",
    "note": "score=2/3",
    "mode": "模式6-资源品涨价型",
    "match": "3/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "题材5个、市值75.4亿<100、点火(lu=1/volr=0)"
+   "match_reasons": "题材5个、市值75.4亿<100、点火(lu=1/volr=0)",
+   "tier_reason": "基因弱/悬空：多条件不满足"
   },
   {
    "code": "002063",
@@ -297,7 +308,8 @@
    "match": "2/5",
    "is_new": false,
    "proto": "A底部型",
-   "match_reasons": "题材14个、主线集群"
+   "match_reasons": "题材14个、主线集群",
+   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号"
   },
   {
    "code": "002091",
@@ -318,12 +330,13 @@
    "match": "2/5",
    "is_new": false,
    "proto": "A底部型",
-   "match_reasons": "主线集群、距低4.4%"
+   "match_reasons": "主线集群、距低4.4%",
+   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号"
   },
   {
    "code": "002096",
    "name": "易普力",
-   "tier": "watch",
+   "tier": "first",
    "theme": "军工+军民融合+民爆+机器人概念",
    "dist_low": 5.3,
    "dist_high": -41.6,
@@ -339,12 +352,13 @@
    "match": "3/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "主线集群、距低5.3%、点火(lu=1/volr=1.23)"
+   "match_reasons": "主线集群、距低5.3%、点火(lu=1/volr=1.23)",
+   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象"
   },
   {
    "code": "002321",
    "name": "华英农业",
-   "tier": "first",
+   "tier": "watch",
    "theme": "食品安全+生态农业+新零售+预制菜+鸡肉概念",
    "dist_low": 9.4,
    "dist_high": -39.0,
@@ -360,7 +374,8 @@
    "match": "4/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "题材5个、市值37.5亿<100、距低9.4%、点火(lu=3/volr=0)"
+   "match_reasons": "题材5个、市值37.5亿<100、距低9.4%、点火(lu=3/volr=0)",
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
   },
   {
    "code": "002441",
@@ -381,12 +396,13 @@
    "match": "4/5",
    "is_new": false,
    "proto": "A底部型",
-   "match_reasons": "题材9个、主线集群、市值44.9亿<100、点火(lu=1/volr=0)"
+   "match_reasons": "题材9个、主线集群、市值44.9亿<100、点火(lu=1/volr=0)",
+   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象"
   },
   {
    "code": "002449",
    "name": "国星光电",
-   "tier": "first",
+   "tier": "watch",
    "theme": "LED+智能穿戴+人工智能+国产芯片+半导体+第三代半导体+AI眼镜+华为+小米+汽车电子",
    "dist_low": 9.7,
    "dist_high": -39.9,
@@ -402,12 +418,13 @@
    "match": "4/5",
    "is_new": false,
    "proto": "A底部型",
-   "match_reasons": "题材10个、主线集群、市值36.1亿<100、距低9.7%"
+   "match_reasons": "题材10个、主线集群、市值36.1亿<100、距低9.7%",
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
   },
   {
    "code": "002593",
    "name": "日上集团",
-   "tier": "first",
+   "tier": "watch",
    "theme": "物联网+一带一路+胎压监测+中俄贸易+福建自贸区",
    "dist_low": 9.7,
    "dist_high": -44.1,
@@ -423,7 +440,8 @@
    "match": "4/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "题材5个、市值31.4亿<100、距低9.7%、点火(lu=2/volr=0)"
+   "match_reasons": "题材5个、市值31.4亿<100、距低9.7%、点火(lu=2/volr=0)",
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
   },
   {
    "code": "002609",
@@ -444,7 +462,8 @@
    "match": "3/5",
    "is_new": false,
    "proto": "A底部型",
-   "match_reasons": "题材12个、主线集群、市值47.2亿<100"
+   "match_reasons": "题材12个、主线集群、市值47.2亿<100",
+   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号"
   },
   {
    "code": "300022",
@@ -465,7 +484,8 @@
    "match": "3/5",
    "is_new": false,
    "proto": "A底部型",
-   "match_reasons": "题材6个、主线集群、市值36.7亿<100"
+   "match_reasons": "题材6个、主线集群、市值36.7亿<100",
+   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号"
   },
   {
    "code": "300181",
@@ -486,12 +506,13 @@
    "match": "2/5",
    "is_new": false,
    "proto": "A底部型",
-   "match_reasons": "市值85.4亿<100、距低2.3%"
+   "match_reasons": "市值85.4亿<100、距低2.3%",
+   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号"
   },
   {
    "code": "301049",
    "name": "超越科技",
-   "tier": "first",
+   "tier": "watch",
    "theme": "节能环保+垃圾分类+医废处理+汽车拆解+动力电池回收",
    "dist_low": 8.7,
    "dist_high": -39.7,
@@ -507,12 +528,13 @@
    "match": "4/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "题材5个、市值16.1亿<100、距低8.7%、点火(lu=0/volr=1.89)"
+   "match_reasons": "题材5个、市值16.1亿<100、距低8.7%、点火(lu=0/volr=1.89)",
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
   },
   {
    "code": "600101",
    "name": "明星电力",
-   "tier": "watch",
+   "tier": "drop",
    "theme": "成渝特区+西部大开发+充电桩+天然气+绿色电力+电池技术+油气资源",
    "dist_low": 10.9,
    "dist_high": -38.1,
@@ -520,20 +542,21 @@
    "mcap": 39.5,
    "limit_up": 0,
    "volr": 1.31,
-   "target": "10.80元(底部×1.5)",
-   "shortboard": "量能不足，需等待放量确认",
+   "target": "",
+   "shortboard": "",
    "trigger": "升档=fire_score≥5且三因子不降级; 掉档=跌破6.98元(平台底×0.97)或启动点20交易日超时",
    "note": "score=1/3",
    "mode": "模式5-景气共振型",
    "match": "2/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "题材7个、市值39.5亿<100"
+   "match_reasons": "题材7个、市值39.5亿<100",
+   "tier_reason": "基因弱/悬空：多条件不满足"
   },
   {
    "code": "600257",
    "name": "大湖股份",
-   "tier": "watch",
+   "tier": "drop",
    "theme": "节能环保+养老+电商+白酒+水产+预制菜+民营医院",
    "dist_low": 11.4,
    "dist_high": -42.5,
@@ -541,15 +564,16 @@
    "mcap": 22.2,
    "limit_up": 0,
    "volr": 1.69,
-   "target": "7.30元(底部×1.5)",
-   "shortboard": "量能不足，需等待放量确认",
+   "target": "",
+   "shortboard": "",
    "trigger": "升档=fire_score≥5且三因子不降级; 掉档=跌破4.72元(平台底×0.97)或启动点20交易日超时",
    "note": "score=2/3",
    "mode": "模式4-困境消息型",
    "match": "3/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "题材7个、市值22.2亿<100、点火(lu=0/volr=1.69)"
+   "match_reasons": "题材7个、市值22.2亿<100、点火(lu=0/volr=1.69)",
+   "tier_reason": "基因弱/悬空：多条件不满足"
   },
   {
    "code": "600300",
@@ -570,7 +594,8 @@
    "match": "3/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "题材7个、市值50.6亿<100、点火(lu=0/volr=1.65)"
+   "match_reasons": "题材7个、市值50.6亿<100、点火(lu=0/volr=1.65)",
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
   },
   {
    "code": "600310",
@@ -591,12 +616,13 @@
    "match": "4/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "题材8个、主线集群、市值60.2亿<100、点火(lu=1/volr=0)"
+   "match_reasons": "题材8个、主线集群、市值60.2亿<100、点火(lu=1/volr=0)",
+   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象"
   },
   {
    "code": "600461",
    "name": "洪城环境",
-   "tier": "drop",
+   "tier": "watch",
    "theme": "节能环保+天然气+垃圾分类",
    "dist_low": 0.9,
    "dist_high": -21.6,
@@ -604,15 +630,16 @@
    "mcap": 119.0,
    "limit_up": 0,
    "volr": 1.24,
-   "target": "",
-   "shortboard": "",
+   "target": "12.40元(底部×1.5)",
+   "shortboard": "题材数量偏少，需等待更多催化",
    "trigger": "升档=fire_score≥5且三因子不降级; 掉档=跌破8.04元(平台底×0.97)或启动点20交易日超时",
    "note": "score=2/3",
    "mode": "模式6-资源品涨价型",
    "match": "1/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "距低0.9%"
+   "match_reasons": "距低0.9%",
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
   },
   {
    "code": "600609",
@@ -633,7 +660,8 @@
    "match": "4/5",
    "is_new": false,
    "proto": "A底部型",
-   "match_reasons": "主线集群、市值41.2亿<100、距低8.6%、点火(lu=3/volr=0)"
+   "match_reasons": "主线集群、市值41.2亿<100、距低8.6%、点火(lu=3/volr=0)",
+   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象"
   },
   {
    "code": "600621",
@@ -654,7 +682,8 @@
    "match": "2/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "距低5.7%、点火(lu=2/volr=0)"
+   "match_reasons": "距低5.7%、点火(lu=2/volr=0)",
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
   },
   {
    "code": "600894",
@@ -675,7 +704,8 @@
    "match": "5/5",
    "is_new": false,
    "proto": "A底部型",
-   "match_reasons": "题材8个、主线集群、市值64.3亿<100、距低8.4%、点火(lu=1/volr=0)"
+   "match_reasons": "题材8个、主线集群、市值64.3亿<100、距低8.4%、点火(lu=1/volr=0)",
+   "tier_reason": "结构完整：基因匹配高+平台压缩充分+启动迹象"
   },
   {
    "code": "600975",
@@ -696,12 +726,13 @@
    "match": "2/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "市值57.4亿<100、点火(lu=1/volr=0)"
+   "match_reasons": "市值57.4亿<100、点火(lu=1/volr=0)",
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
   },
   {
    "code": "600982",
    "name": "宁波能源",
-   "tier": "first",
+   "tier": "watch",
    "theme": "新能源+光伏+风能+绿色电力",
    "dist_low": 6.3,
    "dist_high": -43.0,
@@ -717,7 +748,8 @@
    "match": "4/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "主线集群、市值48.8亿<100、距低6.3%、点火(lu=1/volr=0)"
+   "match_reasons": "主线集群、市值48.8亿<100、距低6.3%、点火(lu=1/volr=0)",
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
   },
   {
    "code": "603227",
@@ -738,7 +770,8 @@
    "match": "3/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "市值74.6亿<100、距低6.2%、点火(lu=1/volr=1.41)"
+   "match_reasons": "市值74.6亿<100、距低6.2%、点火(lu=1/volr=1.41)",
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
   },
   {
    "code": "603515",
@@ -759,7 +792,8 @@
    "match": "2/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "距低8.5%、点火(lu=0/volr=1.85)"
+   "match_reasons": "距低8.5%、点火(lu=0/volr=1.85)",
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
   },
   {
    "code": "603848",
@@ -780,7 +814,8 @@
    "match": "2/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "市值48.1亿<100、点火(lu=0/volr=2.11)"
+   "match_reasons": "市值48.1亿<100、点火(lu=0/volr=2.11)",
+   "tier_reason": "骨架成立：部分条件满足，等待可验证信号"
   },
   {
    "code": "688526",
@@ -801,7 +836,8 @@
    "match": "2/5",
    "is_new": true,
    "proto": "A底部型",
-   "match_reasons": "市值53.4亿<100、距低8.7%"
+   "match_reasons": "市值53.4亿<100、距低8.7%",
+   "tier_reason": "骨架成立：基因+平台就绪，等待量能点火信号"
   }
  ],
  "exited_archive": []
