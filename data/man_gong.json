@@ -3051,14 +3051,16 @@
    "name": "承德露露",
    "mcap": 75.4,
    "last": 7.61,
-   "theme": "食品+新零售+超级品牌",
+   "theme": "新零售(弱题材)",
    "dist_low": 6.6,
    "dist_high": -18.9,
    "ret20": -1.3,
    "volr": 2.43,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": true,
+   "theme_ok": false,
+   "note": "弱题材-待人工确认"
   },
   {
    "code": "000910",
@@ -3074,9 +3076,10 @@
   },
   {
    "code": "001322",
-   "name": "?",
+   "name": "箭牌家居",
    "is_new": true,
-   "theme": "待贴标"
+   "theme": "智能家居+华为概念+节能环保",
+   "theme_ok": true
   },
   {
    "code": "002021",
@@ -3109,20 +3112,22 @@
    "name": "江苏国泰",
    "mcap": 120.3,
    "last": 7.37,
-   "theme": "固态电池+有机硅+新材料+锂电池",
+   "theme": "新材料+锂电池+固态电池+超级电容",
    "dist_low": 4.4,
    "dist_high": -26.2,
    "ret20": -5.8,
    "volr": 1.46,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": false
+   "is_new": false,
+   "theme_ok": true
   },
   {
    "code": "002096",
-   "name": "?",
+   "name": "易普力",
    "is_new": true,
-   "theme": "待贴标"
+   "theme": "军工+军民融合+民爆+机器人概念",
+   "theme_ok": true
   },
   {
    "code": "002321",
@@ -3197,14 +3202,15 @@
    "name": "佐力药业",
    "mcap": 87.1,
    "last": 12.11,
-   "theme": "创新药+中药+CAR-T+精准医疗",
+   "theme": "中药+创新药+免疫治疗",
    "dist_low": 2.3,
    "dist_high": -35.1,
    "ret20": -3.7,
    "volr": 1.55,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": false
+   "is_new": false,
+   "theme_ok": true
   },
   {
    "code": "301049",
@@ -3281,14 +3287,15 @@
    "name": "洪城环境",
    "mcap": 120.0,
    "last": 8.29,
-   "theme": "环保+天然气+垃圾分类",
+   "theme": "节能环保+天然气+垃圾分类",
    "dist_low": 0.9,
    "dist_high": -21.6,
    "ret20": -5.0,
    "volr": 1.46,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true
+   "is_new": true,
+   "theme_ok": true
   },
   {
    "code": "600609",
@@ -3309,14 +3316,15 @@
    "name": "华鑫股份",
    "mcap": 128.6,
    "last": 11.95,
-   "theme": "券商+互联网金融+创投",
+   "theme": "互联网金融+券商概念+创投",
    "dist_low": 5.7,
    "dist_high": -35.0,
    "ret20": -4.9,
    "volr": 0.63,
    "limit_up": 2,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": true,
+   "theme_ok": true
   },
   {
    "code": "600894",
@@ -3351,20 +3359,22 @@
    "name": "宁波能源",
    "mcap": 48.5,
    "last": 4.37,
-   "theme": "绿色电力+抽水蓄能+光伏",
+   "theme": "新能源+光伏+风能+绿色电力",
    "dist_low": 6.3,
    "dist_high": -43.0,
    "ret20": -4.0,
    "volr": 0.51,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true
+   "is_new": true,
+   "theme_ok": true
   },
   {
    "code": "603227",
-   "name": "?",
+   "name": "雪峰科技",
    "is_new": true,
-   "theme": "待贴标"
+   "theme": "西部大开发+天然气+民爆+油气",
+   "theme_ok": true
   },
   {
    "code": "603515",
