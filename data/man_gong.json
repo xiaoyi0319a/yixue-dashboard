@@ -9560,5 +9560,7 @@
   "pool3_draw_ok": 36,
   "elapsed_sec": 103.4
  },
- "scan_source": "ifind_v2_get_stock_performance"
+ "scan_source": "ifind_v2_get_stock_performance",
+ "data_status": "VOID·手动应急重建版(降级事故+V3.0切换中断后三次手动补做)——非正式输出，2026-12-04 07:15 cron按V3.2正式跑后全量替换",
+ "valid_from": "2026-12-04T07:15:00+08:00"
 }
