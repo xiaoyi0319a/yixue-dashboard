@@ -605,6 +605,17 @@
     "state": "z=1,g=4零变化",
     "forecast": "寅日窗口,中性偏弱维持"
    }
+  },
+  {
+   "date": "2026-12-03",
+   "type": "diagnose",
+   "event": "看板JSON按Step7.4模板逐项对齐(复诊)",
+   "dims": {
+    "gene": null,
+    "state": "模板对齐",
+    "report": null,
+    "forecast": null
+   }
   }
  ],
  "gene": {

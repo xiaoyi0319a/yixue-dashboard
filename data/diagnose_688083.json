@@ -578,6 +578,17 @@
     "gene": null,
     "state": "严格按V1.3-patch14补齐"
    }
+  },
+  {
+   "date": "2026-12-03",
+   "type": "diagnose",
+   "event": "看板JSON按Step7.4模板逐项对齐(复诊)",
+   "dims": {
+    "gene": null,
+    "state": "模板对齐",
+    "report": null,
+    "forecast": null
+   }
   }
  ]
 }
