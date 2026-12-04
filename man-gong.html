@@ -75,6 +75,7 @@ body {
 
 /* ---------- 集群标签云 ---------- */
 .clusters { display: flex; flex-wrap: wrap; gap: 10px; }
+.chip-d { border-color: rgba(255,107,107,.5) !important; background: rgba(255,107,107,.07) !important; }
 .chip { display: inline-flex; align-items: baseline; gap: 8px; padding: 7px 16px;
     border: 1px solid rgba(232,196,106,.26); border-radius: 10px;
     background: linear-gradient(160deg, rgba(24,30,58,.55), rgba(10,13,28,.7));
@@ -328,23 +329,66 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
     }
 
     function render(d, diag) {
-        document.getElementById('mg-date').textContent = '数据日期 ' + d.date;
+        document.getElementById('mg-date').textContent = '数据日期 ' + d.date + (d.version ? ' · ' + d.version : '');
         document.getElementById('mg-env').textContent = d.env || '';
         document.getElementById('mg-note').textContent = d.note || '';
         if (d.attr_log) document.getElementById('mg-attr').textContent = d.attr_log;
 
         var html = '';
 
-        /* ---- 集群统计条 ---- */
-        var cl = d.clusters || {}, total = 0;
-        var chips = Object.keys(cl).map(function (k) {
-            total += cl[k];
-            return '<span class="chip"><span class="cname">' + k + '</span><span class="cnum">' + cl[k] + '</span></span>';
-        }).join('');
-        html += '<div class="kicker">集群分布<span class="cnt">共 ' + total + ' 只入集群</span></div>' +
-                '<div class="clusters">' + chips + '</div>';
+        /* ---- V2.0 漏斗总览条 ---- */
+        if (d.funnel && d.funnel.length) {
+            html += '<div class="kicker">满弓漏斗 V2.0<span class="cnt">题材→启动条件→9模式精选→分层盯盘</span></div>' +
+                '<div class="clusters">' + d.funnel.map(function (f) {
+                    return '<span class="chip"><span class="cname">' + f.stage + '</span><span class="cnum">' + f.n + '</span></span>';
+                }).join('<span style="color:var(--gold);padding:0 2px">→</span>') + '</div>';
+        }
 
-        /* ---- 三因子齐备·置顶精选区 ---- */
+        /* ---- 集群统计条（V2.0带D共振标记） ---- */
+        var clusters = d.clusters || [];
+        if (Array.isArray(clusters) && clusters.length) {
+            var total = 0, chips = clusters.map(function (c) {
+                total += c.n;
+                return '<span class="chip' + (c.D ? ' chip-d' : '') + '"><span class="cname">' + (c.D ? '🔥' : '') + c.name + '</span><span class="cnum">' + c.n + '</span></span>';
+            }).join('');
+            html += '<div class="kicker">集群分布<span class="cnt">共 ' + total + ' 只 · 🔥=近3日共振态（≥2只涨停）</span></div>' +
+                    '<div class="clusters">' + chips + '</div>';
+        } else {
+            var cl = d.clusters || {}, total2 = 0;
+            var chips2 = Object.keys(cl).map(function (k) {
+                total2 += cl[k];
+                return '<span class="chip"><span class="cname">' + k + '</span><span class="cnum">' + cl[k] + '</span></span>';
+            }).join('');
+            html += '<div class="kicker">集群分布<span class="cnt">共 ' + total2 + ' 只入集群</span></div>' +
+                    '<div class="clusters">' + chips2 + '</div>';
+        }
+
+        /* ---- V2.0 分层卡片渲染函数 ---- */
+        function v2Card(s) {
+            var dBadge = s.D ? '<span style="color:var(--gold);font-size:.85em">🔥D共振</span> ' : '';
+            var fireBadge = s.fire ? '<span style="color:#ff6b6b">🔥临界</span> ' : '';
+            var qdColor = s.qd_state === '临界🔥' ? '#ff6b6b' : (s.qd_state === '抬头' ? 'var(--gold-bright)' : 'var(--text-dim)');
+            return '<div class="elite-card">' +
+                '<div class="ec-head"><span class="ec-name">' + fireBadge + dBadge + s.name + '</span><span class="ec-code">' + s.code + '</span></div>' +
+                '<div class="ec-theme">' + s.cluster + ' · <b style="color:var(--cyan)">' + s.abc + '型</b> · ' + s.modes + '</div>' +
+                '<div class="ec-meta">启动条件: <b>' + s.qidong + '</b> <span style="color:' + qdColor + '">[' + s.qd_state + ']</span></div>' +
+                '<div class="ec-meta">距低 <b>' + fmt(s.dist_low) + '%</b> · 市值 ' + fmt(s.mcap) + '亿 · 量比 ' + fmt(s.volr, 2) + '</div>' +
+                '<div class="ec-meta">净利 ' + (s.profit_yoy != null ? '<b style="color:' + (s.profit_yoy > 0 ? '#7bed9f' : '#ff6b6b') + '">' + (s.profit_yoy > 0 ? '+' : '') + Math.round(s.profit_yoy) + '%</b>' : '—') + ' · PE ' + (s.pe != null ? fmt(s.pe, 0) : '—') + '</div>' +
+                '</div>';
+        }
+
+        /* ---- V2.0 第一梯队 + 近火观察 ---- */
+        var tiers = d.tiers || {};
+        if (tiers.first && tiers.first.length) {
+            html += '<div class="kicker">🥇 第一梯队<span class="cnt">最优先点火 · ' + tiers.first.length + '只 · 临界=资金已冒头，其他=弹簧压紧+量抬头</span></div>';
+            html += '<div class="elite-grid">' + tiers.first.map(v2Card).join('') + '</div>';
+        }
+        if (tiers.near_fire && tiers.near_fire.length) {
+            html += '<div class="kicker">⚡ 近火观察档<span class="cnt">万事俱备火柴在手边 · ' + tiers.near_fire.length + '只 · 按量比降序，>0.8最先点火</span></div>';
+            html += '<div class="elite-grid">' + tiers.near_fire.map(v2Card).join('') + '</div>';
+        }
+
+        /* ---- 旧版三因子精选区（兼容V1数据） ---- */
         var elite = d.elite || [];
         if (elite.length) {
             html += '<div class="kicker">三因子齐备 · 今日精选<span class="cnt">题材集群×底部位置×资金点火俱全·每日盘前更新</span></div>';
