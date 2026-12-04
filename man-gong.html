@@ -237,8 +237,7 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
         <h1>满弓名单</h1>
         <div class="sub" id="mg-date">数据加载中…</div>
         <div><span class="env" id="mg-env"></span></div>
-        <div style="margin-top:18px"><a href="man-gong-first-watch.txt" download style="display:inline-block;padding:10px 26px;border:1px solid var(--gold);border-radius:8px;color:var(--gold);text-decoration:none;font-size:.92em;letter-spacing:.12em">⬇ 下载满弓名单 txt</a></div>
-        <p class="note" id="mg-note"></p>
+        <div style="margin-top:18px"><button id="mg-copy-btn" onclick="copyWatchlist()" style="padding:10px 26px;border:1px solid var(--gold);border-radius:8px;color:var(--gold);background:transparent;cursor:pointer;font-size:.92em;letter-spacing:.12em">📋 复制当天名单</button></div>
     </div>
 
     <div id="mg-content">
@@ -332,7 +331,6 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
     function render(d, diag) {
         document.getElementById('mg-date').textContent = '数据日期 ' + d.date + (d.version ? ' · ' + d.version : '');
         document.getElementById('mg-env').textContent = d.env || '';
-        document.getElementById('mg-note').textContent = d.note || '';
         if (d.attr_log) document.getElementById('mg-attr').textContent = d.attr_log;
 
         var html = '';
@@ -443,6 +441,33 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
         gb.innerHTML = h;
     }
 
+    function copyWatchlist() {
+        if (!mainData) return;
+        var lines = [];
+        var t = mainData.tiers || {};
+        if (t.first && t.first.length) {
+            lines.push('【试盘档】');
+            t.first.forEach(function (s) { lines.push(s.name + ' ' + s.code); });
+        }
+        if (t.near_fire && t.near_fire.length) {
+            lines.push('');
+            lines.push('【观察档】');
+            t.near_fire.forEach(function (s) { lines.push(s.name + ' ' + s.code); });
+        }
+        var text = lines.join('\n');
+        var btn = document.getElementById('mg-copy-btn');
+        function ok() { btn.textContent = '✅ 已复制'; setTimeout(function () { btn.textContent = '📋 复制当天名单'; }, 2500); }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(ok).catch(function () { fallbackCopy(text); ok(); });
+        } else { fallbackCopy(text); ok(); }
+    }
+    function fallbackCopy(text) {
+        var ta = document.createElement('textarea');
+        ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+    }
     var mainData = null, diagData = null;
     function tryRender() {
         if (!mainData) return;
