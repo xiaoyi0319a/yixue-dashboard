@@ -450,22 +450,7 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
         var text = lines.join('\n');
         var btn = document.getElementById('mg-copy-btn');
         function ok() { btn.textContent = '✅ 已复制 ' + (t.first.length + (t.near_fire ? t.near_fire.length : 0)) + '只'; setTimeout(function () { btn.textContent = '📋 复制当天名单'; }, 2500); }
-        function fail() {
-            var old = document.getElementById('mg-manual-copy');
-            if (old) old.remove();
-            var box = document.createElement('div');
-            box.id = 'mg-manual-copy';
-            box.style.cssText = 'margin-top:12px;padding:12px;background:rgba(232,196,106,.06);border:1px dashed var(--gold);border-radius:8px';
-            box.innerHTML = '<div style="font-size:.8em;color:var(--gold);margin-bottom:6px">⚠️ 自动复制失败——长按下方文本全选复制：</div>';
-            var ta = document.createElement('textarea');
-            ta.readOnly = true;
-            ta.value = text;
-            ta.style.cssText = 'width:100%;height:180px;background:#0a0c18;color:var(--text);border:1px solid #2a2d42;border-radius:6px;padding:8px;font-size:13px;line-height:1.7';
-            ta.addEventListener('focus', function () { ta.select(); });
-            box.appendChild(ta);
-            btn.parentNode.appendChild(box);
-            ta.focus(); ta.select();
-        }
+        function fail() { btn.textContent = '❌ 复制失败，请重试'; setTimeout(function () { btn.textContent = '📋 复制当天名单'; }, 3000); }
         if (navigator.clipboard && navigator.clipboard.writeText) {
             navigator.clipboard.writeText(text).then(function () {
                 if (navigator.clipboard.readText) {
