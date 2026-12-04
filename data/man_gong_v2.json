@@ -49,7 +49,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "—",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "000032"
    },
    {
     "rng60": 56.75675675675676,
@@ -75,7 +76,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "风口依赖",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "000070"
    },
    {
     "rng60": 35.3448275862069,
@@ -101,7 +103,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "风口依赖·纯技术形态",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "000676"
    },
    {
     "rng60": 27.858081471747713,
@@ -127,7 +130,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "亏损×题材驱动",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "000782"
    },
    {
     "rng60": 28.849665246500315,
@@ -154,7 +158,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "风口依赖·周期见顶风险",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "000815"
    },
    {
     "rng60": 21.66998011928429,
@@ -181,7 +186,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "风口依赖·纯技术形态",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "000837"
    },
    {
     "rng60": 31.9870759289176,
@@ -206,7 +212,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "风口依赖",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "000922"
    },
    {
     "rng60": 26.722338204592916,
@@ -232,7 +239,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "风口依赖",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "000948"
    },
    {
     "rng60": 43.23293938238658,
@@ -259,7 +267,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "风口依赖·纯技术形态",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "001314"
    },
    {
     "rng60": 49.4047619047619,
@@ -286,7 +295,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "风口依赖·纯技术形态",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "002141"
    },
    {
     "rng60": 41.99004975124377,
@@ -312,7 +322,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "风口依赖",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "002194"
    },
    {
     "rng60": 44.70383275261325,
@@ -339,7 +350,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "风口依赖·纯技术形态",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "002213"
    },
    {
     "rng60": 45.42772861356933,
@@ -365,7 +377,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "风口依赖",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "002253"
    },
    {
     "rng60": 31.168478260869563,
@@ -392,7 +405,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "风口依赖·纯技术形态",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "002289"
    },
    {
     "rng60": 36.74059787849567,
@@ -419,7 +433,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "风口依赖·纯技术形态",
     "trigger": "近20日试盘涨停2次",
-    "fire": false
+    "fire": false,
+    "code": "002338"
    },
    {
     "rng60": 25.07042253521127,
@@ -446,7 +461,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "纯技术形态·亏损×题材驱动",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "002387"
    },
    {
     "rng60": 24.38672438672438,
@@ -471,7 +487,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "风口依赖",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "002406"
    },
    {
     "rng60": 51.870533837746954,
@@ -498,7 +515,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "风口依赖",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "002741"
    },
    {
     "rng60": 49.075630252100844,
@@ -524,7 +542,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "风口依赖",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "002757"
    },
    {
     "rng60": 28.19875776397516,
@@ -551,7 +570,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "纯技术形态·亏损×题材驱动",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "002896"
    },
    {
     "rng60": 31.863727454909817,
@@ -578,7 +598,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "亏损×题材驱动",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "300377"
    },
    {
     "rng60": 43.276450511945406,
@@ -605,7 +626,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "风口依赖·纯技术形态",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "300480"
    },
    {
     "rng60": 42.30127848804891,
@@ -632,7 +654,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "纯技术形态·亏损×题材驱动",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "301172"
    },
    {
     "rng60": 43.05799648506151,
@@ -659,7 +682,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "风口依赖·纯技术形态",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "600121"
    },
    {
     "rng60": 41.623711340206185,
@@ -685,7 +709,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "周期见顶风险",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "600189"
    },
    {
     "rng60": 58.823529411764696,
@@ -711,7 +736,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "商品价格波动",
     "trigger": "近20日试盘涨停2次",
-    "fire": false
+    "fire": false,
+    "code": "600227"
    },
    {
     "rng60": 29.35540069686412,
@@ -737,7 +763,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "风口依赖·纯技术形态",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "600366"
    },
    {
     "rng60": 33.07543520309479,
@@ -764,7 +791,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "风口依赖·纯技术形态",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "600525"
    },
    {
     "rng60": 56.291390728476834,
@@ -791,7 +819,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "风口依赖",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "600691"
    },
    {
     "rng60": 57.837150127226465,
@@ -817,7 +846,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "风口依赖·纯技术形态",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "603031"
    },
    {
     "rng60": 50.315789473684205,
@@ -844,7 +874,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "—",
     "trigger": "近20日试盘涨停2次",
-    "fire": false
+    "fire": false,
+    "code": "603203"
    },
    {
     "rng60": 31.172614712308818,
@@ -871,7 +902,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "纯技术形态",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "605389"
    },
    {
     "rng60": 49.78834912316066,
@@ -897,7 +929,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "风口依赖·周期见顶风险",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "688419"
    }
   ],
   "near_fire": [
@@ -925,7 +958,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "纯技术形态",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "000156"
    },
    {
     "rng60": 48.02110817941953,
@@ -950,7 +984,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "—",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "000607"
    },
    {
     "rng60": 42.284417549167934,
@@ -976,7 +1011,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "亏损×题材驱动",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "000756"
    },
    {
     "rng60": 35.43147208121828,
@@ -1002,7 +1038,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "—",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "000810"
    },
    {
     "rng60": 35.612082670906204,
@@ -1028,7 +1065,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "—",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "000908"
    },
    {
     "rng60": 26.172839506172842,
@@ -1053,7 +1091,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "周期见顶风险",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "002154"
    },
    {
     "rng60": 33.524904214559385,
@@ -1079,7 +1118,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "—",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "002628"
    },
    {
     "rng60": 25.872689938398352,
@@ -1104,7 +1144,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "亏损×题材驱动",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "002649"
    },
    {
     "rng60": 27.53792298716452,
@@ -1129,7 +1170,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "商品价格波动·亏损×题材驱动",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "002749"
    },
    {
     "rng60": 31.348684210526333,
@@ -1155,7 +1197,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "纯技术形态",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "002876"
    },
    {
     "rng60": 43.737166324435314,
@@ -1181,7 +1224,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "亏损×题材驱动",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "002988"
    },
    {
     "rng60": 34.71882640586797,
@@ -1207,7 +1251,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "纯技术形态",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "003019"
    },
    {
     "rng60": 44.25087108013936,
@@ -1233,7 +1278,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "—",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "600222"
    },
    {
     "rng60": 23.928571428571427,
@@ -1259,7 +1305,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "纯技术形态·亏损×题材驱动",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "600223"
    },
    {
     "rng60": 42.04843592330978,
@@ -1284,7 +1331,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "—",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "600360"
    },
    {
     "rng60": 30.505415162454863,
@@ -1309,7 +1357,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "—",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "600446"
    },
    {
     "rng60": 54.78468899521531,
@@ -1335,7 +1384,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "纯技术形态",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "600545"
    },
    {
     "rng60": 54.571759259259245,
@@ -1361,7 +1411,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "纯技术形态",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "600552"
    },
    {
     "rng60": 21.855345911949694,
@@ -1387,7 +1438,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "周期见顶风险",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "600628"
    },
    {
     "rng60": 32.873563218390814,
@@ -1412,7 +1464,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "周期见顶风险",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "600738"
    },
    {
     "rng60": 35.79545454545455,
@@ -1437,7 +1490,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "—",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "601519"
    },
    {
     "rng60": 42.78438030560271,
@@ -1463,7 +1517,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "纯技术形态·亏损×题材驱动",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "603005"
    },
    {
     "rng60": 28.220472440944892,
@@ -1489,7 +1544,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "纯技术形态",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "603072"
    },
    {
     "rng60": 42.17107132708156,
@@ -1515,7 +1571,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "纯技术形态·亏损×题材驱动",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "603380"
    },
    {
     "rng60": 24.861265260821312,
@@ -1541,7 +1598,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "亏损×题材驱动",
     "trigger": "近20日试盘涨停2次",
-    "fire": false
+    "fire": false,
+    "code": "603809"
    },
    {
     "rng60": 23.812949640287773,
@@ -1566,7 +1624,8 @@
     "target": "已过前高·看毕业40%",
     "shortboard": "—",
     "trigger": "近20日试盘涨停1次",
-    "fire": false
+    "fire": false,
+    "code": "603927"
    }
   ]
  },
