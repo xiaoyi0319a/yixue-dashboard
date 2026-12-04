@@ -116,7 +116,7 @@ macd: {
     <tr><td>DIF</td><td style="color:${d.macd.dif<0?'#3fb950':'#f85149'};font-weight:600">${d.macd.dif}</td><td>DIF 值</td></tr>
     <tr><td>DEA</td><td style="color:${d.macd.dea<0?'#3fb950':'#f85149'};font-weight:600">${d.macd.dea}</td><td>DEA 值</td></tr>
     <tr><td>柱 (DIF−DEA)×2</td><td style="color:${d.macd.bar<0?'#3fb950':'#f85149'};font-weight:600">${d.macd.bar}</td><td>${Math.abs(d.macd.bar)>20?'|柱|>20 极值档（柱体±3）':Math.abs(d.macd.bar)>10?'|柱|10~20（柱体±2）':Math.abs(d.macd.bar)>3?'|柱|3~10（柱体±1）':'|柱|<3（柱体0）'}</td></tr>
-    <tr class="hl"><td>交叉状态</td><td>${d.macd.dead_cross_day?('死叉延续 第'+d.macd.dead_cross_day+'日'):'非延续期'}</td><td>${d.macd.dead_cross_day?'非交叉首日 → 交叉分计 0':'交叉首日 → 查表1-A评分'}</td></tr>
+    <tr class="hl"><td>交叉状态</td><td>${(()=>{const st=d.macd.state||'';const g=st.match(/金叉第(\d+)日/);const dr=st.match(/死叉第(\d+)日/);if(g)return '金叉延续 第'+g[1]+'日';if(dr)return '死叉延续 第'+dr[1]+'日';return '非延续期'})()}</td><td>${(()=>{const st=d.macd.state||'';const g=st.match(/金叉第(\d+)日/);const dr=st.match(/死叉第(\d+)日/);if(g||dr)return '延续期 → 交叉分计0（非首日）';return '交叉首日 → 查表1-A评分'})()}</td></tr>
   </table></div>
   <p class="note" style="margin-top:8px">${d.macd.precheck_note||''}</p>`
 },
