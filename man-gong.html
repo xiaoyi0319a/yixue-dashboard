@@ -446,7 +446,10 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
     var mainData = null, diagData = null;
     function tryRender() {
         if (!mainData) return;
-        if (!mainData.strong || !mainData.strong.length) {
+        var tiers = mainData.tiers || {};
+        var hasFirst = tiers.first && tiers.first.length;
+        var hasNear = tiers.near_fire && tiers.near_fire.length;
+        if (!hasFirst && !hasNear) {
             emptyState('本周扫描未产生数据');
             return;
         }
