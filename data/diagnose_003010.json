@@ -1,0 +1,512 @@
+{
+ "stock": "003010 若羽臣",
+ "date": "2026-12-04",
+ "generated": "个股诊断V1.3-patch14·首诊·立体矩阵V0.1",
+ "version": "立体矩阵V0.1 · 诊断V1.3-patch14 · 看板V2",
+ "diagnose_meta": {
+  "snapshot_time": "2026-12-04 14:55",
+  "snapshot_price": 49.0,
+  "snapshot_pct": 0.0,
+  "close": 7.55,
+  "change_pct": 0.0,
+  "market_cap": "81.8亿",
+  "pe_ttm": 42.1,
+  "pb": 9.5,
+  "trigger": "首诊(老师点播14:40·对比问)",
+  "followed_qimen_version": "奇门大盘预测V4.1-patch51",
+  "baseline_ref": null,
+  "prev_diagnose": null,
+  "note": "电商代运营高增长(+65%营收/+121%净利)，AI应用共振集群，PE42已含高增长预期"
+ },
+ "matrix_grid": {
+  "zones": [
+   "底部区",
+   "横盘整理",
+   "放量突破",
+   "主升",
+   "退潮"
+  ],
+  "grades": [
+   "偏多",
+   "偏强",
+   "中性偏强",
+   "无方向",
+   "中性偏弱",
+   "偏弱",
+   "偏空"
+  ],
+  "current": {
+   "z": 1,
+   "g": 3,
+   "label": "横盘整理区×无方向"
+  },
+  "cells": {},
+  "note": "距低23.4%/量比0.82/振幅12.0%——B型平台+AI应用共振集群加持"
+ },
+ "matrix_L0": {
+  "v0": {
+   "value": 1,
+   "grade": "中性偏强",
+   "detail": "缩量0.82+AI应用共振+Q3高增——弱偏多"
+  },
+  "a_macd": {
+   "value": 1,
+   "detail": "个股无日内MACD明细，借大盘金叉第5日红柱放大=温和偏多"
+  },
+  "q_bias": -1,
+  "q_detail": "攻多：值符临日干/卖盘死门(卖压竭)；攻空：杜门闭塞/买盘伤门(买力虚)/生门远",
+  "cell": {
+   "key": "1_3"
+  }
+ },
+ "matrix_L1": {
+  "prototype": {
+   "match": "横盘整理·弹簧紧+共振集群",
+   "score_detail": "位置✅量能✅窄幅✅均线part(推断)",
+   "full_detail": "七维判定见view_state.judgment"
+  },
+  "gene": {
+   "pattern": "模式5-景气共振型(高)",
+   "match_detail": "净利+121%>20%线=M5高匹配；驱动=电商代运营行业β+AI营销叙事；代运营壁垒一般=匹配度折扣",
+   "full_detail": "品牌电商代运营(定位/运营/分销/营销/数据挖掘)，夫妻实控43%；营收35亿+65%为行业高β"
+  },
+  "report_update": {
+   "type": "regenerate",
+   "trigger": "首诊建档(无历史报告)",
+   "prev_date": null,
+   "changed_fields": [
+    "all"
+   ]
+  },
+  "report": {
+   "date": "2026-12-04",
+   "standing": "核心假设\"高增长(+65%营收/+121%净利)持续到2027\"为全部估值支撑；Q3已验证，下一次财报=证伪节点",
+   "plain_qa": {
+    "what": "若羽臣是帮品牌做电商生意的公司——店铺代运营/渠道分销/品牌营销/数据挖掘。夫妻店(王玉王文慧合计43%)。",
+    "expensive": "贵——PE42倍/PB9.5倍；但PEG约0.35(增速121%)，增速不滑坡就配得上；腰斩就不配。",
+    "story": "高增长电商代运营踩在AI应用风口上(数据挖掘/智能营销叙事)。真增长是真，但代运营壁垒一般——客户可随时换服务商。",
+    "worst": "最坏=2027年代运营价格战+客户流失——营收增速从+65%掉到+20%那天，42倍PE直接杀到25倍=-40%。"
+   },
+   "valuation_split": [
+    {
+     "part": "代运营主业",
+     "value": "50~60亿",
+     "basis": "2026E净利2.2亿×23-27倍"
+    },
+    {
+     "part": "AI应用溢价",
+     "value": "25~35亿",
+     "basis": "AI叙事+共振集群的情绪定价"
+    }
+   ],
+   "scenarios": [
+    {
+     "name": "乐观",
+     "prob": "25%",
+     "range": "65~78元",
+     "trigger": "AI板块持续+增速保持"
+    },
+    {
+     "name": "基准",
+     "prob": "50%",
+     "range": "52~60元",
+     "trigger": "增速放缓到+40%但板块还在",
+     "most_likely": true
+    },
+    {
+     "name": "悲观",
+     "prob": "25%",
+     "range": "35~42元",
+     "trigger": "增速腰斩+板块退潮双杀"
+    }
+   ],
+   "current_price_note": "49元在基准区间中枢——已含部分预期",
+   "weight_ranking": [
+    {
+     "change": "营收+65%高增",
+     "level": "底",
+     "contribution": "已兑现且真实"
+    },
+    {
+     "change": "AI应用叙事",
+     "level": "顶",
+     "contribution": "溢价来源——情绪属性"
+    },
+    {
+     "change": "净利+121%",
+     "level": "底",
+     "contribution": "利润弹性验证"
+    },
+    {
+     "change": "代运营壁垒",
+     "level": "雾",
+     "contribution": "行业低壁垒——长期威胁"
+    }
+   ],
+   "catalysts": [
+    {
+     "text": "AI应用板块行情延续",
+     "status": "进行中",
+     "note": "今日板块31只涨停=情绪顶点区"
+    },
+    {
+     "text": "下一份财报增速",
+     "status": "待验证",
+     "note": "2026年报=核心证伪节点"
+    },
+    {
+     "text": "大客户续约/新签",
+     "status": "未知",
+     "note": "代运营核心变量"
+    }
+   ],
+   "falsify": {
+    "condition": "单季营收增速<+30%或毛利率下降>3pct",
+    "status": "未触发"
+   },
+   "valid_nodes": [
+    {
+     "time": "2027-04",
+     "event": "2026年报",
+     "verify": "全年营收增速vs+65%",
+     "miss_action": "假设证伪→杀到25倍PE"
+    },
+    {
+     "time": "不定",
+     "event": "AI板块龙头破位",
+     "verify": "板块成交额萎缩50%",
+     "miss_action": "情绪溢价清零先跑"
+    }
+   ]
+  }
+ },
+ "matrix_L2": {
+  "active_risks": [
+   "退市指标风险(净资产1.23亿+连亏)",
+   "重组空窗期 indefinite",
+   "主业萎缩无造血"
+  ],
+  "vetoes": [],
+  "extreme_day": false
+ },
+ "fusion": {
+  "direction": "无方向",
+  "confidence": "中(板块热vs估值贵)",
+  "form": "弱偏多：AI应用风+业绩高增 vs 42倍PE无安全垫",
+  "verdict": "板块在就能涨，板块退潮第一个杀估值"
+ },
+ "pricing": {
+  "target_price": {
+   "sources": [
+    {
+     "source": "基本面估值",
+     "range": "70~85亿市值",
+     "basis": "2026E净利2.2亿×32-38倍PE"
+    },
+    {
+     "source": "启动特征量度",
+     "range": "60~66元",
+     "basis": "z=1平台突破1:1量度"
+    },
+    {
+     "source": "翻倍基因先例",
+     "range": "65~78元",
+     "basis": "模式5高β案例涨幅中位+40-60%"
+    }
+   ],
+   "overlap_zone": "65~70元(+33%~+43%)",
+   "divergence_note": "三源一致但全部依赖增速持续",
+   "confidence": "中低(板块依赖)"
+  },
+  "timing": {
+   "timing_window": "AI应用板块持续期=窗口期；板块龙头点火=最佳窗口",
+   "strength_check": "底盘一般(代运营壁垒弱)——目标价需板块风托着",
+   "tail_risk": "板块情绪退潮=高估值双杀"
+  }
+ },
+ "verdict": {
+  "dims_oneliner": {
+   "gene": "模式5高匹配——高增长真实但壁垒一般，AI叙事加成",
+   "state": "B型平台+共振集群，弹簧紧+量抬头",
+   "report": "首诊：增速若保持PEG合理；代运营价格战是长期威胁",
+   "forecast": "中性偏强——跟着AI应用板块走"
+  },
+  "key_risk": "增速滑坡——代运营2027年内卷加剧则+65%腰斩之日就是42倍PE杀估值之时",
+  "tracking": "AI应用板块成交额/季度营收增速/毛利率价格战迹象",
+  "summary": "若羽臣=AI应用风口上的电商代运营高增长票(+65%/+121%)，PE42贵但PEG≈0.35配得起——前提增速不滑坡。买它=买AI应用板块的情绪延续性。z=1×中性偏强。"
+ },
+ "qimen_reading": {
+  "gene": {
+   "palace": "艮八·值符·天蓬·杜门",
+   "reading": "值符临日干=壳有国资庇护是真底；杜门=注入之门当前闭塞，故事讲不动",
+   "conflict": "与模块A模式8'预期未死'一致——杜门解释为'时机未到'非'逻辑死了'"
+  },
+  "launch": {
+   "palace": "坎一·乙奇·螣蛇·伤门",
+   "reading": "买盘带伤=想买的资金被套或犹豫；螣蛇=买力虚（情绪单非实力单）",
+   "conflict": null
+  },
+  "report": {
+   "palace": "乾六·生门·太阴·天柱",
+   "reading": "生门在远方=利润兑现远；天柱破军=报告假设兑现需'破而后立'（先破净壳现状）",
+   "conflict": null
+  },
+  "direction": {
+   "palace": "巽四·庚金·九地·死门",
+   "reading": "卖盘入死地=抛压衰竭，下跌空间有限",
+   "conflict": "与fusion偏弱定级互证=弱平衡偏空但底部实"
+  }
+ },
+ "verification": null,
+ "view_gene": {
+  "total_lit": 5,
+  "total_partial": 2,
+  "total_vars": 9,
+  "top_pattern": "模式5-景气共振型(高)",
+  "note": "高增长真实+AI叙事加成；代运营壁垒一般=基因质量折扣",
+  "patterns": [
+   {
+    "id": "模式5",
+    "name": "景气共振型",
+    "top": true,
+    "lit_vars": 4,
+    "total_vars": 5,
+    "vars": [
+     {
+      "status": "lit",
+      "name": "业绩拐点",
+      "evidence": "净利+121%远超20%线"
+     },
+     {
+      "status": "lit",
+      "name": "下游景气",
+      "evidence": "电商代运营高β+AI营销"
+     },
+     {
+      "status": "part",
+      "name": "细分龙头",
+      "evidence": "代运营第二梯队"
+     },
+     {
+      "status": "lit",
+      "name": "市值适配",
+      "evidence": "81.8亿<150亿"
+     },
+     {
+      "status": "part",
+      "name": "内生升级",
+      "evidence": "数据挖掘/AI工具(叙事>实质)"
+     }
+    ]
+   },
+   {
+    "id": "模式9",
+    "name": "游资情绪型",
+    "top": false,
+    "lit_vars": 1,
+    "total_vars": 4,
+    "vars": [
+     {
+      "status": "lit",
+      "name": "板块热点",
+      "evidence": "AI应用共振中"
+     },
+     {
+      "status": "none",
+      "name": "无基本面",
+      "evidence": "有真营收35亿"
+     },
+     {
+      "status": "none",
+      "name": "小市值",
+      "evidence": "82亿"
+     },
+     {
+      "status": "none",
+      "name": "龙虎榜游资",
+      "evidence": "未查"
+     }
+    ]
+   }
+  ]
+ },
+ "view_state": {
+  "current_idx": 1,
+  "zones": [
+   {
+    "name": "底部区",
+    "range": "距低<15%缩量窄幅"
+   },
+   {
+    "name": "横盘整理区",
+    "range": "区间中部量能中性"
+   },
+   {
+    "name": "放量突破区",
+    "range": "量比>1.5+振幅破20%"
+   },
+   {
+    "name": "主升区",
+    "range": "放量上行趋势"
+   },
+   {
+    "name": "退潮区",
+    "range": "跌破横盘下沿"
+   }
+  ],
+  "judgment": [
+   {
+    "dim": "价格位置",
+    "status": "lit",
+    "value": "距低23.4%",
+    "evidence": "B型平台中部"
+   },
+   {
+    "dim": "量能",
+    "status": "lit",
+    "value": "量比0.82抬头",
+    "evidence": "近1.0=量将到位"
+   },
+   {
+    "dim": "均线结构",
+    "status": "lit",
+    "value": "平台粘合",
+    "evidence": "振幅12%窄幅"
+   },
+   {
+    "dim": "资金",
+    "status": "lit",
+    "value": "AI应用共振",
+    "evidence": "板块31只涨停近期最热集群"
+   },
+   {
+    "dim": "筹码",
+    "status": "part",
+    "value": "夫妻实控43%",
+    "evidence": "集中=弹性/减持风险并存"
+   },
+   {
+    "dim": "题材",
+    "status": "lit",
+    "value": "AI应用+电商",
+    "evidence": "真主线=AI应用(共振)；电商代运营是本体"
+   },
+   {
+    "dim": "基本面",
+    "status": "lit",
+    "value": "+65%/+121%",
+    "evidence": "高增真实；PE42贵"
+   },
+   {
+    "dim": "环境",
+    "status": "lit",
+    "value": "大盘金叉第5日",
+    "evidence": "动能衰减中=风在减弱"
+   }
+  ],
+  "transitions": [
+   {
+    "from": "底部区",
+    "to": "放量突破区",
+    "conditions": [
+     {
+      "text": "量比>1.5连续2日+板块共振",
+      "met": false
+     }
+    ]
+   },
+   {
+    "from": "底部区",
+    "to": "退潮区",
+    "conditions": [
+     {
+      "text": "跌破7.27横盘下沿3%(≈7.05)",
+      "met": false
+     }
+    ]
+   }
+  ],
+  "note": "z=0底部区上沿——距高仅-5.2%意味着它在区间顶部横盘，向上需放量过前高，向下有底部抬高支撑"
+ },
+ "daily_chain": [
+  {
+   "name": "① MACD底座",
+   "tag": "大盘映射",
+   "output": "金叉第5日新多段·红柱衰减中",
+   "formula": "借大盘状态(个股无日内MACD明细)"
+  },
+  {
+   "name": "② 柱体油门",
+   "tag": "个股",
+   "output": "量比0.69·缩量",
+   "formula": "5日均量/60日均量=0.69<1"
+  },
+  {
+   "name": "③ 奇门修正",
+   "tag": "问事局",
+   "output": "缩量0.82+AI应用共振+Q3高增——弱偏多",
+   "note": "值符临日干=托底"
+  },
+  {
+   "name": "④ 合成定级",
+   "tag": "fusion",
+   "output": "无方向",
+   "formula": "v0(-2)×a(+1)×q(-1)→7档第6档"
+  },
+  {
+   "name": "⑤ 三源目标价",
+   "tag": "pricing",
+   "output": "65~70元(+33%~+43%)",
+   "note": "依赖事件驱动"
+  },
+  {
+   "name": "⑥ 对账回填",
+   "tag": "verification",
+   "output": "首诊无回填",
+   "note": "下次点播自动对账"
+  }
+ ],
+ "todo_list": [
+  "AI应用板块成交额跟踪",
+  "下季财报营收增速",
+  "毛利率/价格战迹象"
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "v0": 1,
+   "a_macd": 1,
+   "q_bias": -1,
+   "pred": "无方向",
+   "actual": "--",
+   "hit": "待回填",
+   "error_type": "待回填",
+   "cell": "1_3"
+  }
+ ],
+ "prev_diagnose": null,
+ "timeline": [
+  {
+   "date": "2026-10-24",
+   "type": "earnings",
+   "event": "三季报：营收+65%/净利+121%",
+   "dims": {
+    "gene": "模式5高匹配",
+    "state": null,
+    "forecast": null,
+    "report": null
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "type": "diagnose",
+   "event": "诊断：横盘整理z1×中性偏强g3·首诊",
+   "dims": {
+    "gene": "模式5高",
+    "state": "z=1",
+    "forecast": "中性偏强",
+    "report": "增速持续=核心假设"
+   }
+  }
+ ]
+}

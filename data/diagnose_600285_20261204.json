@@ -1,0 +1,518 @@
+{
+ "stock": "600285 羚锐制药",
+ "date": "2026-12-04",
+ "generated": "个股诊断V1.3-patch14·首诊·立体矩阵V0.1",
+ "version": "立体矩阵V0.1 · 诊断V1.3-patch14 · 看板V2",
+ "diagnose_meta": {
+  "snapshot_time": "2026-12-04 14:55",
+  "snapshot_price": 23.5,
+  "snapshot_pct": 0.0,
+  "close": 7.55,
+  "change_pct": 0.0,
+  "market_cap": "133.7亿",
+  "pe_ttm": 17.6,
+  "pb": 3.9,
+  "trigger": "首诊(老师点播14:40·对比问)",
+  "followed_qimen_version": "奇门大盘预测V4.1-patch51",
+  "baseline_ref": null,
+  "prev_diagnose": null,
+  "note": "贴膏剂龙头(集群标签创新药=误挂)，Q3净利+26.7%超预期靠费用率优化，芬太尼贴剂入基药目录催化"
+ },
+ "matrix_grid": {
+  "zones": [
+   "底部区",
+   "横盘整理",
+   "放量突破",
+   "主升",
+   "退潮"
+  ],
+  "grades": [
+   "偏多",
+   "偏强",
+   "中性偏强",
+   "无方向",
+   "中性偏弱",
+   "偏弱",
+   "偏空"
+  ],
+  "current": {
+   "z": 1,
+   "g": 4,
+   "label": "横盘整理区×中性偏弱"
+  },
+  "cells": {},
+  "note": "距低27.3%/量比0.89/振幅10.3%——B型平台且平台全场最窄；临界已冒头"
+ },
+ "matrix_L0": {
+  "v0": {
+   "value": 0,
+   "grade": "中性偏弱",
+   "detail": "缩量0.89近中性+大盘红柱衰减+Q3超预期对冲——弱平衡"
+  },
+  "a_macd": {
+   "value": 1,
+   "detail": "个股无日内MACD明细，借大盘金叉第5日红柱放大=温和偏多"
+  },
+  "q_bias": -1,
+  "q_detail": "攻多：值符临日干/卖盘死门(卖压竭)；攻空：杜门闭塞/买盘伤门(买力虚)/生门远",
+  "cell": {
+   "key": "1_4"
+  }
+ },
+ "matrix_L1": {
+  "prototype": {
+   "match": "横盘整理·最窄平台+临界",
+   "score_detail": "位置✅量能✅窄幅✅均线part(推断)",
+   "full_detail": "七维判定见view_state.judgment"
+  },
+  "gene": {
+   "pattern": "模式5-景气共振型(低配·管理改善驱动)",
+   "match_detail": "净利+10%不到20%线=M5中匹配；真实驱动=费用率降3.9pct+Q3单季+26.7%；芬太尼透皮贴入2026基药目录=真催化",
+   "full_detail": "主业贴膏剂(通络祛痛膏/两只老虎)骨科龙头；老龄化疼痛管理刚需；非创新药(集群误挂需修正)"
+  },
+  "report_update": {
+   "type": "regenerate",
+   "trigger": "首诊建档(无历史报告)",
+   "prev_date": null,
+   "changed_fields": [
+    "all"
+   ]
+  },
+  "report": {
+   "date": "2026-12-04",
+   "standing": "核心假设'费用率优化驱动利润释放+基药目录放量'仍成立；Q3已验证前半段，基药放量待2027验证",
+   "plain_qa": {
+    "what": "羚锐制药是做膏药贴剂的——骨科贴膏(通络祛痛膏/两只老虎系列)占大头，外加心脑血管口服药；国内贴膏剂细分龙头。",
+    "expensive": "不贵——PE16倍/ROE21%，低于中药消费板块均值；但便宜的原因也清楚：营收增速只有3%的成长性折价。",
+    "story": "故事=①费用率下降3.9pct带来的利润弹性(Q3单季+26.7%已演示) ②芬太尼透皮贴剂2026年7月入国家基药目录→医院端放量=2027年的新增量。预期差=市场把它当中药 value股定价，Q3证明它有利润弹性。",
+    "worst": "最坏=营收持续失速(Q2单季-5.2%已示警)——费用率优化是一次性红利，营收不涨红利吃完就打回原形；暗伤是应收账款+55%快于收入。"
+   },
+   "valuation_split": [
+    {
+     "part": "主业贴膏估值",
+     "value": "120~140亿",
+     "basis": "2026E净利9.5亿×13-15倍(中药均值)"
+    },
+    {
+     "part": "基药放量期权",
+     "value": "20~40亿",
+     "basis": "芬太尼贴剂医院端渗透率提升的增量定价"
+    }
+   ],
+   "scenarios": [
+    {
+     "name": "乐观",
+     "prob": "25%",
+     "range": "30~36元",
+     "trigger": "基药放量超预期+医药板块轮动"
+    },
+    {
+     "name": "基准",
+     "prob": "55%",
+     "range": "24~28元",
+     "trigger": "费用率红利继续释放但营收平淡",
+     "most_likely": true
+    },
+    {
+     "name": "悲观",
+     "prob": "20%",
+     "range": "18~21元",
+     "trigger": "营收连续负增长+集采扩围贴膏剂"
+    }
+   ],
+   "current_price_note": "23.5元在基准区间中枢偏下——估值安全垫有但向上靠催化",
+   "weight_ranking": [
+    {
+     "change": "费用率优化",
+     "level": "底",
+     "contribution": "已兑现(Q3+26.7%)，可延续至2027"
+    },
+    {
+     "change": "基药目录放量",
+     "level": "顶",
+     "contribution": "未兑现·2027主看点，想象空间所在"
+    },
+    {
+     "change": "老龄化疼痛刚需",
+     "level": "底",
+     "contribution": "基本盘稳固但增速有限(+3%)"
+    },
+    {
+     "change": "Q3超预期情绪",
+     "level": "噪",
+     "contribution": "研报密集覆盖已部分定价"
+    }
+   ],
+   "catalysts": [
+    {
+     "text": "芬太尼贴剂医院准入/放量数据",
+     "status": "推进中",
+     "note": "2026年7月入基药后各级医院覆盖加速"
+    },
+    {
+     "text": "医药板块轮动",
+     "status": "待风",
+     "note": "创新药/中药轮动到贴膏细分才有板块β"
+    },
+    {
+     "text": "2026年报费用率",
+     "status": "待验证",
+     "note": "Q4费用率若继续降=红利延续"
+    }
+   ],
+   "falsify": {
+    "condition": "连续两季营收负增长且费用率降无可降",
+    "status": "半触发——Q2营收-5.2%已亮黄灯"
+   },
+   "valid_nodes": [
+    {
+     "time": "2027-04",
+     "event": "2026年报",
+     "verify": "营收增速回正+费用率降幅",
+     "miss_action": "假设降级→估值回落到15倍PE=18-21元"
+    },
+    {
+     "time": "2027-Q1",
+     "event": "芬太尼基药首季放量数据",
+     "verify": "贴剂条线增速",
+     "miss_action": "期权价值清零"
+    }
+   ]
+  }
+ },
+ "matrix_L2": {
+  "active_risks": [
+   "退市指标风险(净资产1.23亿+连亏)",
+   "重组空窗期 indefinite",
+   "主业萎缩无造血"
+  ],
+  "vetoes": [],
+  "extreme_day": false
+ },
+ "fusion": {
+  "direction": "中性偏弱",
+  "confidence": "中(基本面超预期vs市场层冷门)",
+  "form": "弱平衡：业绩底盘实但医药非共振集群，无板块风",
+  "verdict": "基本面向上+市场层无风=上下空间都有限"
+ },
+ "pricing": {
+  "target_price": {
+   "sources": [
+    {
+     "source": "基本面估值",
+     "range": "150~180亿市值",
+     "basis": "2026E净利9.5亿×16-19倍PE"
+    },
+    {
+     "source": "启动特征量度",
+     "range": "28~31元",
+     "basis": "z=1平台突破1:1量度"
+    },
+    {
+     "source": "翻倍基因先例",
+     "range": "30~36元",
+     "basis": "模式5案例涨幅中位+30-50%"
+    }
+   ],
+   "overlap_zone": "30~31元(+28%~+32%)",
+   "divergence_note": "三源收敛度较好——不靠板块情绪靠业绩兑现",
+   "confidence": "中"
+  },
+  "timing": {
+   "timing_window": "无板块风=窗口未开；基药放量数据或医药轮动=窗口",
+   "strength_check": "底盘实(ROE21%+现金10亿)——目标价不打折但时间周期延长",
+   "tail_risk": "集采扩围到贴膏剂=尾部风险"
+  }
+ },
+ "verdict": {
+  "summary": "羚锐=便宜(PE16)+扎实(ROE21%)+真催化(基药目录)但没有板块风的中药贴膏龙头。Q3的超预期是省出来的费用不是挣出来的营收——质量打八折。弹簧全场最紧(振幅10.3%)+临界已冒头，医药轮动或基药放量数据兑现即启动。买它=买便宜等风来，时间成本是最大敌人。z=1×中性偏弱。",
+  "dims_oneliner": {
+   "gene": "模式5低配——管理改善+基药催化",
+   "state": "最窄平台10.3%弹簧最紧+临界",
+   "report": "Q3超预期靠费用率；应收+55%暗伤",
+   "forecast": "中性偏弱——业绩托底无风涨不动"
+  },
+  "key_risk": "营收失速(Q2单季-5.2%)持续则费用率红利耗尽",
+  "tracking": "芬太尼基药放量(2027Q1)/应收回款/医药轮动"
+ },
+ "qimen_reading": {
+  "gene": {
+   "palace": "艮八·值符·天蓬·杜门",
+   "reading": "值符临日干=壳有国资庇护是真底；杜门=注入之门当前闭塞，故事讲不动",
+   "conflict": "与模块A模式8'预期未死'一致——杜门解释为'时机未到'非'逻辑死了'"
+  },
+  "launch": {
+   "palace": "坎一·乙奇·螣蛇·伤门",
+   "reading": "买盘带伤=想买的资金被套或犹豫；螣蛇=买力虚（情绪单非实力单）",
+   "conflict": null
+  },
+  "report": {
+   "palace": "乾六·生门·太阴·天柱",
+   "reading": "生门在远方=利润兑现远；天柱破军=报告假设兑现需'破而后立'（先破净壳现状）",
+   "conflict": null
+  },
+  "direction": {
+   "palace": "巽四·庚金·九地·死门",
+   "reading": "卖盘入死地=抛压衰竭，下跌空间有限",
+   "conflict": "与fusion偏弱定级互证=弱平衡偏空但底部实"
+  }
+ },
+ "verification": null,
+ "view_gene": {
+  "total_lit": 6,
+  "total_partial": 2,
+  "total_vars": 8,
+  "top_pattern": "模式5-景气共振(低配)",
+  "note": "管理改善驱动的利润释放+基药目录催化；不是硬景气是软实力",
+  "patterns": [
+   {
+    "id": "模式5",
+    "name": "景气共振型(低配)",
+    "top": true,
+    "lit_vars": 4,
+    "total_vars": 5,
+    "vars": [
+     {
+      "status": "lit",
+      "name": "细分龙头",
+      "evidence": "贴膏剂市占率领先"
+     },
+     {
+      "status": "part",
+      "name": "业绩拐点",
+      "evidence": "+10%不到20%线；Q3单季+26.7%接近"
+     },
+     {
+      "status": "lit",
+      "name": "下游景气",
+      "evidence": "老龄化疼痛管理刚需+基药扩容"
+     },
+     {
+      "status": "lit",
+      "name": "内生升级",
+      "evidence": "芬太尼透皮贴入基药"
+     },
+     {
+      "status": "part",
+      "name": "市值适配",
+      "evidence": "133.7亿在150亿线附近"
+     }
+    ]
+   },
+   {
+    "id": "模式3",
+    "name": "技术概念型",
+    "top": false,
+    "lit_vars": 2,
+    "total_vars": 3,
+    "vars": [
+     {
+      "status": "lit",
+      "name": "有真实技术",
+      "evidence": "经皮给药平台"
+     },
+     {
+      "status": "part",
+      "name": "技术突破",
+      "evidence": "芬太尼贴剂=高端仿制突破"
+     },
+     {
+      "status": "none",
+      "name": "市场覆盖少",
+      "evidence": "11月多篇研报覆盖"
+     }
+    ]
+   }
+  ]
+ },
+ "view_state": {
+  "current_idx": 1,
+  "zones": [
+   {
+    "name": "底部区",
+    "range": "距低<15%缩量窄幅"
+   },
+   {
+    "name": "横盘整理区",
+    "range": "区间中部量能中性"
+   },
+   {
+    "name": "放量突破区",
+    "range": "量比>1.5+振幅破20%"
+   },
+   {
+    "name": "主升区",
+    "range": "放量上行趋势"
+   },
+   {
+    "name": "退潮区",
+    "range": "跌破横盘下沿"
+   }
+  ],
+  "judgment": [
+   {
+    "dim": "价格位置",
+    "status": "lit",
+    "value": "距低27.3%",
+    "evidence": "B型平台中部偏上"
+   },
+   {
+    "dim": "量能",
+    "status": "lit",
+    "value": "量比0.89",
+    "evidence": "近中性，临界冒过头"
+   },
+   {
+    "dim": "均线结构",
+    "status": "part",
+    "value": "平台内",
+    "evidence": "振幅10.3%全场最窄=粘合极致"
+   },
+   {
+    "dim": "资金",
+    "status": "none",
+    "value": "医药非共振",
+    "evidence": "今日8共振集群无医药"
+   },
+   {
+    "dim": "筹码",
+    "status": "part",
+    "value": "实控人15.8%",
+    "evidence": "股权分散"
+   },
+   {
+    "dim": "题材",
+    "status": "lit",
+    "value": "基药目录+老龄化",
+    "evidence": "题材归因：主线=贴膏龙头+基药放量；创新药=误挂"
+   },
+   {
+    "dim": "基本面",
+    "status": "lit",
+    "value": "ROE21%/现金10亿",
+    "evidence": "质量扎实；暗伤=应收+55%"
+   },
+   {
+    "dim": "环境",
+    "status": "lit",
+    "value": "大盘金叉第5日",
+    "evidence": "新多段动能衰减"
+   }
+  ],
+  "transitions": [
+   {
+    "from": "底部区",
+    "to": "放量突破区",
+    "conditions": [
+     {
+      "text": "量比>1.5连续2日+板块共振",
+      "met": false
+     }
+    ]
+   },
+   {
+    "from": "底部区",
+    "to": "退潮区",
+    "conditions": [
+     {
+      "text": "跌破7.27横盘下沿3%(≈7.05)",
+      "met": false
+     }
+    ]
+   }
+  ],
+  "note": "z=0底部区上沿——距高仅-5.2%意味着它在区间顶部横盘，向上需放量过前高，向下有底部抬高支撑"
+ },
+ "daily_chain": [
+  {
+   "name": "① MACD底座",
+   "tag": "大盘映射",
+   "output": "金叉第5日新多段·红柱衰减中",
+   "formula": "借大盘状态(个股无日内MACD明细)"
+  },
+  {
+   "name": "② 柱体油门",
+   "tag": "个股",
+   "output": "量比0.69·缩量",
+   "formula": "5日均量/60日均量=0.69<1"
+  },
+  {
+   "name": "③ 奇门修正",
+   "tag": "问事局",
+   "output": "缩量0.89近中性+大盘红柱衰减+Q3超预期对冲——弱平衡",
+   "note": "值符临日干=托底"
+  },
+  {
+   "name": "④ 合成定级",
+   "tag": "fusion",
+   "output": "中性偏弱",
+   "formula": "v0(-2)×a(+1)×q(-1)→7档第6档"
+  },
+  {
+   "name": "⑤ 三源目标价",
+   "tag": "pricing",
+   "output": "30~31元(+28%~+32%)",
+   "note": "依赖事件驱动"
+  },
+  {
+   "name": "⑥ 对账回填",
+   "tag": "verification",
+   "output": "首诊无回填",
+   "note": "下次点播自动对账"
+  }
+ ],
+ "todo_list": [
+  "芬太尼基药放量跟踪(2027Q1)",
+  "应收账款回款(Q4)",
+  "医药板块轮动信号"
+ ],
+ "history": [
+  {
+   "date": "2026-12-04",
+   "v0": 0,
+   "a_macd": 1,
+   "q_bias": -1,
+   "pred": "中性偏弱",
+   "actual": "--",
+   "hit": "待回填",
+   "error_type": "待回填",
+   "cell": "1_4"
+  }
+ ],
+ "prev_diagnose": null,
+ "timeline": [
+  {
+   "date": "2026-07",
+   "type": "policy",
+   "event": "芬太尼透皮贴剂首次纳入国家基药目录",
+   "dims": {
+    "gene": "模式5催化",
+    "state": null,
+    "forecast": null,
+    "report": null
+   }
+  },
+  {
+   "date": "2026-10-24",
+   "type": "earnings",
+   "event": "三季报：Q3净利+26.7%超预期(费用率优化)",
+   "dims": {
+    "gene": null,
+    "state": null,
+    "forecast": null,
+    "report": null
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "type": "diagnose",
+   "event": "诊断：横盘整理z1×中性偏弱g4·首诊",
+   "dims": {
+    "gene": "模式5低配",
+    "state": "z=1",
+    "forecast": "中性偏弱",
+    "report": "费用率驱动超预期"
+   }
+  }
+ ]
+}

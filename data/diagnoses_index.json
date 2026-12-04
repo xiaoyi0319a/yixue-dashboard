@@ -763,6 +763,30 @@
    "last_zone": "底部区",
    "last_gene": "模式8",
    "last_grade": "偏弱"
+  },
+  {
+   "code": "600285",
+   "name": "羚锐制药",
+   "last_date": "2026-12-04",
+   "count": 1,
+   "dates": [
+    "20261204"
+   ],
+   "last_zone": "横盘整理",
+   "last_gene": "模式5-低配",
+   "last_grade": "中性偏弱"
+  },
+  {
+   "code": "003010",
+   "name": "若羽臣",
+   "last_date": "2026-12-04",
+   "count": 1,
+   "dates": [
+    "20261204"
+   ],
+   "last_zone": "横盘整理",
+   "last_gene": "模式5-高",
+   "last_grade": "中性偏强"
   }
  ]
 }
