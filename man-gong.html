@@ -488,6 +488,8 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
         document.body.removeChild(ta);
         return ok;
     }
+    window.copyWatchlist = copyWatchlist;
+    window.fallbackCopy = fallbackCopy;
     var mainData = null, diagData = null;
     function tryRender() {
         if (!mainData) return;
