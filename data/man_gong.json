@@ -3617,7 +3617,7 @@
    "tier": "watch",
    "fire_score": 6.0,
    "theme": "AI应用/算力/AIDC/信创",
-   "volr": null,
+   "volr": 1.89,
    "limit_up": "本周1板",
    "is_new": false
   },
@@ -3630,7 +3630,7 @@
    "tier": "watch",
    "fire_score": 6.0,
    "theme": "机器人/人形机器人",
-   "volr": null,
+   "volr": 0.93,
    "limit_up": "本周1板",
    "is_new": false
   },
@@ -3643,7 +3643,7 @@
    "tier": "watch",
    "fire_score": 6.0,
    "theme": "AI应用/算力/AIDC/信创",
-   "volr": null,
+   "volr": 2.05,
    "limit_up": "本周1板",
    "is_new": false
   },
@@ -3656,7 +3656,7 @@
    "tier": "watch",
    "fire_score": 6.0,
    "theme": "AI应用/算力/AIDC/信创",
-   "volr": null,
+   "volr": 1.91,
    "limit_up": "本周1板",
    "is_new": false
   },
@@ -3669,7 +3669,7 @@
    "tier": "watch",
    "fire_score": 6.0,
    "theme": "孤立题材",
-   "volr": null,
+   "volr": 2.74,
    "limit_up": "本周2板",
    "is_new": false
   },
@@ -3682,7 +3682,7 @@
    "tier": "watch",
    "fire_score": 6.0,
    "theme": "电力/能源",
-   "volr": null,
+   "volr": 2.49,
    "limit_up": "本周1板",
    "is_new": false
   },
@@ -3695,7 +3695,7 @@
    "tier": "watch",
    "fire_score": 6.0,
    "theme": "固态电池/锂电",
-   "volr": null,
+   "volr": 1.49,
    "limit_up": "本周1板",
    "is_new": false
   },
@@ -3708,7 +3708,7 @@
    "tier": "watch",
    "fire_score": 6.0,
    "theme": "AI应用/算力/AIDC/信创",
-   "volr": null,
+   "volr": 1.23,
    "limit_up": "本周1板",
    "is_new": false
   },
@@ -3721,7 +3721,7 @@
    "tier": "watch",
    "fire_score": 3.0,
    "theme": "孤立题材",
-   "volr": null,
+   "volr": 1.01,
    "limit_up": "本周1板",
    "is_new": false
   },
@@ -3734,7 +3734,7 @@
    "tier": "watch",
    "fire_score": 6.0,
    "theme": "孤立题材",
-   "volr": null,
+   "volr": 3.26,
    "limit_up": "本周2板",
    "is_new": false
   }
@@ -9534,5 +9534,6 @@
    "exit_date": "2026-12-04",
    "exit_reason": "sc_exit"
   }
- ]
+ ],
+ "volr_backfill_note": "2026-12-04 09:31 补录10只volr=v5均量/v60均量(mx区间日均口径)"
 }
