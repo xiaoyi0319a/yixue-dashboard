@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "env": "非弱市（盘前日更）",
  "version": "满弓扫描V1.0-patch14",
  "clusters": {
@@ -2743,7 +2743,7 @@
    "volr": 1.34,
    "limit_up": 0,
    "grade": "",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002186",
@@ -2757,7 +2757,7 @@
    "volr": 1.55,
    "limit_up": 0,
    "grade": "",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002967",
@@ -2771,7 +2771,7 @@
    "volr": 1.57,
    "limit_up": 0,
    "grade": "",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300797",
@@ -2785,7 +2785,7 @@
    "volr": 1.32,
    "limit_up": 0,
    "grade": "",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300883",
@@ -2799,7 +2799,7 @@
    "volr": 1.29,
    "limit_up": 0,
    "grade": "",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "605066",
@@ -2813,7 +2813,7 @@
    "volr": 1.35,
    "limit_up": 0,
    "grade": "",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002801",
@@ -2827,7 +2827,7 @@
    "volr": 1.54,
    "limit_up": 0,
    "grade": "",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600718",
@@ -2841,7 +2841,7 @@
    "volr": 1.24,
    "limit_up": 0,
    "grade": "",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300543",
@@ -2855,7 +2855,7 @@
    "volr": 1.22,
    "limit_up": 0,
    "grade": "",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603317",
@@ -2869,7 +2869,7 @@
    "volr": 1.28,
    "limit_up": 0,
    "grade": "",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300898",
@@ -2883,7 +2883,7 @@
    "volr": 1.3,
    "limit_up": 0,
    "grade": "",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301258",
@@ -2897,7 +2897,7 @@
    "volr": 1.27,
    "limit_up": 0,
    "grade": "",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301303",
@@ -2911,7 +2911,7 @@
    "volr": 1.21,
    "limit_up": 0,
    "grade": "",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "003015",
@@ -2925,7 +2925,7 @@
    "volr": 1.49,
    "limit_up": 0,
    "grade": "",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300161",
@@ -2939,7 +2939,7 @@
    "volr": 1.8,
    "limit_up": 0,
    "grade": "",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603043",
@@ -2953,7 +2953,7 @@
    "volr": 1.24,
    "limit_up": 0,
    "grade": "",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300603",
@@ -2967,7 +2967,7 @@
    "volr": 1.6,
    "limit_up": 0,
    "grade": "",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300188",
@@ -2981,7 +2981,7 @@
    "volr": 1.35,
    "limit_up": 0,
    "grade": "",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002062",
@@ -2995,7 +2995,7 @@
    "volr": 1.23,
    "limit_up": 0,
    "grade": "",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300849",
@@ -3009,12 +3009,12 @@
    "volr": 1.89,
    "limit_up": 0,
    "grade": "",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000059",
    "name": "华锦股份",
-   "is_new": true,
+   "is_new": false,
    "theme": "化工原料+东北振兴+中特估+破净",
    "theme_ok": false,
    "note": "弱题材-待人工确认",
@@ -3036,7 +3036,7 @@
   {
    "code": "000407",
    "name": "胜利股份",
-   "is_new": true,
+   "is_new": false,
    "theme": "天然气+并购重组+油气资源",
    "theme_ok": true,
    "ma20": 4.0452,
@@ -3057,7 +3057,7 @@
   {
    "code": "000715",
    "name": "中兴商业",
-   "is_new": true,
+   "is_new": false,
    "theme": "电商+内贸流通",
    "theme_ok": false,
    "note": "弱题材-待人工确认",
@@ -3079,7 +3079,7 @@
   {
    "code": "000910",
    "name": "大亚圣象",
-   "is_new": true,
+   "is_new": false,
    "theme": "破净+长期破净+风险提示",
    "theme_ok": false,
    "note": "弱题材-待人工确认",
@@ -3101,7 +3101,7 @@
   {
    "code": "001322",
    "name": "箭牌家居",
-   "is_new": true,
+   "is_new": false,
    "theme": "智能家居+华为概念+节能环保",
    "theme_ok": true,
    "ma20": 5.748,
@@ -3122,7 +3122,7 @@
   {
    "code": "002021",
    "name": "中捷资源",
-   "is_new": true,
+   "is_new": false,
    "theme": "电商+猪肉概念+低价股",
    "theme_ok": false,
    "note": "弱题材-待人工确认",
@@ -3144,7 +3144,7 @@
   {
    "code": "002041",
    "name": "登海种业",
-   "is_new": true,
+   "is_new": false,
    "theme": "生态农业+乡村振兴+农业种植+转基因+粮食概念",
    "theme_ok": true,
    "ma20": 9.3568,
@@ -3165,7 +3165,7 @@
   {
    "code": "002593",
    "name": "日上集团",
-   "is_new": true,
+   "is_new": false,
    "theme": "物联网+一带一路+胎压监测+中俄贸易+福建自贸区",
    "theme_ok": true,
    "ma20": 4.3818,
@@ -3195,7 +3195,7 @@
    "volr": 1.89,
    "limit_up": 0,
    "grade": "A底部候选·点火",
-   "is_new": true,
+   "is_new": false,
    "theme_ok": true,
    "ma20": 19.0373,
    "ma60": 19.0897,
@@ -3218,7 +3218,7 @@
    "volr": 1.69,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true,
+   "is_new": false,
    "theme_ok": true,
    "ma20": 5.1275,
    "ma60": 4.6515,
@@ -3241,7 +3241,7 @@
    "volr": 1.65,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true,
+   "is_new": false,
    "theme_ok": true,
    "ma20": 3.0745,
    "ma60": 3.0435,
@@ -3264,7 +3264,7 @@
    "volr": 1.24,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true,
+   "is_new": false,
    "theme_ok": true,
    "ma20": 8.7253,
    "ma60": 8.925,
@@ -3287,7 +3287,7 @@
    "volr": 0,
    "limit_up": 2,
    "grade": "A底部候选·点火",
-   "is_new": true,
+   "is_new": false,
    "theme_ok": true,
    "ma20": 13.1185,
    "ma60": 13.1318,
@@ -3310,7 +3310,7 @@
    "volr": 0,
    "limit_up": 1,
    "grade": "A底部候选·点火",
-   "is_new": true,
+   "is_new": false,
    "theme_ok": true,
    "ma20": 4.9942,
    "ma60": 4.9228,
@@ -3324,7 +3324,7 @@
   {
    "code": "603227",
    "name": "雪峰科技",
-   "is_new": true,
+   "is_new": false,
    "theme": "西部大开发+天然气+民爆+油气",
    "theme_ok": true,
    "ma20": 6.658,
@@ -3354,7 +3354,7 @@
    "volr": 1.85,
    "limit_up": 0,
    "grade": "A底部候选·点火",
-   "is_new": true,
+   "is_new": false,
    "theme_ok": true,
    "ma20": 16.103,
    "ma60": 15.0545,
@@ -3377,7 +3377,7 @@
    "volr": 2.11,
    "limit_up": 0,
    "grade": "A底部候选·点火",
-   "is_new": true,
+   "is_new": false,
    "theme_ok": true,
    "ma20": 12.7305,
    "ma60": 13.1523,
@@ -3400,7 +3400,7 @@
    "volr": 1.31,
    "limit_up": 0,
    "grade": "A底部候选",
-   "is_new": true,
+   "is_new": false,
    "theme_ok": true,
    "ma20": 12.303,
    "ma60": 11.8723,
@@ -3424,7 +3424,7 @@
    "theme": "固态电池/锂电",
    "volr": 1.04,
    "limit_up": "本周1板",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600810",
@@ -3437,7 +3437,7 @@
    "theme": "军工/商业航天/低空",
    "volr": 1.03,
    "limit_up": "本周1板",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "001322",
@@ -3450,7 +3450,7 @@
    "theme": "消费/食品/零售",
    "volr": 1.77,
    "limit_up": "本周1板",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603227",
@@ -3463,10 +3463,10 @@
    "theme": "电力/能源",
    "volr": 0.99,
    "limit_up": "本周1板",
-   "is_new": true
+   "is_new": false
   },
   {
-   "code": "",
+   "code": "000058",
    "name": "深赛格",
    "dist_low": 7.2,
    "mcap": 60.1,
@@ -3476,20 +3476,7 @@
    "theme": "孤立题材",
    "volr": 1.51,
    "limit_up": "本周1板",
-   "is_new": true
-  },
-  {
-   "code": "600500",
-   "name": "中化国际",
-   "dist_low": 7.7,
-   "mcap": 141.0,
-   "cluster": "孤立题材",
-   "tier": "watch",
-   "fire_score": 3.0,
-   "theme": "孤立题材",
-   "volr": 1.45,
-   "limit_up": "本周1板",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002783",
@@ -3502,7 +3489,7 @@
    "theme": "固态电池/锂电",
    "volr": 1.18,
    "limit_up": "本周1板",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300641",
@@ -3515,33 +3502,7 @@
    "theme": "固态电池/锂电",
    "volr": 0.84,
    "limit_up": "本周1板",
-   "is_new": true
-  },
-  {
-   "code": "600212",
-   "name": "绿能慧充",
-   "dist_low": 8.4,
-   "mcap": 27.2,
-   "cluster": "固态电池/锂电",
-   "tier": "watch",
-   "fire_score": 6.0,
-   "theme": "固态电池/锂电",
-   "volr": 0.88,
-   "limit_up": "本周1板",
-   "is_new": true
-  },
-  {
-   "code": "603169",
-   "name": "兰石重装",
-   "dist_low": 8.5,
-   "mcap": 61.5,
-   "cluster": "电力/能源",
-   "tier": "watch",
-   "fire_score": 6.0,
-   "theme": "电力/能源",
-   "volr": 0.76,
-   "limit_up": "本周1板",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "601678",
@@ -3554,7 +3515,7 @@
    "theme": "固态电池/锂电",
    "volr": 0.98,
    "limit_up": "本周1板",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600470",
@@ -3567,7 +3528,7 @@
    "theme": "资源品涨价",
    "volr": 1.4,
    "limit_up": "本周1板",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600579",
@@ -3580,7 +3541,7 @@
    "theme": "机器人/人形机器人",
    "volr": 1.06,
    "limit_up": "本周1板",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002809",
@@ -3593,7 +3554,7 @@
    "theme": "孤立题材",
    "volr": 1.67,
    "limit_up": "本周1板",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600560",
@@ -3606,20 +3567,7 @@
    "theme": "AI应用/算力/AIDC/信创",
    "volr": 0.9,
    "limit_up": "本周1板",
-   "is_new": true
-  },
-  {
-   "code": "003017",
-   "name": "大洋生物",
-   "dist_low": 13.2,
-   "mcap": 18.6,
-   "cluster": "AI硬件/眼镜/端侧",
-   "tier": "watch",
-   "fire_score": 6.0,
-   "theme": "AI硬件/眼镜/端侧",
-   "volr": 0.69,
-   "limit_up": "本周1板",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301212",
@@ -3632,7 +3580,7 @@
    "theme": "孤立题材",
    "volr": 1.07,
    "limit_up": "本周1板",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301518",
@@ -3645,7 +3593,7 @@
    "theme": "孤立题材",
    "volr": 0.76,
    "limit_up": "本周1板",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002383",
@@ -3658,7 +3606,7 @@
    "theme": "AI应用/算力/AIDC/信创",
    "volr": 0.55,
    "limit_up": "本周1板",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002268",
@@ -3671,7 +3619,7 @@
    "theme": "AI应用/算力/AIDC/信创",
    "volr": null,
    "limit_up": "本周1板",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301311",
@@ -3684,20 +3632,7 @@
    "theme": "机器人/人形机器人",
    "volr": null,
    "limit_up": "本周1板",
-   "is_new": true
-  },
-  {
-   "code": "002968",
-   "name": "新大正",
-   "dist_low": 16.7,
-   "mcap": 18.3,
-   "cluster": "AI应用/算力/AIDC/信创",
-   "tier": "watch",
-   "fire_score": 6.0,
-   "theme": "AI应用/算力/AIDC/信创",
-   "volr": null,
-   "limit_up": "本周1板",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002331",
@@ -3710,7 +3645,7 @@
    "theme": "AI应用/算力/AIDC/信创",
    "volr": null,
    "limit_up": "本周1板",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600728",
@@ -3723,7 +3658,7 @@
    "theme": "AI应用/算力/AIDC/信创",
    "volr": null,
    "limit_up": "本周1板",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "003007",
@@ -3736,7 +3671,7 @@
    "theme": "孤立题材",
    "volr": null,
    "limit_up": "本周2板",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002165",
@@ -3749,7 +3684,7 @@
    "theme": "电力/能源",
    "volr": null,
    "limit_up": "本周1板",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "605378",
@@ -3762,7 +3697,7 @@
    "theme": "固态电池/锂电",
    "volr": null,
    "limit_up": "本周1板",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002316",
@@ -3775,7 +3710,7 @@
    "theme": "AI应用/算力/AIDC/信创",
    "volr": null,
    "limit_up": "本周1板",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002058",
@@ -3788,7 +3723,7 @@
    "theme": "孤立题材",
    "volr": null,
    "limit_up": "本周1板",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603711",
@@ -3801,12 +3736,12 @@
    "theme": "孤立题材",
    "volr": null,
    "limit_up": "本周2板",
-   "is_new": true
+   "is_new": false
   }
  ],
  "mid_count": 103,
  "weak_count": 60,
- "prev_date": "2026-11-27",
+ "prev_date": "2026-12-03",
  "new_candidates": [
   {
    "code": "002598",
@@ -3819,7 +3754,7 @@
    "limit_up": 0,
    "grade": "淘汰",
    "theme": "ST股·六阈值排除",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002721",
@@ -3832,7 +3767,7 @@
    "limit_up": 0,
    "grade": "入池",
    "theme": "消费/食品/零售(珠宝首饰+黄金·位置档)",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002186",
@@ -3845,7 +3780,7 @@
    "limit_up": 0,
    "grade": "入池",
    "theme": "消费/食品/零售(餐饮+预制菜+白酒·位置档)",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002967",
@@ -3858,7 +3793,7 @@
    "limit_up": 0,
    "grade": "入池",
    "theme": "军工/商业航天/低空(检测服务+低空经济+无人机·位置档)",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300797",
@@ -3871,7 +3806,7 @@
    "limit_up": 0,
    "grade": "入池",
    "theme": "军工/商业航天/低空(检测服务+商业航天+大飞机·位置档)",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600543",
@@ -3884,7 +3819,7 @@
    "limit_up": 0,
    "grade": "淘汰",
    "theme": "ST股·六阈值排除",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300883",
@@ -3897,7 +3832,7 @@
    "limit_up": 0,
    "grade": "入池",
    "theme": "包装印刷(位置档·无集群)",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000752",
@@ -3910,7 +3845,7 @@
    "limit_up": 0,
    "grade": "淘汰",
    "theme": "ST股·六阈值排除",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600889",
@@ -3923,7 +3858,7 @@
    "limit_up": 0,
    "grade": "淘汰",
    "theme": "ST股·六阈值排除",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "605066",
@@ -3936,7 +3871,7 @@
    "limit_up": 0,
    "grade": "入池",
    "theme": "电力/能源(智能电网+储能+配电·强集群)",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002801",
@@ -3949,7 +3884,7 @@
    "limit_up": 0,
    "grade": "入池",
    "theme": "机器人/人形机器人(人形机器人+机器人概念·强集群)",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600718",
@@ -3962,7 +3897,7 @@
    "limit_up": 0,
    "grade": "入池",
    "theme": "AI应用/传媒/语料(AI应用+信创+数据要素·强集群)",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300543",
@@ -3975,7 +3910,7 @@
    "limit_up": 0,
    "grade": "入池",
    "theme": "机器人/人形机器人(机器人概念+智能控制·强集群)",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603317",
@@ -3988,7 +3923,7 @@
    "limit_up": 0,
    "grade": "入池",
    "theme": "消费/食品/零售(调味品+预制菜·强集群)",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600365",
@@ -4001,7 +3936,7 @@
    "limit_up": 0,
    "grade": "淘汰",
    "theme": "ST股·六阈值排除",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300898",
@@ -4014,7 +3949,7 @@
    "limit_up": 0,
    "grade": "入池",
    "theme": "消费/食品/零售(乳制品+味蕾经济·强集群)",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301258",
@@ -4027,7 +3962,7 @@
    "limit_up": 0,
    "grade": "入池",
    "theme": "创新药/医药(合成生物+原料药·强集群)",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300150",
@@ -4040,7 +3975,7 @@
    "limit_up": 0,
    "grade": "淘汰",
    "theme": "弱题材(铁路基建+高铁·距低17.8%>15%)",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600423",
@@ -4053,7 +3988,7 @@
    "limit_up": 0,
    "grade": "淘汰",
    "theme": "ST股·六阈值排除",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301303",
@@ -4066,7 +4001,7 @@
    "limit_up": 0,
    "grade": "入池",
    "theme": "电力/能源(天然气+智能燃气表·强集群)",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603178",
@@ -4079,7 +4014,7 @@
    "limit_up": 0,
    "grade": "淘汰",
    "theme": "弱题材(华为汽车+汽零热管理·距低18.4%>15%)",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "003015",
@@ -4092,7 +4027,7 @@
    "limit_up": 0,
    "grade": "入池",
    "theme": "AI硬件/眼镜/端侧(AI眼镜+柔性屏+显示·强集群)",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300161",
@@ -4105,7 +4040,7 @@
    "limit_up": 0,
    "grade": "入池",
    "theme": "机器人/人形机器人(工业母机+机器人概念·强集群)",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "001217",
@@ -4118,7 +4053,7 @@
    "limit_up": 0,
    "grade": "淘汰",
    "theme": "弱题材(染料+化工原料·距低18.8%>15%)",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603043",
@@ -4131,7 +4066,7 @@
    "limit_up": 0,
    "grade": "入池",
    "theme": "消费/食品/零售(食品+预制菜·强集群)",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300603",
@@ -4144,7 +4079,7 @@
    "limit_up": 0,
    "grade": "入池",
    "theme": "算力/AIDC/信创(算力租赁+智算中心+信创·强集群)",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300188",
@@ -4157,7 +4092,7 @@
    "limit_up": 0,
    "grade": "入池",
    "theme": "算力/AIDC/信创(数据要素+信创+AI应用·强集群)",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002062",
@@ -4170,7 +4105,7 @@
    "limit_up": 0,
    "grade": "入池",
    "theme": "电力/能源(绿色电力+光伏·强集群)",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300849",
@@ -4183,7 +4118,7 @@
    "limit_up": 0,
    "grade": "入池",
    "theme": "消费/食品/零售(化妆品+零售·强集群)",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000615",
@@ -4196,7 +4131,7 @@
    "limit_up": 0,
    "grade": "淘汰",
    "theme": "ST股·六阈值排除",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301153",
@@ -4209,7 +4144,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002597",
@@ -4222,7 +4157,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300213",
@@ -4235,7 +4170,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300643",
@@ -4248,7 +4183,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300271",
@@ -4261,7 +4196,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300555",
@@ -4274,7 +4209,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603869",
@@ -4287,7 +4222,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688370",
@@ -4300,7 +4235,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688589",
@@ -4313,7 +4248,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002729",
@@ -4326,7 +4261,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300550",
@@ -4339,7 +4274,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301280",
@@ -4352,7 +4287,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301296",
@@ -4365,7 +4300,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301386",
@@ -4378,7 +4313,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688230",
@@ -4391,7 +4326,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300645",
@@ -4404,7 +4339,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300730",
@@ -4417,7 +4352,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300135",
@@ -4430,7 +4365,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688259",
@@ -4443,7 +4378,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300768",
@@ -4456,7 +4391,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688076",
@@ -4469,7 +4404,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301112",
@@ -4482,7 +4417,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300094",
@@ -4495,7 +4430,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002822",
@@ -4508,7 +4443,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600983",
@@ -4521,7 +4456,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300479",
@@ -4534,7 +4469,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300717",
@@ -4547,7 +4482,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300735",
@@ -4560,7 +4495,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000697",
@@ -4573,7 +4508,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301198",
@@ -4586,7 +4521,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300460",
@@ -4599,7 +4534,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600939",
@@ -4612,7 +4547,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300381",
@@ -4625,7 +4560,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300532",
@@ -4638,7 +4573,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "605008",
@@ -4651,7 +4586,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300537",
@@ -4664,7 +4599,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301062",
@@ -4677,7 +4612,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002486",
@@ -4690,7 +4625,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600136",
@@ -4703,7 +4638,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688049",
@@ -4716,7 +4651,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301208",
@@ -4729,7 +4664,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688103",
@@ -4742,7 +4677,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300127",
@@ -4755,7 +4690,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301077",
@@ -4768,7 +4703,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688609",
@@ -4781,7 +4716,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603312",
@@ -4794,7 +4729,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300235",
@@ -4807,7 +4742,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301499",
@@ -4820,7 +4755,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688077",
@@ -4833,7 +4768,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300559",
@@ -4846,7 +4781,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300531",
@@ -4859,7 +4794,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688320",
@@ -4872,7 +4807,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301092",
@@ -4885,7 +4820,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300485",
@@ -4898,7 +4833,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688165",
@@ -4911,7 +4846,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300927",
@@ -4924,7 +4859,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300416",
@@ -4937,7 +4872,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688798",
@@ -4950,7 +4885,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300354",
@@ -4963,7 +4898,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300353",
@@ -4976,7 +4911,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300579",
@@ -4989,7 +4924,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301618",
@@ -5002,7 +4937,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301398",
@@ -5015,7 +4950,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688023",
@@ -5028,7 +4963,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603898",
@@ -5041,7 +4976,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300221",
@@ -5054,7 +4989,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002689",
@@ -5067,7 +5002,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300853",
@@ -5080,7 +5015,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300687",
@@ -5093,7 +5028,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301356",
@@ -5106,7 +5041,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300977",
@@ -5119,7 +5054,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301210",
@@ -5132,7 +5067,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300755",
@@ -5145,7 +5080,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300056",
@@ -5158,7 +5093,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600001",
@@ -5171,7 +5106,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301578",
@@ -5184,7 +5119,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300825",
@@ -5197,7 +5132,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688378",
@@ -5210,7 +5145,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300998",
@@ -5223,7 +5158,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301279",
@@ -5236,7 +5171,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688115",
@@ -5249,7 +5184,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301322",
@@ -5262,7 +5197,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688253",
@@ -5275,7 +5210,7 @@
    "limit_up": 0,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002154",
@@ -5288,7 +5223,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000930",
@@ -5301,7 +5236,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002367",
@@ -5314,7 +5249,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002021",
@@ -5327,7 +5262,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603075",
@@ -5340,7 +5275,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000722",
@@ -5353,7 +5288,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002593",
@@ -5366,7 +5301,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600059",
@@ -5379,7 +5314,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002041",
@@ -5392,7 +5327,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002999",
@@ -5405,7 +5340,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000523",
@@ -5418,7 +5353,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002145",
@@ -5431,7 +5366,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000972",
@@ -5444,7 +5379,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603020",
@@ -5457,7 +5392,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603586",
@@ -5470,7 +5405,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000565",
@@ -5483,7 +5418,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603677",
@@ -5496,7 +5431,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000910",
@@ -5509,7 +5444,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603222",
@@ -5522,7 +5457,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000407",
@@ -5535,7 +5470,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000839",
@@ -5548,7 +5483,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002344",
@@ -5561,7 +5496,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600793",
@@ -5574,7 +5509,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000756",
@@ -5587,7 +5522,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002166",
@@ -5600,7 +5535,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600403",
@@ -5613,7 +5548,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002669",
@@ -5626,7 +5561,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000428",
@@ -5639,7 +5574,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603120",
@@ -5652,7 +5587,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600738",
@@ -5665,7 +5600,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600303",
@@ -5678,7 +5613,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "001314",
@@ -5691,7 +5626,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002693",
@@ -5704,7 +5639,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603029",
@@ -5717,7 +5652,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000576",
@@ -5730,7 +5665,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002232",
@@ -5743,7 +5678,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002069",
@@ -5756,7 +5691,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "001229",
@@ -5769,7 +5704,7 @@
    "limit_up": 5,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "001308",
@@ -5782,7 +5717,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000682",
@@ -5795,7 +5730,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000573",
@@ -5808,7 +5743,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002959",
@@ -5821,7 +5756,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002534",
@@ -5834,7 +5769,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603068",
@@ -5847,7 +5782,7 @@
    "limit_up": 6,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002285",
@@ -5860,7 +5795,7 @@
    "limit_up": 5,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002820",
@@ -5873,7 +5808,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "001282",
@@ -5886,7 +5821,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002038",
@@ -5899,7 +5834,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002313",
@@ -5912,7 +5847,7 @@
    "limit_up": 6,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000607",
@@ -5925,7 +5860,7 @@
    "limit_up": 6,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002896",
@@ -5938,7 +5873,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002955",
@@ -5951,7 +5886,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603173",
@@ -5964,7 +5899,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002310",
@@ -5977,7 +5912,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600611",
@@ -5990,7 +5925,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000759",
@@ -6003,7 +5938,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002728",
@@ -6016,7 +5951,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002305",
@@ -6029,7 +5964,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "001260",
@@ -6042,7 +5977,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002124",
@@ -6055,7 +5990,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300052",
@@ -6068,7 +6003,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000721",
@@ -6081,7 +6016,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002457",
@@ -6094,7 +6029,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002649",
@@ -6107,7 +6042,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603072",
@@ -6120,7 +6055,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603266",
@@ -6133,7 +6068,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603660",
@@ -6146,7 +6081,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603313",
@@ -6159,7 +6094,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "003028",
@@ -6172,7 +6107,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002535",
@@ -6185,7 +6120,7 @@
    "limit_up": 7,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002316",
@@ -6198,7 +6133,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002881",
@@ -6211,7 +6146,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603725",
@@ -6224,7 +6159,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000669",
@@ -6237,7 +6172,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002209",
@@ -6250,7 +6185,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600366",
@@ -6263,7 +6198,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000925",
@@ -6276,7 +6211,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600238",
@@ -6289,7 +6224,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002871",
@@ -6302,7 +6237,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600185",
@@ -6315,7 +6250,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600525",
@@ -6328,7 +6263,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688512",
@@ -6341,7 +6276,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002749",
@@ -6354,7 +6289,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603859",
@@ -6367,7 +6302,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000670",
@@ -6380,7 +6315,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "605189",
@@ -6393,7 +6328,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002860",
@@ -6406,7 +6341,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002819",
@@ -6419,7 +6354,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "605166",
@@ -6432,7 +6367,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002569",
@@ -6445,7 +6380,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002338",
@@ -6458,7 +6393,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000816",
@@ -6471,7 +6406,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "001368",
@@ -6484,7 +6419,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002480",
@@ -6497,7 +6432,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300691",
@@ -6510,7 +6445,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600770",
@@ -6523,7 +6458,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002357",
@@ -6536,7 +6471,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600626",
@@ -6549,7 +6484,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002076",
@@ -6562,7 +6497,7 @@
    "limit_up": 6,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002011",
@@ -6575,7 +6510,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301059",
@@ -6588,7 +6523,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002194",
@@ -6601,7 +6536,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603901",
@@ -6614,7 +6549,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603395",
@@ -6627,7 +6562,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002268",
@@ -6640,7 +6575,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600723",
@@ -6653,7 +6588,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002253",
@@ -6666,7 +6601,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002187",
@@ -6679,7 +6614,7 @@
    "limit_up": 5,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000521",
@@ -6692,7 +6627,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002742",
@@ -6705,7 +6640,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002861",
@@ -6718,7 +6653,7 @@
    "limit_up": 5,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300411",
@@ -6731,7 +6666,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603680",
@@ -6744,7 +6679,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000731",
@@ -6757,7 +6692,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002748",
@@ -6770,7 +6705,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002045",
@@ -6783,7 +6718,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603711",
@@ -6796,7 +6731,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002248",
@@ -6809,7 +6744,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002909",
@@ -6822,7 +6757,7 @@
    "limit_up": 6,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603105",
@@ -6835,7 +6770,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000860",
@@ -6848,7 +6783,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "001226",
@@ -6861,7 +6796,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603903",
@@ -6874,7 +6809,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600505",
@@ -6887,7 +6822,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600797",
@@ -6900,7 +6835,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002289",
@@ -6913,7 +6848,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000819",
@@ -6926,7 +6861,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301359",
@@ -6939,7 +6874,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600356",
@@ -6952,7 +6887,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603073",
@@ -6965,7 +6900,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000859",
@@ -6978,7 +6913,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002905",
@@ -6991,7 +6926,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "605338",
@@ -7004,7 +6939,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301516",
@@ -7017,7 +6952,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "003007",
@@ -7030,7 +6965,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603928",
@@ -7043,7 +6978,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002767",
@@ -7056,7 +6991,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002077",
@@ -7069,7 +7004,7 @@
    "limit_up": 5,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002298",
@@ -7082,7 +7017,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603661",
@@ -7095,7 +7030,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603336",
@@ -7108,7 +7043,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002212",
@@ -7121,7 +7056,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600539",
@@ -7134,7 +7069,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603679",
@@ -7147,7 +7082,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603109",
@@ -7160,7 +7095,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300709",
@@ -7173,7 +7108,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002527",
@@ -7186,7 +7121,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301211",
@@ -7199,7 +7134,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "601188",
@@ -7212,7 +7147,7 @@
    "limit_up": 10,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301226",
@@ -7225,7 +7160,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603583",
@@ -7238,7 +7173,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "001239",
@@ -7251,7 +7186,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301089",
@@ -7264,7 +7199,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300893",
@@ -7277,7 +7212,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002900",
@@ -7290,7 +7225,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603708",
@@ -7303,7 +7238,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "605378",
@@ -7316,7 +7251,7 @@
    "limit_up": 5,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603328",
@@ -7329,7 +7264,7 @@
    "limit_up": 5,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600121",
@@ -7342,7 +7277,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603082",
@@ -7355,7 +7290,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "605398",
@@ -7368,7 +7303,7 @@
    "limit_up": 6,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600243",
@@ -7381,7 +7316,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603598",
@@ -7394,7 +7329,7 @@
    "limit_up": 8,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000676",
@@ -7407,7 +7342,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002403",
@@ -7420,7 +7355,7 @@
    "limit_up": 8,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "605169",
@@ -7433,7 +7368,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002425",
@@ -7446,7 +7381,7 @@
    "limit_up": 5,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300824",
@@ -7459,7 +7394,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688152",
@@ -7472,7 +7407,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002445",
@@ -7485,7 +7420,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000909",
@@ -7498,7 +7433,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600130",
@@ -7511,7 +7446,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000525",
@@ -7524,7 +7459,7 @@
    "limit_up": 6,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002843",
@@ -7537,7 +7472,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "003029",
@@ -7550,7 +7485,7 @@
    "limit_up": 6,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603496",
@@ -7563,7 +7498,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002303",
@@ -7576,7 +7511,7 @@
    "limit_up": 5,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603739",
@@ -7589,7 +7524,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301348",
@@ -7602,7 +7537,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600540",
@@ -7615,7 +7550,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600980",
@@ -7628,7 +7563,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000993",
@@ -7641,7 +7576,7 @@
    "limit_up": 8,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603706",
@@ -7654,7 +7589,7 @@
    "limit_up": 6,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300901",
@@ -7667,7 +7602,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002548",
@@ -7680,7 +7615,7 @@
    "limit_up": 6,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002912",
@@ -7693,7 +7628,7 @@
    "limit_up": 10,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600289",
@@ -7706,7 +7641,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688518",
@@ -7719,7 +7654,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603270",
@@ -7732,7 +7667,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600165",
@@ -7745,7 +7680,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600818",
@@ -7758,7 +7693,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603118",
@@ -7771,7 +7706,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002246",
@@ -7784,7 +7719,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002453",
@@ -7797,7 +7732,7 @@
    "limit_up": 5,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603206",
@@ -7810,7 +7745,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002963",
@@ -7823,7 +7758,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300820",
@@ -7836,7 +7771,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603958",
@@ -7849,7 +7784,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300946",
@@ -7862,7 +7797,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "001328",
@@ -7875,7 +7810,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300270",
@@ -7888,7 +7823,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301390",
@@ -7901,7 +7836,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301314",
@@ -7914,7 +7849,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688035",
@@ -7927,7 +7862,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301697",
@@ -7940,7 +7875,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600227",
@@ -7953,7 +7888,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002144",
@@ -7966,7 +7901,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600520",
@@ -7979,7 +7914,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300112",
@@ -7992,7 +7927,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000815",
@@ -8005,7 +7940,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603232",
@@ -8018,7 +7953,7 @@
    "limit_up": 5,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002584",
@@ -8031,7 +7966,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002651",
@@ -8044,7 +7979,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301107",
@@ -8057,7 +7992,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600814",
@@ -8070,7 +8005,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301419",
@@ -8083,7 +8018,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300541",
@@ -8096,7 +8031,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002779",
@@ -8109,7 +8044,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300741",
@@ -8122,7 +8057,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600156",
@@ -8135,7 +8070,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "001360",
@@ -8148,7 +8083,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "605168",
@@ -8161,7 +8096,7 @@
    "limit_up": 5,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301101",
@@ -8174,7 +8109,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301178",
@@ -8187,7 +8122,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300686",
@@ -8200,7 +8135,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300307",
@@ -8213,7 +8148,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002853",
@@ -8226,7 +8161,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301288",
@@ -8239,7 +8174,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600510",
@@ -8252,7 +8187,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002623",
@@ -8265,7 +8200,7 @@
    "limit_up": 8,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600280",
@@ -8278,7 +8213,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000782",
@@ -8291,7 +8226,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301141",
@@ -8304,7 +8239,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600476",
@@ -8317,7 +8252,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688030",
@@ -8330,7 +8265,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002578",
@@ -8343,7 +8278,7 @@
    "limit_up": 8,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600354",
@@ -8356,7 +8291,7 @@
    "limit_up": 5,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "605018",
@@ -8369,7 +8304,7 @@
    "limit_up": 5,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600327",
@@ -8382,7 +8317,7 @@
    "limit_up": 8,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300287",
@@ -8395,7 +8330,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300931",
@@ -8408,7 +8343,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002443",
@@ -8421,7 +8356,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000056",
@@ -8434,7 +8369,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300925",
@@ -8447,7 +8382,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603366",
@@ -8460,7 +8395,7 @@
    "limit_up": 7,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "001358",
@@ -8473,7 +8408,7 @@
    "limit_up": 6,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600103",
@@ -8486,7 +8421,7 @@
    "limit_up": 6,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688622",
@@ -8499,7 +8434,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688611",
@@ -8512,7 +8447,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002388",
@@ -8525,7 +8460,7 @@
    "limit_up": 7,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002199",
@@ -8538,7 +8473,7 @@
    "limit_up": 5,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300047",
@@ -8551,7 +8486,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300508",
@@ -8564,7 +8499,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301010",
@@ -8577,7 +8512,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603926",
@@ -8590,7 +8525,7 @@
    "limit_up": 5,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688315",
@@ -8603,7 +8538,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002141",
@@ -8616,7 +8551,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603389",
@@ -8629,7 +8564,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300561",
@@ -8642,7 +8577,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300007",
@@ -8655,7 +8590,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688135",
@@ -8668,7 +8603,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002081",
@@ -8681,7 +8616,7 @@
    "limit_up": 5,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603657",
@@ -8694,7 +8629,7 @@
    "limit_up": 7,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002988",
@@ -8707,7 +8642,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603286",
@@ -8720,7 +8655,7 @@
    "limit_up": 8,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301575",
@@ -8733,7 +8668,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301041",
@@ -8746,7 +8681,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002585",
@@ -8759,7 +8694,7 @@
    "limit_up": 5,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300695",
@@ -8772,7 +8707,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300243",
@@ -8785,7 +8720,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002631",
@@ -8798,7 +8733,7 @@
    "limit_up": 7,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301000",
@@ -8811,7 +8746,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "605318",
@@ -8824,7 +8759,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600408",
@@ -8837,7 +8772,7 @@
    "limit_up": 5,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300703",
@@ -8850,7 +8785,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "605258",
@@ -8863,7 +8798,7 @@
    "limit_up": 7,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002685",
@@ -8876,7 +8811,7 @@
    "limit_up": 6,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600530",
@@ -8889,7 +8824,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300852",
@@ -8902,7 +8837,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301421",
@@ -8915,7 +8850,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300943",
@@ -8928,7 +8863,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002148",
@@ -8941,7 +8876,7 @@
    "limit_up": 7,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688489",
@@ -8954,7 +8889,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688386",
@@ -8967,7 +8902,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300480",
@@ -8980,7 +8915,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300530",
@@ -8993,7 +8928,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600228",
@@ -9006,7 +8941,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603687",
@@ -9019,7 +8954,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000995",
@@ -9032,7 +8967,7 @@
    "limit_up": 10,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603960",
@@ -9045,7 +8980,7 @@
    "limit_up": 7,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301261",
@@ -9058,7 +8993,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300192",
@@ -9071,7 +9006,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600715",
@@ -9084,7 +9019,7 @@
    "limit_up": 14,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600381",
@@ -9097,7 +9032,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688026",
@@ -9110,7 +9045,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688667",
@@ -9123,7 +9058,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "003032",
@@ -9136,7 +9071,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688293",
@@ -9149,7 +9084,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300939",
@@ -9162,7 +9097,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600162",
@@ -9175,7 +9110,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000823",
@@ -9188,7 +9123,7 @@
    "limit_up": 10,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301251",
@@ -9201,7 +9136,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600371",
@@ -9214,7 +9149,7 @@
    "limit_up": 9,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "601595",
@@ -9227,7 +9162,7 @@
    "limit_up": 10,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603324",
@@ -9240,7 +9175,7 @@
    "limit_up": 7,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603311",
@@ -9253,7 +9188,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300006",
@@ -9266,7 +9201,7 @@
    "limit_up": 6,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688203",
@@ -9279,7 +9214,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603595",
@@ -9292,7 +9227,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301265",
@@ -9305,7 +9240,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000522",
@@ -9318,7 +9253,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "300461",
@@ -9331,7 +9266,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301190",
@@ -9344,7 +9279,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301282",
@@ -9357,7 +9292,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000763",
@@ -9370,7 +9305,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "002528",
@@ -9383,7 +9318,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301132",
@@ -9396,7 +9331,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600722",
@@ -9409,7 +9344,7 @@
    "limit_up": 5,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "600825",
@@ -9422,7 +9357,7 @@
    "limit_up": 13,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000711",
@@ -9435,7 +9370,7 @@
    "limit_up": 4,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603608",
@@ -9448,7 +9383,7 @@
    "limit_up": 6,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "000530",
@@ -9461,7 +9396,7 @@
    "limit_up": 14,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "301234",
@@ -9474,7 +9409,7 @@
    "limit_up": 1,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "603580",
@@ -9487,7 +9422,7 @@
    "limit_up": 3,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   },
   {
    "code": "688485",
@@ -9500,7 +9435,7 @@
    "limit_up": 2,
    "grade": "",
    "theme": "待贴标",
-   "is_new": true
+   "is_new": false
   }
  ],
  "pending_attr": [
@@ -9561,6 +9496,43 @@
   "elapsed_sec": 103.4
  },
  "scan_source": "ifind_v2_get_stock_performance",
- "data_status": "W临时周更终版·周一~周四201只全量(12-03 15:10)——涨停池∪量比收紧全链路",
- "valid_from": "2026-12-04T07:15:00+08:00"
+ "data_status": "日更增量核验(12-04 07:15)——pool1=1384/pool2=980/沿用pool3=31/新进A档0只/is_new清零",
+ "valid_from": "2026-12-04T07:15:00+08:00",
+ "exited_archive": [
+  {
+   "code": "600500",
+   "name": "中化国际",
+   "tier": "exited",
+   "exit_date": "2026-12-04",
+   "exit_reason": "sc_exit"
+  },
+  {
+   "code": "600212",
+   "name": "绿能慧充",
+   "tier": "exited",
+   "exit_date": "2026-12-04",
+   "exit_reason": "sc_exit"
+  },
+  {
+   "code": "603169",
+   "name": "兰石重装",
+   "tier": "exited",
+   "exit_date": "2026-12-04",
+   "exit_reason": "sc_exit"
+  },
+  {
+   "code": "003017",
+   "name": "大洋生物",
+   "tier": "exited",
+   "exit_date": "2026-12-04",
+   "exit_reason": "sc_exit"
+  },
+  {
+   "code": "002968",
+   "name": "新大正",
+   "tier": "exited",
+   "exit_date": "2026-12-04",
+   "exit_reason": "sc_exit"
+  }
+ ]
 }
