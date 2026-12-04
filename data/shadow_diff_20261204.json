@@ -1,0 +1,16 @@
+对账结果：397/408 字段一致 ｜ 仅A有 4 ｜ 仅B有 7 ｜ 值不同 0
+
+--- 仅A有 ---
+  A: fusion.v0_grade = 0
+  A: qimen.layer_coef.力量 = 1.0
+  A: qimen.layer_coef.核心 = 1.5
+  A: qimen.layer_coef.衍生 = 0.5
+
+--- 仅B有 ---
+  B: strong_bottom = None
+  B: verification.morning.close = 收涨
+  B: verification.morning.grade = 略偏多
+  B: verification.morning.kline = 阳线
+  B: verification.morning.open = 平开
+  B: verification.morning.path = A中性主导
+  B: verification.status = pending
