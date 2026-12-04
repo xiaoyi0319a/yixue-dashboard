@@ -452,11 +452,7 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
         function ok() { btn.textContent = '✅ 已复制 ' + (t.first.length + (t.near_fire ? t.near_fire.length : 0)) + '只'; setTimeout(function () { btn.textContent = '📋 复制当天名单'; }, 2500); }
         function fail() { btn.textContent = '❌ 复制失败，请重试'; setTimeout(function () { btn.textContent = '📋 复制当天名单'; }, 3000); }
         if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(text).then(function () {
-                if (navigator.clipboard.readText) {
-                    navigator.clipboard.readText().then(function (got) { if (got === text) ok(); else fail(); }).catch(function () { ok(); });
-                } else ok();
-            }).catch(function () {
+            navigator.clipboard.writeText(text).then(ok).catch(function () {
                 if (fallbackCopy(text)) ok(); else fail();
             });
         } else if (fallbackCopy(text)) ok(); else fail();
