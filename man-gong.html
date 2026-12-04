@@ -335,13 +335,6 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
 
         var html = '';
 
-        /* ---- V2.0 漏斗总览条 ---- */
-        if (d.funnel && d.funnel.length) {
-            html += '<div class="kicker">满弓漏斗 V2.0<span class="cnt">题材→启动条件→9模式精选→分层盯盘</span></div>' +
-                '<div class="clusters">' + d.funnel.map(function (f) {
-                    return '<span class="chip"><span class="cname">' + f.stage + '</span><span class="cnum">' + f.n + '</span></span>';
-                }).join('<span style="color:var(--gold);padding:0 2px">→</span>') + '</div>';
-        }
 
         /* ---- 集群统计条（V2.0带D共振标记） ---- */
         var clusters = d.clusters || [];
@@ -424,20 +417,20 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
         var h = '<div class="kicker">荣耀榜<span class="cnt">从精选层跑出来的翻倍票 · 由火源任务确认写入</span></div>';
         if (g.items && g.items.length) {
             h += '<div class="table-wrap"><table><thead><tr>' +
-                '<th class="l">代码</th><th class="l">名称</th><th>精选层入选</th><th>点火日</th><th>翻倍确认</th><th>最高涨幅</th><th class="l">题材</th><th class="l">一句话</th>' +
+                '<th class="l">代码</th><th class="l">名称</th><th>精选层入选</th><th>点火日</th><th>翻倍确认</th><th>最高涨幅</th><th class="l">题材</th>' +
                 '</tr></thead><tbody>';
             g.items.forEach(function (it) {
                 h += '<tr><td class="l">' + it.code + '</td><td class="l name-cell">' + it.name + '</td>' +
                     '<td>' + (it.entry_date || '-') + '</td><td>' + (it.fire_date || '-') + '</td>' +
                     '<td>' + (it.double_date || '-') + '</td>' +
                     '<td class="pos">' + (it.gain_pct != null ? '+' + it.gain_pct + '%' : '-') + '</td>' +
-                    '<td class="l theme-cell">' + (it.theme || '') + '</td><td class="l">' + (it.note || '') + '</td></tr>';
+                    '<td class="l theme-cell">' + (it.theme || '') + '</td></tr>';
             });
             h += '</tbody></table></div>';
         } else {
             h += '<div class="glory-empty">🏹 虚位以待——等待第一位从精选层翻倍的选手</div>';
         }
-        if (g.note) h += '<div class="legend"><span style="flex-basis:100%">' + g.note + '</span></div>';
+
         gb.innerHTML = h;
     }
 
