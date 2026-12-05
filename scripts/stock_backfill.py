@@ -126,11 +126,15 @@ def write(code, hist_date, actual_str, hit):
         return 1
     hits = [h.get('hit') for h in d.get('history', [])
             if h.get('hit') in ('✅', '⚠️', '❌')]
-    d['verification'] = {
-        'hit': hit,
-        'note': f'批量回填：历史{len(hits)}次对账 ' +
-                f"✅{hits.count('✅')}/⚠️{hits.count('⚠️')}/❌{hits.count('❌')}"
-    }
+    if len(d.get('history', [])) <= 1:
+        # ⭐Schema契约(12-04立, verify_diagnose强制): 首诊verification必须为null，禁回填汇总对象
+        d['verification'] = None
+    else:
+        d['verification'] = {
+            'hit': hit,
+            'note': f'批量回填：历史{len(hits)}次对账 ' +
+                    f"✅{hits.count('✅')}/⚠️{hits.count('⚠️')}/❌{hits.count('❌')}"
+        }
     json.dump(d, open(f, 'w'), ensure_ascii=False, indent=1)
     print(f'OK {code} {hist_date} → {actual_str} {hit}')
     sync_archives(code)
