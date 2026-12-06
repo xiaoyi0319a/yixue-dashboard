@@ -1,15 +1,50 @@
 {
-  "version": "V2.0",
-  "description": "看板数据契约——生产端(生成脚本)必须满足的字段清单, 消费端(man-gong.html v2Card)据此渲染。两端任何一边变更必须先改本schema",
-  "required_top": ["date", "version", "funnel", "tiers", "clusters"],
-  "funnel_item": ["stage", "n"],
-  "clusters_item": ["name", "n"],
-  "card_required": ["code", "name", "cluster", "abc", "modes", "qidong", "qd_state", "dist_low", "mcap", "volr", "profit_yoy", "pe", "target", "shortboard", "trigger", "fire"],
-  "tiers_structure": {"first": "[card]", "near_fire": "[card]"},
-  "notes": {
-    "abc": "A/B/C型(string, 不许undefined)",
-    "modes": "string(·连接, 不许数组直接渲染)",
-    "volr": "number|null(null渲染为—)",
-    "fire": "bool(近3日涨停标记🔥)"
-  }
+ "version": "V2.0",
+ "description": "看板数据契约——生产端(生成脚本)必须满足的字段清单, 消费端(man-gong.html v2Card)据此渲染。两端任何一边变更必须先改本schema",
+ "required_top": [
+  "date",
+  "version",
+  "funnel",
+  "tiers",
+  "clusters"
+ ],
+ "funnel_item": [
+  "stage",
+  "n"
+ ],
+ "clusters_item": [
+  "name",
+  "n"
+ ],
+ "card_required": [
+  "code",
+  "name",
+  "cluster",
+  "abc",
+  "modes",
+  "qidong",
+  "qd_state",
+  "dist_low",
+  "mcap",
+  "volr",
+  "profit_yoy",
+  "pe",
+  "target",
+  "shortboard",
+  "trigger",
+  "fire"
+ ],
+ "tiers_structure": {
+  "first": "[card]",
+  "near_fire": "[card]"
+ },
+ "notes": {
+  "abc": "A/B/C型(string, 不许undefined)",
+  "modes": "string(·连接, 不许数组直接渲染)",
+  "volr": "number|null(null渲染为—)",
+  "fire": "bool(近3日涨停标记🔥)",
+  "target": "目标价(V6三源:A底×2/B上沿+平台高度/C前高×1.272)+空间%, 禁过程描述(12-06老师定稿)",
+  "shortboard": "最弱维度必写实(业绩负/无涨停试盘/平量变体/估值缺失/题材单一/量价待确认), 禁—兜底",
+  "trigger": "升档:最近晋升条件 / 降档:破平台下沿3%具体价位, 双义格式"
+ }
 }
