@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-07",
+  "compared_at": "2026-12-07T06:52:00+08:00",
+  "A": "data/pipeline_shadow_20261207.json (影子组装版)",
+  "B": "data/pipeline_20261207.json (源头直写版)",
+  "summary": {
+    "total_fields": 487,
+    "consistent": 485,
+    "only_A": 1,
+    "only_B": 1,
+    "value_diff": 0
+  },
+  "only_A": [
+    {"path": "fusion.v0_grade", "value": -1, "note": "影子组装版有 fusion.v0_grade，直写版缺失"}
+  ],
+  "only_B": [
+    {"path": "strong_bottom", "value": null, "note": "直写版含 strong_bottom=null（占位空字段），影子组装版未落该键"}
+  ],
+  "value_diffs": []
+}
