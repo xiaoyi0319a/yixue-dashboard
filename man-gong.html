@@ -358,9 +358,10 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
         /* ---- V2.0 分层卡片渲染函数 ---- */
         function v2Card(s) {
             var fireBadge = s.fire ? '<span style="color:#ff6b6b">🔥</span> ' : '';
+            var newBadge = s.is_new ? '<span class="new-badge">新</span>' : '';
             var qdColor = s.qd_state === '临界🔥' ? '#ff6b6b' : (s.qd_state === '抬头' ? 'var(--text)' : 'var(--text-dim)');
             return '<div class="elite-card">' +
-                '<div class="ec-head"><span class="ec-name">' + fireBadge + s.name + '</span><span class="ec-code">' + s.code + '</span></div>' +
+                '<div class="ec-head"><span class="ec-name">' + fireBadge + s.name + newBadge + '</span><span class="ec-code">' + s.code + '</span></div>' +
                 '<div class="ec-theme">' + s.cluster + ' · ' + s.abc + '型 · ' + s.modes + '</div>' +
                 '<div class="ec-meta">启动条件: ' + s.qidong + ' <span style="color:' + qdColor + '">[' + s.qd_state + ']</span> · 距低' + fmt(s.dist_low) + '% · ' + fmt(s.mcap) + '亿</div>' +
                 '<div class="ec-meta">量比 ' + fmt(s.volr, 2) + ' · 净利 ' + (s.profit_yoy != null ? '<b style="color:' + (s.profit_yoy > 0 ? '#7bed9f' : '#ff6b6b') + '">' + (s.profit_yoy > 0 ? '+' : '') + Math.round(s.profit_yoy) + '%</b>' : '—') + ' · PE ' + (s.pe != null ? fmt(s.pe, 0) : '—') + '</div>' +
@@ -373,7 +374,7 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
         /* ---- V2.0 第一梯队 + 近火观察 ---- */
         var tiers = d.tiers || {};
         if (tiers.first && tiers.first.length) {
-            html += '<div class="kicker">🥇 第一梯队<span class="cnt">最优先点火 · ' + tiers.first.length + '只 · 临界=资金已冒头，其他=弹簧压紧+量抬头</span></div>';
+            html += '<div class="kicker">🥇 第一梯队<span class="cnt">试盘档·可买 · ' + tiers.first.length + '只 · 涨停试盘直进/大阳倍量须带安静窗</span></div>';
             html += '<div class="elite-grid">' + tiers.first.map(v2Card).join('') + '</div>';
         }
         if (tiers.near_fire && tiers.near_fire.length) {
