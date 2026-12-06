@@ -124,6 +124,10 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
     background: rgba(200,70,55,.85); color: #ffe9e4; font-size: 10px; font-weight: 700;
     font-family: var(--serif); vertical-align: 2px; box-shadow: 0 0 10px rgba(200,70,55,.5); }
 
+/* 布防徽标 */
+.guard-badge { display: inline-block; margin-left: 4px; font-size: 12px; vertical-align: 2px;
+    filter: drop-shadow(0 0 6px rgba(86,216,228,.5)); }
+
 /* 图例 */
 .legend { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 12px; font-size: .78em; color: var(--text-dim); }
 .glory-empty { padding: 28px 16px; text-align: center; color: var(--text-dim); font-family: var(--serif); letter-spacing: .12em; border: 1px dashed rgba(232,196,106,.35); border-radius: 12px; margin-top: 10px; }
@@ -359,9 +363,10 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
         function v2Card(s) {
             var fireBadge = s.fire ? '<span style="color:#ff6b6b">🔥</span> ' : '';
             var newBadge = s.is_new ? '<span class="new-badge">新</span>' : '';
+            var guardBadge = (s.watch_flag && s.watch_flag.indexOf('布防') !== -1) ? '<span class="guard-badge">🛡️</span>' : '';
             var qdColor = s.qd_state === '临界🔥' ? '#ff6b6b' : (s.qd_state === '抬头' ? 'var(--text)' : 'var(--text-dim)');
             return '<div class="elite-card">' +
-                '<div class="ec-head"><span class="ec-name">' + fireBadge + s.name + newBadge + '</span><span class="ec-code">' + s.code + '</span></div>' +
+                '<div class="ec-head"><span class="ec-name">' + fireBadge + s.name + newBadge + guardBadge + '</span><span class="ec-code">' + s.code + '</span></div>' +
                 '<div class="ec-theme">' + s.cluster + ' · ' + s.abc + '型 · ' + s.modes + '</div>' +
                 '<div class="ec-meta">启动条件: ' + s.qidong + ' <span style="color:' + qdColor + '">[' + s.qd_state + ']</span> · 距低' + fmt(s.dist_low) + '% · ' + fmt(s.mcap) + '亿</div>' +
                 '<div class="ec-meta">量比 ' + fmt(s.volr, 2) + ' · 净利 ' + (s.profit_yoy != null ? '<b style="color:' + (s.profit_yoy > 0 ? '#7bed9f' : '#ff6b6b') + '">' + (s.profit_yoy > 0 ? '+' : '') + Math.round(s.profit_yoy) + '%</b>' : '—') + '</div>' +
@@ -389,7 +394,7 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
             html += '<div class="elite-grid">';
             elite.forEach(function (s) {
                 html += '<div class="elite-card">' +
-                    '<div class="ec-head"><span class="ec-name">' + s.name + (s.is_new ? '<span class="new-badge">新</span>' : '') + '</span><span class="ec-code">' + s.code + '</span></div>' +
+                    '<div class="ec-head"><span class="ec-name">' + s.name + (s.is_new ? '<span class="new-badge">新</span>' : '') + ((s.watch_flag && s.watch_flag.indexOf('布防') !== -1) ? '<span class="guard-badge">🛡️</span>' : '') + '</span><span class="ec-code">' + s.code + '</span></div>' +
                     '<div class="ec-theme">' + s.theme + '</div>' +
                     '<div class="ec-meta">距低点 <b>' + fmt(s.dist_low) + '%</b> · 市值 ' + fmt(s.mcap) + '亿 · 量比 ' + fmt(s.volr, 2) + ' · 试盘涨停 ' + s.limit_up + '</div>' +
                     '</div>';
