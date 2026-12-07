@@ -1,0 +1,168 @@
+{
+  "stock": "301267 华厦眼科",
+  "date": "2026-12-07",
+  "generated": "首诊·个股诊断工作流V1.3-patch14·问事局癸未时盘",
+  "version": "立体矩阵V0.1 · 诊断V1.3-patch14 · 看板V2",
+  "diagnose_meta": {
+    "snapshot_time": "2026-12-07 14:07",
+    "snapshot_price": 13.51,
+    "snapshot_pct": 0.0,
+    "close": 13.05,
+    "change_pct": -2.83,
+    "market_cap": "113.5亿",
+    "pe_ttm": 23.17,
+    "pb": 1.96,
+    "trigger": "首诊(无历史档案)",
+    "followed_qimen_version": "V4.1-patch53",
+    "baseline_ref": null,
+    "prev_diagnose": null,
+    "note": "A底部型z=0底部候选区·距低+5.7%·深跌32%后缩量企稳"
+  },
+  "matrix_grid": {
+    "zones": ["底部区","横盘整理","放量突破","主升","退潮"],
+    "grades": ["偏多","偏强","中性偏强","无方向","中性偏弱","偏弱","偏空"],
+    "current": { "z": 0, "g": 4, "label": "底部区 × 中性偏弱" },
+    "cells": {},
+    "note": "A底部候选·距低<15%·深跌32%后底部缩量企稳2周"
+  },
+  "matrix_L0": {
+    "v0": { "value": -1, "grade": "中性偏弱", "detail": "金叉深水段·个股远离MA60·中期趋势向下但底部企稳" },
+    "a_macd": { "value": 0, "detail": "个股自身MACD在底部·柱体方向未明" },
+    "q_bias": -1,
+    "q_detail": "空方:白虎猖狂克利润/时干死门; 多方:青龙返首/九地开门底部买盘",
+    "cell": { "key": "0_4 底部区×中性偏弱" }
+  },
+  "matrix_L1": {
+    "prototype": { "match": "A底部型·z=0底部区", "score_detail": "距低+5.7%<15%/深跌32%/缩量企稳/MA60远在下", "full_detail": "4月18.75→11月12.78跌31.8%→底部缩量2周企稳·距低+5.7%·A底部候选区" },
+    "gene": { "pattern": "模式5 景气共振型(约60%)", "match_detail": "龙头✅(全国第二)/内生升级✅(AI+新设备)/拐点✅(Q3+14.83%)/替代❌", "full_detail": "眼科连锁第二·64家医院·Q3单季提速+新技术设备放量·无国产替代逻辑" },
+    "report_update": { "type": "none", "trigger": "首诊无历史报告", "prev_date": null, "changed_fields": [] },
+    "report": {
+      "date": "2026-12-07",
+      "standing": "消费医疗触底回升假设待Q4验证——Q3+14.83%是拐点还是季节性",
+      "plain_qa": {
+        "what": "全国第二大眼科连锁，64家医院+55家视光中心。做近视手术、白内障、OK镜验配。老大爱尔，华厦老二。",
+        "expensive": "PE 23倍，按消费医疗给的中性估值。如果Q3提速是趋势性拐点，23倍偏低；如果只是暑期旺季，23倍合理。",
+        "story": "眼科消费触底回升——Q3单季+14.83%净利提速，新技术设备驱动高端术式量价齐升。预期差在于拐点是真是假。",
+        "worst": "消费医疗持续低迷+白内障集采超预期，增速掉到5%以下，PE压到18倍，回到11-12元。"
+      },
+      "valuation_split": [
+        { "part": "存量医院估值", "value": "11~13元", "basis": "2027E净利5.2亿×PE 18-22倍(增速<10%时的保守估值)" },
+        { "part": "拐点溢价+AI/新技术", "value": "+2.5~4.5元", "basis": "Q3拐点确认+AI眼镜/智能医疗概念给3-5倍PE溢价" }
+      ],
+      "scenarios": [
+        { "name": "乐观", "prob": "20%", "range": "16~18元", "trigger": "年报延续Q3提速+消费回暖·PE重估28倍" },
+        { "name": "基准", "prob": "55%", "range": "13.5~15.5元", "trigger": "增速8-10%平稳·PE维持22-24倍", "most_likely": true },
+        { "name": "悲观", "prob": "25%", "range": "11~12元", "trigger": "消费低迷+集采超预期·PE压至18倍" }
+      ],
+      "current_price_note": "当前13.51元在基准区间下沿——底部区但非追点，等底部确认信号",
+      "weight_ranking": [
+        { "change": "屈光量价齐升", "level": "底", "contribution": "Q3提速主引擎·能否持续是关键" },
+        { "change": "白内障集采出清", "level": "中", "contribution": "影响边际减弱·但仍压制估值" }
+      ],
+      "catalysts": [
+        { "text": "Q3单季净利+14.83%", "status": "已兑现", "note": "暑期旺季+新技术放量" },
+        { "text": "中期分红11-23派现", "status": "已兑现", "note": "股东回报信号" },
+        { "text": "2026年报披露", "status": "待触发", "note": "2027年1-2月·验证Q4是否延续提速" }
+      ],
+      "falsify": { "condition": "Q4单季增速<5%或净利率环比下滑", "status": "未触发·Q3+14.83%向好但需确认趋势" },
+      "valid_nodes": [
+        { "time": "2027年1-2月", "event": "2026年报披露", "verify": "Q4单季增速/净利率/屈光收入占比", "miss_action": "增速<5%→拐点证伪→等下一次底部" }
+      ]
+    }
+  },
+  "matrix_L2": {
+    "active_risks": ["消费医疗持续低迷", "白内障集采超预期降价", "Q3提速或仅是季节性", "底部未经放量确认"],
+    "vetoes": [],
+    "extreme_day": false
+  },
+  "fusion": {
+    "direction": "中性偏弱",
+    "confidence": "中(底部区偏弱=跌不动但未起·非趋势看空)",
+    "form": "底部缩量企稳·空方衰竭中",
+    "verdict": "白虎猖狂克利润/死门=空方衰竭; 青龙返首/九地开门=底部有买盘; 综合中性偏弱·底部区语境"
+  },
+  "pricing": {
+    "target_price": {
+      "sources": [
+        { "source": "基本面估值", "range": "14.3~17.4元", "basis": "2027E净利5.8亿×PE 22-28倍÷8.4亿股" },
+        { "source": "启动特征量度", "range": "18.8~25.6元", "basis": "A底部型×2=25.6/保守回归MA60×1.28=18.8" },
+        { "source": "翻倍基因先例", "range": "14.5~17元", "basis": "模式5案例1.5-2倍·匹配度60%" }
+      ],
+      "overlap_zone": "14.5~17.4元(+7%~+29%)",
+      "divergence_note": "启动特征量度区间过宽(A型×2太远)·当前13.51在三源下沿之下",
+      "confidence": "中(基本面+基因两源收敛14.5-17.4)"
+    },
+    "timing": {
+      "timing_window": "死门期间底部磨底——启动可能等Q4年报验证(2027年1-2月)或春季行情",
+      "strength_check": "底部区+空方衰竭→三源目标价不打折·但需耐心等底部放量确认",
+      "tail_risk": "消费医疗持续低迷+Q3旺季效应消退——如果Q4证伪·底部12.78可能再破"
+    }
+  },
+  "verdict": {
+    "summary": "全国第二大眼科连锁，深跌32%后在底部缩量企稳。Q3单季净利+14.83%提速+新技术设备放量——基本面在好转但市场还没反应。距低点仅+5.7%，在底部候选区。三源目标区14.5~17.4元，当前13.51在三源之下。底部区的票，不急着买——等底部放量确认或Q4年报验证。最大风险是Q3提速只是暑期旺季，不是真拐点。",
+    "dims_oneliner": {
+      "gene": "模式5约60%匹配——眼科连锁第二龙头✅/Q3拐点✅/AI+新设备内生升级✅/替代❌",
+      "state": "z=0底部区·距低+5.7%·深跌32%后缩量企稳2周·MA60远在下",
+      "report": "消费医疗触底回升假设待验证·Q3+14.83%是拐点还是季节性·年报见分晓",
+      "forecast": "中性偏弱——底部区偏弱=跌不动但未起·死门空方衰竭·九地开门买盘悄悄进"
+    },
+    "key_risk": "Q3提速只是暑期旺季不是真拐点——Q4增速掉回<5%·底部12.78再破·看11-12元",
+    "tracking": "2027年1-2月年报·验证Q4是否延续Q3提速+净利率变化"
+  },
+  "verification": null,
+  "view_gene": {
+    "total_lit": 3, "total_partial": 1, "total_vars": 5, "top_pattern": "模式5 景气共振型",
+    "note": "龙头/升级/拐点三项亮·景气度部分亮·替代不亮",
+    "patterns": [
+      { "id": "模式5", "name": "景气共振型", "top": true, "lit_vars": 3, "total_vars": 5,
+        "vars": [
+          { "status": "lit", "name": "主业龙头地位", "evidence": "全国眼科连锁第二·64家医院·双三甲" },
+          { "status": "lit", "name": "内生升级证据", "evidence": "AI筛查/5G远程/全视程晶状体/3D导航显微镜" },
+          { "status": "part", "name": "下游景气可验证", "evidence": "老龄化+近视防控政策✅但消费医疗短期承压" },
+          { "status": "lit", "name": "业绩拐点出现", "evidence": "Q3单季+14.83%·净利率+0.84pp" },
+          { "status": "none", "name": "国产替代逻辑", "evidence": "眼科服务无进口替代逻辑" }
+        ]
+      }
+    ]
+  },
+  "view_state": {
+    "current_idx": 0,
+    "zones": [
+      { "name": "底部区", "range": "距低点<15%·缩量企稳" },
+      { "name": "横盘整理区", "range": "底部平台抬高·均线修复" },
+      { "name": "放量突破区", "range": "放量站上MA60+突破底部平台上沿" },
+      { "name": "主升区", "range": "沿5日线上行" },
+      { "name": "退潮区", "range": "跌破12.78底部低点" }
+    ],
+    "judgment": [
+      { "dim": "价格位置", "status": "lit", "value": "距低+5.7%", "evidence": "<15%底部候选区·深跌32%后" },
+      { "dim": "量能", "status": "lit", "value": "换手0.5-1.6%", "evidence": "底部缩量企稳·11-26放量见底后持续萎缩" },
+      { "dim": "均线结构", "status": "part", "value": "远低于MA60=14.62", "evidence": "中期趋势向下·短期均线拐头" },
+      { "dim": "资金", "status": "part", "value": "融资余额1.29亿", "evidence": "12-03融资净买入21.58万·规模小" },
+      { "dim": "基本面", "status": "lit", "value": "Q3单季+14.83%", "evidence": "拐点信号·但需Q4确认趋势" },
+      { "dim": "题材", "status": "lit", "value": "眼科+AI眼镜+近视防控", "evidence": "AI/智能医疗/DeepSeek概念+政策驱动" },
+      { "dim": "环境", "status": "part", "value": "金叉第6日深水修复段", "evidence": "DIF=-15.4零轴下·对消费医疗股修复空间看窄" }
+    ],
+    "transitions": [
+      { "from": "底部区", "to": "横盘整理", "conditions": [{ "text": "放量站上MA60(14.62)+底部平台抬高", "met": false }] },
+      { "from": "底部区", "to": "退潮区", "conditions": [{ "text": "跌破12.78底部低点", "met": false }] }
+    ],
+    "note": "A底部候选区·缩量企稳2周·等放量确认或年报验证"
+  },
+  "daily_chain": [
+    { "name": "① MACD底座", "tag": "v₀", "output": "中性偏弱(-1)", "formula": "金叉深水段·个股远离MA60" },
+    { "name": "② 柱体油门", "tag": "a", "output": "0——方向未明", "formula": "个股底部MACD柱体未选方向" },
+    { "name": "③ 奇门修正", "tag": "q", "output": "-1偏空", "note": "白虎猖狂克利润/死门空方衰竭; 青龙返首/九地开门底部买盘" },
+    { "name": "④ 合成定级", "tag": "v×a×q", "output": "中性偏弱(g=4)", "formula": "-1×0×-1→无方向×偏空→中性偏弱(底部语境)" },
+    { "name": "⑤ 三源目标价", "tag": "pricing", "output": "overlap 14.5~17.4元", "note": "当前13.51在三源之下·空间+7%~+29%" },
+    { "name": "⑥ 对账回填", "tag": "verify", "output": "首诊无回填", "note": "待下次点播验证" }
+  ],
+  "todo_list": ["盯2027年1-2月年报·验证Q4是否延续Q3提速", "盯底部放量信号·MA60修复", "盯消费医疗政策变化·集采进展"],
+  "history": [
+    { "date": "2026-12-07", "v0": -1, "a_macd": 0, "q_bias": -1, "pred": "中性偏弱", "actual": "--", "hit": "待回填", "error_type": "待回填", "cell": "0_4" }
+  ],
+  "prev_diagnose": null,
+  "timeline": [
+    { "date": "2026-12-07", "type": "diagnose", "event": "首诊：底部区×中性偏弱", "dims": { "gene": "模式5约60%", "state": "z=0底部区", "forecast": "中性偏弱", "report": "消费医疗触底假设待验证" } }
+  ]
+}

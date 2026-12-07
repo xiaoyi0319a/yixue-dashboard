@@ -799,6 +799,18 @@
       "last_zone": "横盘整理",
       "last_gene": "模式5约50%",
       "last_grade": "中性偏弱"
+    },
+    {
+      "code": "301267",
+      "name": "华厦眼科",
+      "last_date": "2026-12-07",
+      "count": 1,
+      "dates": [
+        "2026-12-07"
+      ],
+      "last_zone": "底部区",
+      "last_gene": "模式5约60%",
+      "last_grade": "中性偏弱"
     }
   ]
 }
