@@ -124,6 +124,25 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
     background: rgba(200,70,55,.85); color: #ffe9e4; font-size: 10px; font-weight: 700;
     font-family: var(--serif); vertical-align: 2px; box-shadow: 0 0 10px rgba(200,70,55,.5); }
 
+/* 掉档区样式 */
+.drop-section { margin-top: 20px; }
+.drop-toggle { display: inline-flex; align-items: center; gap: 8px; cursor: pointer;
+    font-family: var(--serif); letter-spacing: .12em; font-size: .92em; color: #8b8fa5;
+    padding: 8px 16px; border: 1px solid rgba(139,143,165,.3); border-radius: 10px;
+    transition: all .25s; user-select: none; }
+.drop-toggle:hover { border-color: rgba(139,143,165,.6); color: #b9bdd0; }
+.drop-toggle .arrow { display: inline-block; transition: transform .3s; font-size: .8em; }
+.drop-toggle.open .arrow { transform: rotate(90deg); }
+.drop-grid { display: none; margin-top: 12px; }
+.drop-grid.show { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; }
+.drop-card { border: 1px solid rgba(139,143,165,.22); border-radius: 12px; padding: 12px 14px;
+    background: linear-gradient(160deg, rgba(30,32,48,.4), rgba(10,13,28,.7)); opacity: .8; }
+.drop-card .dc-name { font-family: var(--serif); font-size: 15px; font-weight: 700; color: #9aa0b8; }
+.drop-card .dc-code { font-family: "SF Mono",Consolas,monospace; font-size: 11px; color: var(--cyan); }
+.drop-card .dc-reason { font-size: 11px; color: #e8b08a; margin-top: 4px; }
+.drop-card .dc-upgrade { font-size: 11px; color: #7ed491; margin-top: 4px; }
+.drop-card .ec-meta { font-size: 11px; color: var(--text-dim); font-family: "SF Mono",Consolas,monospace; }
+
 /* 布防徽标 */
 .guard-badge { display: inline-block; margin-left: 4px; font-size: 12px; vertical-align: 2px;
     filter: drop-shadow(0 0 6px rgba(86,216,228,.5)); }
@@ -407,6 +426,24 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
         /* ---- 强信号名单区块已下线（2026-12-01老师09:01拍板"满弓看板没必要再显示强信号名单"——数据层strong[]照常产出供内部/归因使用,仅前端不渲染名单） ---- */
 
         /* ---- 汇总卡已下线（2026-12-04 看板V2.0改版：信号数量卡删除） ---- */
+
+        /* ---- 掉档区（tiers.drop·默认收起·点击展开） ---- */
+        var dropStocks = (tiers.drop || []);
+        if (dropStocks.length) {
+            html += '<div class="kicker" style="color:#8b8fa5">📦 掉档层<span class="cnt">' + dropStocks.length + '只 · 破位/业绩转负/集群退潮/分型带外 · 日更全扫自动升回</span></div>';
+            html += '<div class="drop-section"><span class="drop-toggle" onclick="this.classList.toggle(\'open\');this.nextElementSibling.classList.toggle(\'show\')">▶ 展开掉档票（' + dropStocks.length + '只）<span class="arrow">▶</span></span>';
+            html += '<div class="drop-grid">';
+            dropStocks.forEach(function (s) {
+                var guardBadge = (s.watch_flag && s.watch_flag.indexOf('布防') !== -1) ? '<span class="guard-badge">🛡️</span>' : '';
+                html += '<div class="drop-card">' +
+                    '<div class="dc-head"><span class="dc-name">' + s.name + guardBadge + '</span><span class="dc-code">' + s.code + '</span></div>' +
+                    '<div class="ec-meta">' + (s.cluster || '') + ' · ' + (s.abc || '') + '型 · 量比 ' + fmt(s.volr, 2) + '</div>' +
+                    '<div class="dc-reason">📉 ' + (s.drop_reason || '掉档') + (s.drop_date ? ' · ' + s.drop_date : '') + '</div>' +
+                    '<div class="dc-upgrade">⬆ 升回条件: ' + (s.upgrade_condition || '重新满足分层条件自动升回') + '</div>' +
+                    '</div>';
+            });
+            html += '</div></div>';
+        }
 
         /* ---- 荣耀榜（2026-12-01老师09:01拍板：从精选层跑出来的翻倍票挂页面最下方） ---- */
         html += '<div id="glory-box"></div>';
