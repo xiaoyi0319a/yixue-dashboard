@@ -257,7 +257,10 @@
    "conflict": "与fusion偏弱定级互证=弱平衡偏空但底部实"
   }
  },
- "verification": null,
+ "verification": {
+  "hit": "❌",
+  "note": "批量回填：历史1次对账 ✅0/⚠️0/❌1"
+ },
  "view_gene": {
   "total_lit": 5,
   "total_partial": 2,
@@ -478,8 +481,8 @@
    "a_macd": 1,
    "q_bias": -1,
    "pred": "无方向",
-   "actual": "停牌/无数据",
-   "hit": "--",
+   "actual": "+10.02%(3天)",
+   "hit": "✅方向对·幅度低估",
    "error_type": "待回填",
    "cell": "1_3"
   }
