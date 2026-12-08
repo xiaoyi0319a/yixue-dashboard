@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
+<title>满弓名单 | 羿学天天看</title>
+<style>
+/* ============================================================
+   满弓名单 · 与首页"鎏金星河版"同一设计语言
+   主色：鎏金 + 深空蓝底；字体：霞鹜文楷标题 + 系统正文
+   数据：data/man_gong.json（每周日20:07自动更新）
+   ============================================================ */
+:root {
+    --gold: #e8c46a;
+    --gold-bright: #ffd98a;
+    --gold-deep: #b8860b;
+    --cyan: #56d8e4;
+    --bg: #05060e;
+    --text: #ece7d6;
+    --text-dim: #9a97a8;
+    --serif: "LXGW WenKai","KaiTi","STKaiti","Noto Serif SC","Songti SC","STSong","SimSun",serif;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    font-family: "Microsoft YaHei","PingFang SC",sans-serif;
+    overflow-x: hidden;
+    line-height: 1.9;
+}
+::selection { background: rgba(232,196,106,.35); color: #fff; }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: #070912; }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg,#3a2f14,#1a3a3f); border-radius: 6px; border: 2px solid #070912; }
+
+/* ---------- 背景层（与首页一致） ---------- */
+#stars { position: fixed; inset: 0; z-index: 0; pointer-events: none; }
+.nebula { position: fixed; border-radius: 50%; filter: blur(90px); opacity: .5; z-index: 0; pointer-events: none; }
+.nebula-1 { width: 55vw; height: 55vw; top: -18vw; left: -12vw;
+    background: radial-gradient(circle, rgba(38,52,120,.55), transparent 65%); }
+.nebula-2 { width: 48vw; height: 48vw; bottom: -15vw; right: -10vw;
+    background: radial-gradient(circle, rgba(18,78,84,.5), transparent 65%); }
+.grain { position: fixed; inset: 0; z-index: 1; pointer-events: none; opacity: .05;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+
+/* ---------- 容器与头部 ---------- */
+.container { max-width: 1180px; margin: 0 auto; padding: 0 20px 48px; position: relative; z-index: 2; }
+.header { text-align: center; padding: 64px 0 26px; position: relative; }
+.header::after { content: ""; display: block; width: 260px; height: 1px; margin: 28px auto 0;
+    background: linear-gradient(90deg, transparent, var(--gold) 30%, var(--gold) 70%, transparent); opacity: .55; }
+.header h1 { margin: 0; font-size: clamp(34px,6vw,52px); letter-spacing: .3em; text-indent: .3em;
+    font-family: var(--serif); font-weight: 700; display: inline-block;
+    background: linear-gradient(135deg,#fff6dd 8%,var(--gold-bright) 32%,var(--gold-deep) 55%,var(--gold-bright) 78%,#fff2c8 96%);
+    background-size: 220% auto; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 6px 26px rgba(232,196,106,.35)); }
+.header .sub { color: var(--text-dim); margin-top: 14px; font-size: .95em; letter-spacing: .18em; }
+.header .env { display: inline-block; margin-top: 10px; font-size: .85em; letter-spacing: .1em;
+    color: var(--cyan); border: 1px solid rgba(86,216,228,.35); border-radius: 999px; padding: 3px 16px;
+    background: rgba(86,216,228,.06); }
+.header .note { max-width: 720px; margin: 14px auto 0; font-size: .82em; color: #b9b6a8; line-height: 1.9;
+    font-family: var(--serif); }
+
+/* ---------- 区块标题 ---------- */
+.kicker { display: flex; align-items: center; gap: 14px; color: var(--gold); font-size: .95em;
+    letter-spacing: .5em; font-family: var(--serif); margin: 40px 0 20px;
+    text-shadow: 0 0 18px rgba(232,196,106,.45); }
+.kicker::before { content: ""; width: 34px; height: 1px; background: var(--gold); opacity: .8;
+    box-shadow: 0 0 10px rgba(232,196,106,.7); }
+.kicker::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, rgba(232,196,106,.55), transparent); }
+.kicker .cnt { letter-spacing: .1em; font-size: .8em; color: var(--text-dim); text-shadow: none; font-family: "Microsoft YaHei","PingFang SC",sans-serif; }
+
+/* ---------- 集群标签云 ---------- */
+.clusters { display: flex; flex-wrap: wrap; gap: 10px; }
+.chip-d { border-color: rgba(255,107,107,.5) !important; background: rgba(255,107,107,.07) !important; }
+.chip { display: inline-flex; align-items: baseline; gap: 8px; padding: 7px 16px;
+    border: 1px solid rgba(232,196,106,.26); border-radius: 10px;
+    background: linear-gradient(160deg, rgba(24,30,58,.55), rgba(10,13,28,.7));
+    font-size: .85em; color: var(--text); transition: all .25s; }
+.chip:hover { border-color: var(--gold); box-shadow: 0 0 16px rgba(232,196,106,.18); transform: translateY(-2px); }
+.chip .cname { font-family: var(--serif); letter-spacing: .08em; }
+.chip .cnum { color: var(--gold-bright); font-weight: 700; font-family: "SF Mono",Consolas,monospace; }
+
+/* ---------- 主体表格 ---------- */
+.table-wrap { overflow-x: auto; border: 1px solid rgba(232,196,106,.18); border-radius: 14px;
+    background: linear-gradient(160deg, rgba(24,30,58,.5), rgba(10,13,28,.75));
+    box-shadow: 0 24px 60px rgba(0,0,0,.45); -webkit-overflow-scrolling: touch; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 980px; }
+thead th { position: sticky; top: 0; background: rgba(14,18,38,.97); color: var(--gold);
+    font-family: var(--serif); font-weight: 700; letter-spacing: .12em; font-size: 12px;
+    padding: 12px 10px; text-align: right; border-bottom: 1px solid rgba(232,196,106,.3); white-space: nowrap; }
+thead th.l, tbody td.l { text-align: left; }
+tbody td { padding: 10px; text-align: right; border-bottom: 1px solid rgba(232,196,106,.08);
+    color: #d8d4c4; white-space: nowrap; font-family: "SF Mono",Consolas,"Microsoft YaHei",monospace; }
+tbody tr { transition: background .2s; }
+tbody tr:hover { background: rgba(232,196,106,.06); }
+tbody tr:last-child td { border-bottom: none; }
+td.name-cell { font-family: var(--serif); font-size: 14px; color: var(--text); font-weight: 700; }
+td.theme-cell { font-family: "Microsoft YaHei","PingFang SC",sans-serif; font-size: 12px; color: #b9b6c8; white-space: normal; min-width: 150px; line-height: 1.6; }
+td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,196,106,.4); font-weight: 600; }
+.code-link { color: var(--cyan); text-decoration: none; }
+.code-link:hover { text-shadow: 0 0 10px rgba(86,216,228,.6); }
+
+/* 信号配色 */
+.pos { color: #7ed491; font-weight: 600; }
+.neg { color: #ff7a5c; font-weight: 600; }
+.volr-low { color: #7ed491; font-weight: 700; }   /* 缩量偏多 */
+.volr-high { color: #f0a35c; font-weight: 700; }  /* 放量试盘 */
+.lu-badge { display: inline-block; min-width: 22px; padding: 1px 7px; border-radius: 999px;
+    background: rgba(232,196,106,.14); color: var(--gold-bright); font-weight: 700; text-align: center; }
+.lu-badge.hot { background: rgba(200,80,60,.25); color: #ffab8f; box-shadow: 0 0 12px rgba(255,122,92,.3); }
+
+/* 档位徽标 */
+.grade { display: inline-block; padding: 2px 12px; border-radius: 8px; font-size: 12px;
+    font-family: var(--serif); letter-spacing: .08em; white-space: nowrap; }
+.grade-a { background: rgba(232,196,106,.16); color: var(--gold-bright); border: 1px solid rgba(232,196,106,.45); }
+.grade-b { background: rgba(86,216,228,.1); color: var(--cyan); border: 1px solid rgba(86,216,228,.35); }
+
+/* 新徽标 */
+.new-badge { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 6px;
+    background: rgba(200,70,55,.85); color: #ffe9e4; font-size: 10px; font-weight: 700;
+    font-family: var(--serif); vertical-align: 2px; box-shadow: 0 0 10px rgba(200,70,55,.5); }
+
+/* 掉档区样式 */
+.drop-section { margin-top: 20px; }
+.drop-toggle { display: inline-flex; align-items: center; gap: 8px; cursor: pointer;
+    font-family: var(--serif); letter-spacing: .12em; font-size: .92em; color: #8b8fa5;
+    padding: 8px 16px; border: 1px solid rgba(139,143,165,.3); border-radius: 10px;
+    transition: all .25s; user-select: none; }
+.drop-toggle:hover { border-color: rgba(139,143,165,.6); color: #b9bdd0; }
+.drop-toggle .arrow { display: inline-block; transition: transform .3s; font-size: .8em; }
+.drop-toggle.open .arrow { transform: rotate(90deg); }
+.drop-grid { display: none; margin-top: 12px; }
+.drop-grid.show { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; }
+.drop-card { border: 1px solid rgba(139,143,165,.22); border-radius: 12px; padding: 12px 14px;
+    background: linear-gradient(160deg, rgba(30,32,48,.4), rgba(10,13,28,.7)); opacity: .8; }
+.drop-card .dc-name { font-family: var(--serif); font-size: 15px; font-weight: 700; color: #9aa0b8; }
+.drop-card .dc-code { font-family: "SF Mono",Consolas,monospace; font-size: 11px; color: var(--cyan); }
+.drop-card .dc-reason { font-size: 11px; color: #e8b08a; margin-top: 4px; }
+.drop-card .dc-upgrade { font-size: 11px; color: #7ed491; margin-top: 4px; }
+.drop-card .ec-meta { font-size: 11px; color: var(--text-dim); font-family: "SF Mono",Consolas,monospace; }
+
+/* 布防徽标 */
+.guard-badge { display: inline-block; margin-left: 4px; font-size: 12px; vertical-align: 2px;
+    filter: drop-shadow(0 0 6px rgba(86,216,228,.5)); }
+
+/* 图例 */
+.legend { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 12px; font-size: .78em; color: var(--text-dim); }
+.glory-empty { padding: 28px 16px; text-align: center; color: var(--text-dim); font-family: var(--serif); letter-spacing: .12em; border: 1px dashed rgba(232,196,106,.35); border-radius: 12px; margin-top: 10px; }
+.glory-box td.pos { color: #e8c46a; font-weight: 600; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; }
+
+/* 三因子齐备精选卡片区 */
+.elite-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
+.elite-card { border: 1px solid rgba(232,196,106,.4); border-radius: 12px; padding: 14px 16px;
+    background: linear-gradient(160deg, rgba(232,196,106,.1), rgba(10,13,28,.8));
+    box-shadow: 0 0 22px rgba(232,196,106,.1); transition: all .25s; }
+.elite-card:hover { transform: translateY(-3px); box-shadow: 0 0 30px rgba(232,196,106,.22); border-color: var(--gold); }
+.ec-head { display: flex; justify-content: space-between; align-items: baseline; }
+.ec-name { font-family: var(--serif); font-size: 17px; font-weight: 700; color: var(--gold-bright); }
+.ec-code { font-family: "SF Mono",Consolas,monospace; font-size: 12px; color: var(--cyan); }
+.ec-theme { font-size: 12px; color: #b9b6c8; margin: 6px 0; line-height: 1.6; }
+.ec-meta { font-size: 11px; color: var(--text-dim); font-family: "SF Mono",Consolas,monospace; }
+.ec-meta b { color: var(--gold-bright); }
+
+/* ---------- 诊断分层区（V2.0·周更链条跑到终点） ---------- */
+.diag-tier { margin-bottom: 26px; }
+.dt-head { font-family: var(--serif); letter-spacing: .12em; font-size: .98em; margin: 22px 0 12px;
+    display: flex; align-items: center; gap: 10px; }
+.dt-head .n { display: inline-block; min-width: 22px; padding: 0 9px; border-radius: 999px;
+    font-family: "SF Mono",Consolas,monospace; font-size: .82em; font-weight: 700; }
+.tier-first .dt-head { color: var(--gold-bright); text-shadow: 0 0 14px rgba(232,196,106,.5); }
+.tier-first .dt-head .n { background: rgba(232,196,106,.2); color: var(--gold-bright); border: 1px solid rgba(232,196,106,.55); }
+.tier-watch .dt-head { color: var(--cyan); text-shadow: 0 0 14px rgba(86,216,228,.4); }
+.tier-watch .dt-head .n { background: rgba(86,216,228,.12); color: var(--cyan); border: 1px solid rgba(86,216,228,.45); }
+.tier-drop .dt-head { color: #8b8fa5; }
+.tier-drop .dt-head .n { background: rgba(139,143,165,.12); color: #8b8fa5; border: 1px solid rgba(139,143,165,.4); }
+.diag-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+.diag-card { border-radius: 12px; padding: 14px 16px; transition: all .25s; position: relative;
+    background: linear-gradient(160deg, rgba(24,30,58,.55), rgba(10,13,28,.78)); }
+.diag-card:hover { transform: translateY(-3px); }
+.tier-first .diag-card { border: 1px solid rgba(232,196,106,.5); box-shadow: 0 0 20px rgba(232,196,106,.12); }
+.tier-first .diag-card:hover { box-shadow: 0 0 30px rgba(232,196,106,.25); border-color: var(--gold-bright); }
+.tier-watch .diag-card { border: 1px solid rgba(86,216,228,.3); box-shadow: 0 0 14px rgba(86,216,228,.07); }
+.tier-watch .diag-card:hover { box-shadow: 0 0 24px rgba(86,216,228,.18); border-color: var(--cyan); }
+.tier-drop .diag-card { border: 1px solid rgba(139,143,165,.22); opacity: .85; }
+.tier-drop .diag-card:hover { border-color: rgba(139,143,165,.5); box-shadow: 0 0 18px rgba(139,143,165,.12); }
+.dc-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 4px; }
+.dc-name { font-family: var(--serif); font-size: 16px; font-weight: 700; }
+.tier-first .dc-name { color: var(--gold-bright); }
+.tier-watch .dc-name { color: #a8ecf2; }
+.tier-drop .dc-name { color: #b9bdd0; }
+.dc-code { font-family: "SF Mono",Consolas,monospace; font-size: 11px; color: var(--cyan); }
+.dc-mode { font-size: 12px; color: #d8d4c4; margin: 3px 0; }
+.dc-mode b { font-family: var(--serif); }
+.tier-first .dc-mode b { color: var(--gold-bright); }
+.tier-watch .dc-mode b { color: var(--cyan); }
+.tier-drop .dc-mode b { color: #9aa0b8; }
+.dc-row { font-size: 11px; color: var(--text-dim); font-family: "SF Mono",Consolas,monospace; margin: 2px 0; }
+.dc-target { font-size: 12px; color: #7ed491; font-family: "SF Mono",Consolas,monospace; margin: 5px 0 3px; }
+.dc-short { font-size: 11.5px; color: #e8b08a; line-height: 1.65; margin: 3px 0; }
+.dc-trigger { font-size: 11px; color: #9a97a8; border-top: 1px dashed rgba(154,151,168,.25); padding-top: 6px; margin-top: 7px; line-height: 1.6; }
+.dc-trigger b { color: var(--cyan); font-weight: 600; }
+.diag-note { font-size: .78em; color: #7a7f96; margin-top: 10px; line-height: 1.8; }
+
+/* ---------- 汇总与页脚 ---------- */
+.summary { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
+.sum-card { flex: 1; min-width: 200px; padding: 16px 22px; text-align: center;
+    border: 1px solid rgba(232,196,106,.2); border-radius: 12px;
+    background: linear-gradient(160deg, rgba(24,30,58,.5), rgba(10,13,28,.72)); }
+.sum-card .n { font-size: 30px; font-weight: 700; font-family: "SF Mono",Consolas,monospace; }
+.sum-card .t { font-size: .8em; color: var(--text-dim); letter-spacing: .2em; font-family: var(--serif); }
+.sum-card.gold .n { color: var(--gold-bright); text-shadow: 0 0 18px rgba(232,196,106,.45); }
+.sum-card.cyan .n { color: var(--cyan); }
+.sum-card.dim .n { color: #8b8fa5; }
+
+.footer { margin-top: 52px; padding-top: 24px; border-top: 1px solid rgba(232,196,106,.14);
+    color: #7a7f96; font-size: .8em; text-align: center; line-height: 2.1; position: relative; z-index: 2; }
+.footer .taiji { display: inline-block; font-size: 22px; margin-bottom: 6px; animation: spin 14s linear infinite;
+    filter: drop-shadow(0 0 10px rgba(86,216,228,.5)); }
+@keyframes spin { to { transform: rotate(360deg); } }
+.attr-note { color: #6d7186; font-size: .78em; margin-top: 4px; }
+.attr-note code { color: var(--cyan); background: rgba(86,216,228,.08); padding: 1px 7px; border-radius: 6px; font-size: .95em; }
+
+/* ---------- 空数据/异常态 ---------- */
+.empty-state { text-align: center; padding: 90px 20px; color: var(--text-dim); font-family: var(--serif); font-size: 1.05em; letter-spacing: .25em; }
+.empty-state .icon { font-size: 44px; display: block; margin-bottom: 18px; opacity: .6; }
+.error-detail { font-size: .75em; color: #6d7186; letter-spacing: .05em; margin-top: 10px; font-family: monospace; }
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 860px) {
+    .header { padding: 48px 0 20px; }
+    .container { padding: 0 14px 40px; }
+    table { font-size: 12px; }
+}
+@media (max-width: 520px) {
+    .header h1 { letter-spacing: .2em; text-indent: .2em; }
+    .chip { padding: 6px 12px; font-size: .8em; }
+    .sum-card { min-width: 45%; }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .01s !important; transition-duration: .2s !important; }
+}
+</style>
+</head>
+<body>
+
+<canvas id="stars"></canvas>
+<div class="nebula nebula-1"></div>
+<div class="nebula nebula-2"></div>
+<div class="grain"></div>
+
+<div class="container">
+
+    <div class="header">
+        <h1>满弓名单</h1>
+        <div class="sub" id="mg-date">数据加载中…</div>
+        <div><span class="env" id="mg-env"></span></div>
+        <div style="margin-top:18px"><button id="mg-copy-btn" onclick="copyWatchlist()" style="padding:10px 26px;border:1px solid var(--gold);border-radius:8px;color:var(--gold);background:transparent;cursor:pointer;font-size:.92em;letter-spacing:.12em">📋 复制当天名单</button></div>
+    </div>
+
+    <div id="mg-content">
+        <div class="empty-state">
+            <span class="icon">🏹</span>
+            正在拉取满弓数据…
+        </div>
+    </div>
+
+    <div class="footer">
+        <span class="taiji">☯</span>
+        <p id="mg-footer-line">⏰ 每周日 20:07 自动更新（满弓扫描V1.0）</p>
+        <p>⚠️ 满弓名单仅为模式匹配候选，不构成投资建议。股市有风险，投资需谨慎。</p>
+        <p class="attr-note">归因库入口：每只标的的归因记录存于 <code id="mg-attr">memory/满弓/归因库.jsonl</code>（复盘用，非公开页面）</p>
+    </div>
+</div>
+
+<script>
+/* ============================================================
+   星空背景：与首页同一套 3D 粒子星野（失败则静默跳过，保底可读）
+   ============================================================ */
+(function () {
+    try { starfield(); } catch (e) {}
+    function starfield(){
+        var cv = document.getElementById('stars');
+        if (!cv) return;
+        var ctx = cv.getContext('2d');
+        var W, H, CX, CY, N = 200, stars = [], i;
+        var mouseX = 0, mouseY = 0, rx = 0, ry = 0, t = 0;
+        function resize(){
+            W = cv.width = innerWidth * devicePixelRatio;
+            H = cv.height = innerHeight * devicePixelRatio;
+            cv.style.width = innerWidth + 'px'; cv.style.height = innerHeight + 'px';
+            CX = W / 2; CY = H / 2;
+        }
+        resize(); addEventListener('resize', resize);
+        for (i = 0; i < N; i++) stars.push({
+            x:(Math.random()-.5)*2, y:(Math.random()-.5)*2, z:Math.random(),
+            tw:Math.random()*Math.PI*2, gold:Math.random()<.3, size:.5+Math.random()*1.6
+        });
+        addEventListener('mousemove', function (e){
+            mouseX = e.clientX / innerWidth - .5; mouseY = e.clientY / innerHeight - .5;
+        });
+        (function frame(){
+            t += .008;
+            ctx.clearRect(0, 0, W, H);
+            ry += (mouseX * .5 - ry) * .04; rx += (mouseY * .35 - rx) * .04;
+            var cosY = Math.cos(ry + t * .1), sinY = Math.sin(ry + t * .1);
+            var cosX = Math.cos(rx), sinX = Math.sin(rx), D = 1.15;
+            for (i = 0; i < N; i++){
+                var s = stars[i]; s.z -= .0006;
+                if (s.z <= .02) { s.z = 1; s.x = (Math.random()-.5)*2; s.y = (Math.random()-.5)*2; }
+                var x = s.x * cosY, z = s.x * sinY + s.z;
+                var y = s.y * cosX - z * sinX * .3;
+                z = s.y * sinX * .3 + z * cosX;
+                var p = D / (z + .0001);
+                var sx = CX + x * p * CX * .9, sy = CY + y * p * CY * .9;
+                if (sx < -50 || sx > W + 50 || sy < -50 || sy > H + 50) continue;
+                var depth = Math.max(0, Math.min(1, 1 - z));
+                var alpha = depth * (.35 + .65 * Math.abs(Math.sin(s.tw + t * 3)));
+                var r = s.size * depth * devicePixelRatio;
+                ctx.beginPath();
+                ctx.arc(sx, sy, r, 0, Math.PI * 2);
+                ctx.fillStyle = s.gold ? 'rgba(232,196,106,' + alpha + ')' : 'rgba(' + (140+depth*60|0) + ',' + (200+depth*30|0) + ',230,' + (alpha*.85) + ')';
+                ctx.shadowBlur = depth * 14;
+                ctx.shadowColor = s.gold ? 'rgba(232,196,106,.8)' : 'rgba(120,210,235,.7)';
+                ctx.fill(); ctx.shadowBlur = 0;
+            }
+            requestAnimationFrame(frame);
+        })();
+    }
+})();
+
+/* ============================================================
+   数据渲染：data/man_gong.json
+   ============================================================ */
+(function () {
+    var box = document.getElementById('mg-content');
+
+    function fmt(v, digits) {
+        if (v === null || v === undefined || isNaN(v)) return '—';
+        return Number(v).toFixed(digits === undefined ? 1 : digits);
+    }
+    function cls(v) { return v > 0 ? 'pos' : (v < 0 ? 'neg' : ''); }
+
+    function emptyState(msg, detail) {
+        box.innerHTML = '<div class="empty-state"><span class="icon">🏹</span>' + msg +
+            (detail ? '<div class="error-detail">' + detail + '</div>' : '') + '</div>';
+    }
+
+    function render(d, diag) {
+        document.getElementById('mg-date').textContent = '数据日期 ' + d.date + (d.version ? ' · ' + d.version : '');
+        document.getElementById('mg-env').textContent = d.env || '';
+        if (d.attr_log) document.getElementById('mg-attr').textContent = d.attr_log;
+
+        var html = '';
+
+
+        /* ---- 集群统计条（V2.0带D共振标记） ---- */
+        var clusters = d.clusters || [];
+        if (Array.isArray(clusters) && clusters.length) {
+            var total = 0, chips = clusters.map(function (c) {
+                total += c.n;
+                var selTxt = (c.sel !== undefined) ? '/' + c.sel : '';
+                return '<span class="chip' + (c.D ? ' chip-d' : '') + '"><span class="cname">' + (c.D ? '🔥' : '') + c.name + '</span><span class="cnum">' + c.n + selTxt + '</span></span>';
+            }).join('');
+            html += '<div class="kicker">集群分布<span class="cnt">池 ' + total + ' 只 · 右数=池/入选 · 🔥=近3日共振</span></div>' +
+                    '<div class="clusters">' + chips + '</div>';
+        } else {
+            var cl = d.clusters || {}, total2 = 0;
+            var chips2 = Object.keys(cl).map(function (k) {
+                total2 += cl[k];
+                return '<span class="chip"><span class="cname">' + k + '</span><span class="cnum">' + cl[k] + '</span></span>';
+            }).join('');
+            html += '<div class="kicker">集群分布<span class="cnt">共 ' + total2 + ' 只入集群</span></div>' +
+                    '<div class="clusters">' + chips2 + '</div>';
+        }
+
+        /* ---- V2.0 分层卡片渲染函数 ---- */
+        function v2Card(s) {
+            var fireBadge = s.fire ? '<span style="color:#ff6b6b">🔥</span> ' : '';
+            var newBadge = s.is_new ? '<span class="new-badge">新</span>' : '';
+            var guardBadge = (s.watch_flag && s.watch_flag.indexOf('布防') !== -1) ? '<span class="guard-badge">🛡️</span>' : '';
+            var qdColor = s.qd_state === '临界🔥' ? '#ff6b6b' : (s.qd_state === '抬头' ? 'var(--text)' : 'var(--text-dim)');
+            return '<div class="elite-card">' +
+                '<div class="ec-head"><span class="ec-name">' + fireBadge + s.name + newBadge + guardBadge + '</span><span class="ec-code">' + s.code + '</span></div>' +
+                '<div class="ec-theme">' + s.cluster + ' · ' + s.abc + '型 · ' + s.modes + '</div>' +
+                '<div class="ec-meta">启动条件: ' + s.qidong + ' <span style="color:' + qdColor + '">[' + s.qd_state + ']</span> · 距低' + fmt(s.dist_low) + '% · ' + fmt(s.mcap) + '亿</div>' +
+                '<div class="ec-meta">量比 ' + fmt(s.volr, 2) + ' · 净利 ' + (s.profit_yoy != null ? '<b style="color:' + (s.profit_yoy > 0 ? '#7bed9f' : '#ff6b6b') + '">' + (s.profit_yoy > 0 ? '+' : '') + Math.round(s.profit_yoy) + '%</b>' : '—') + '</div>' +
+                '<div class="ec-meta" style="color:var(--text-dim)">量度目标: ' + (s.target || '待量度') + '</div>' +
+                '<div class="ec-meta" style="color:var(--text-dim)">短板: ' + (s.shortboard || '—') + '</div>' +
+                '<div class="ec-meta" style="color:var(--text-dim)">触发器: ' + (s.trigger || '—') + '</div>' +
+                '</div>';
+        }
+
+        /* ---- V2.0 第一梯队 + 近火观察 ---- */
+        var tiers = d.tiers || {};
+        if (tiers.first && tiers.first.length) {
+            html += '<div class="kicker">🥇 第一梯队<span class="cnt">试盘档·可买 · ' + tiers.first.length + '只 · 涨停试盘直进/大阳倍量须带安静窗</span></div>';
+            html += '<div class="elite-grid">' + tiers.first.map(v2Card).join('') + '</div>';
+        }
+        if (tiers.near_fire && tiers.near_fire.length) {
+            html += '<div class="kicker">⚡ 近火观察档<span class="cnt">万事俱备火柴在手边 · ' + tiers.near_fire.length + '只 · 按量比降序，>0.8最先点火</span></div>';
+            html += '<div class="elite-grid">' + tiers.near_fire.map(v2Card).join('') + '</div>';
+        }
+
+        /* ---- 旧版三因子精选区（兼容V1数据） ---- */
+        var elite = d.elite || [];
+        if (elite.length) {
+            html += '<div class="kicker">三因子齐备 · 今日精选<span class="cnt">题材集群×底部位置×资金点火俱全·每日盘前更新</span></div>';
+            html += '<div class="elite-grid">';
+            elite.forEach(function (s) {
+                html += '<div class="elite-card">' +
+                    '<div class="ec-head"><span class="ec-name">' + s.name + (s.is_new ? '<span class="new-badge">新</span>' : '') + ((s.watch_flag && s.watch_flag.indexOf('布防') !== -1) ? '<span class="guard-badge">🛡️</span>' : '') + '</span><span class="ec-code">' + s.code + '</span></div>' +
+                    '<div class="ec-theme">' + s.theme + '</div>' +
+                    '<div class="ec-meta">距低点 <b>' + fmt(s.dist_low) + '%</b> · 市值 ' + fmt(s.mcap) + '亿 · 量比 ' + fmt(s.volr, 2) + ' · 试盘涨停 ' + s.limit_up + '</div>' +
+                    '</div>';
+            });
+            html += '</div>';
+        }
+
+        /* ---- 旧诊断分层区已下线（2026-12-04 看板V2.0改版：第一梯队/近火观察取代旧三档诊断区） ---- */
+
+        /* ---- 强信号名单区块已下线（2026-12-01老师09:01拍板"满弓看板没必要再显示强信号名单"——数据层strong[]照常产出供内部/归因使用,仅前端不渲染名单） ---- */
+
+        /* ---- 汇总卡已下线（2026-12-04 看板V2.0改版：信号数量卡删除） ---- */
+
+        /* ---- 掉档区（tiers.drop·默认收起·点击展开） ---- */
+        var dropStocks = (tiers.drop || []);
+        if (dropStocks.length) {
+            html += '<div class="kicker" style="color:#8b8fa5">📦 掉档层<span class="cnt">' + dropStocks.length + '只 · 破位/业绩转负/集群退潮/分型带外 · 日更全扫自动升回</span></div>';
+            html += '<div class="drop-section"><span class="drop-toggle" onclick="this.classList.toggle(\'open\');this.nextElementSibling.classList.toggle(\'show\')">▶ 展开掉档票（' + dropStocks.length + '只）<span class="arrow">▶</span></span>';
+            html += '<div class="drop-grid">';
+            dropStocks.forEach(function (s) {
+                var guardBadge = (s.watch_flag && s.watch_flag.indexOf('布防') !== -1) ? '<span class="guard-badge">🛡️</span>' : '';
+                html += '<div class="drop-card">' +
+                    '<div class="dc-head"><span class="dc-name">' + s.name + guardBadge + '</span><span class="dc-code">' + s.code + '</span></div>' +
+                    '<div class="ec-meta">' + (s.cluster || '') + ' · ' + (s.abc || '') + '型 · 量比 ' + fmt(s.volr, 2) + '</div>' +
+                    '<div class="dc-reason">📉 ' + (s.drop_reason || '掉档') + (s.drop_date ? ' · ' + s.drop_date : '') + '</div>' +
+                    '<div class="dc-upgrade">⬆ 升回条件: ' + (s.upgrade_condition || '重新满足分层条件自动升回') + '</div>' +
+                    '</div>';
+            });
+            html += '</div></div>';
+        }
+
+        /* ---- 荣耀榜（2026-12-01老师09:01拍板：从精选层跑出来的翻倍票挂页面最下方） ---- */
+        html += '<div id="glory-box"></div>';
+
+        box.innerHTML = html;
+        renderGlory();
+    }
+
+    var gloryData = null;
+    function renderGlory() {
+        var gb = document.getElementById('glory-box');
+        if (!gb) return;
+        var g = gloryData || { items: [] };
+        var h = '<div class="kicker">荣耀榜<span class="cnt">从精选层跑出来的翻倍票 · 由火源任务确认写入</span></div>';
+        if (g.items && g.items.length) {
+            h += '<div class="table-wrap"><table><thead><tr>' +
+                '<th class="l">代码</th><th class="l">名称</th><th>精选层入选</th><th>点火日</th><th>翻倍确认</th><th>最高涨幅</th><th class="l">题材</th>' +
+                '</tr></thead><tbody>';
+            g.items.forEach(function (it) {
+                h += '<tr><td class="l">' + it.code + '</td><td class="l name-cell">' + it.name + '</td>' +
+                    '<td>' + (it.entry_date || '-') + '</td><td>' + (it.fire_date || '-') + '</td>' +
+                    '<td>' + (it.double_date || '-') + '</td>' +
+                    '<td class="pos">' + (it.gain_pct != null ? '+' + it.gain_pct + '%' : '-') + '</td>' +
+                    '<td class="l theme-cell">' + (it.theme || '') + '</td></tr>';
+            });
+            h += '</tbody></table></div>';
+        } else {
+            h += '<div class="glory-empty">🏹 虚位以待——等待第一位从精选层翻倍的选手</div>';
+        }
+
+        gb.innerHTML = h;
+    }
+
+    function copyWatchlist() {
+        if (!mainData) return;
+        var lines = [];
+        var t = mainData.tiers || {};
+        if (t.first && t.first.length) {
+            lines.push('【试盘档】');
+            t.first.forEach(function (s) { lines.push(s.name + ' ' + s.code); });
+        }
+        if (t.near_fire && t.near_fire.length) {
+            lines.push('');
+            lines.push('【观察档】');
+            t.near_fire.forEach(function (s) { lines.push(s.name + ' ' + s.code); });
+        }
+        var text = lines.join('\n');
+        var btn = document.getElementById('mg-copy-btn');
+        function ok() { btn.textContent = '✅ 已复制 ' + (t.first.length + (t.near_fire ? t.near_fire.length : 0)) + '只'; setTimeout(function () { btn.textContent = '📋 复制当天名单'; }, 2500); }
+        function fail() { btn.textContent = '❌ 复制失败，请重试'; setTimeout(function () { btn.textContent = '📋 复制当天名单'; }, 3000); }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(ok).catch(function () {
+                if (fallbackCopy(text)) ok(); else fail();
+            });
+        } else if (fallbackCopy(text)) ok(); else fail();
+    }
+    function fallbackCopy(text) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0;pointer-events:none';
+        document.body.appendChild(ta);
+        ta.select(); ta.setSelectionRange(0, text.length);
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+        return ok;
+    }
+    window.copyWatchlist = copyWatchlist;
+    window.fallbackCopy = fallbackCopy;
+    var mainData = null, diagData = null;
+    function tryRender() {
+        if (!mainData) return;
+        var tiers = mainData.tiers || {};
+        var hasFirst = tiers.first && tiers.first.length;
+        var hasNear = tiers.near_fire && tiers.near_fire.length;
+        if (!hasFirst && !hasNear) {
+            emptyState('本周扫描未产生数据');
+            return;
+        }
+        render(mainData, diagData);
+    }
+
+    fetch('data/man_gong.json', { cache: 'no-store' })
+        .then(function (r) {
+            if (!r.ok) throw new Error('HTTP ' + r.status);
+            return r.json();
+        })
+        .then(function (d) {
+            mainData = d;
+            tryRender();
+        })
+        .catch(function (e) {
+            emptyState('本周扫描未产生数据', String(e && e.message || e));
+        });
+
+    /* 荣耀榜数据：失败静默跳过 */
+    fetch('data/man_gong_glory.json?t=' + Date.now(), { cache: 'no-store' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (d) { gloryData = d; tryRender(); })
+        .catch(function () { /* 无荣耀数据时静默 */ });
+
+    /* 诊断分层数据：失败静默跳过（诊断块不显示），不影响主数据 */
+    fetch('data/man_gong_diagnose.json?t=' + Date.now(), { cache: 'no-store' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (d) { diagData = d; tryRender(); })
+        .catch(function () { /* 无诊断数据时静默 */ });
+})();
+</script>
+</body>
+</html>
