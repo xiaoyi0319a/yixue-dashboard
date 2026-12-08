@@ -364,9 +364,9 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
         if (Array.isArray(clusters) && clusters.length) {
             var total = 0, chips = clusters.map(function (c) {
                 total += c.n;
-                return '<span class="chip' + (c.D ? ' chip-d' : '') + '"><span class="cname">' + (c.D ? '🔥' : '') + c.name + '</span><span class="cnum">' + c.n + '</span></span>';
+                return '<span class="chip' + (c.D ? ' chip-d' : '') + '"><span class="cname">' + (c.D ? '🔥' : '') + c.name + '</span><span class="cnum">' + c.n + selTxt + '</span></span>';
             }).join('');
-            html += '<div class="kicker">集群分布<span class="cnt">共 ' + total + ' 只 · 🔥=近3日共振态（≥2只涨停）</span></div>' +
+            html += '<div class="kicker">集群分布<span class="cnt">池 ' + total + ' 只 · 右数=池/入选 · 🔥=近3日共振</span></div>' +
                     '<div class="clusters">' + chips + '</div>';
         } else {
             var cl = d.clusters || {}, total2 = 0;
