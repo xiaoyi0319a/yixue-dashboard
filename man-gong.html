@@ -399,7 +399,7 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
         /* ---- V2.0 第一梯队 + 近火观察 ---- */
         var tiers = d.tiers || {};
         if (tiers.first && tiers.first.length) {
-            html += '<div class="kicker">🥇 第一梯队<span class="cnt">试盘档·可买 · ' + tiers.first.length + '只 · 涨停试盘直进/大阳倍量须带安静窗</span></div>';
+            html += '<div class="kicker">🥇 第一梯队<span class="cnt">试盘档 · ' + tiers.first.length + '只 · 涨停试盘直进/大阳倍量须带安静窗</span></div>';
             html += '<div class="elite-grid">' + tiers.first.map(v2Card).join('') + '</div>';
         }
         if (tiers.near_fire && tiers.near_fire.length) {
