@@ -836,6 +836,18 @@
       "last_zone": "底部区",
       "last_gene": "无模式可归",
       "last_grade": "偏弱"
+    },
+    {
+      "code": "603456",
+      "name": "九洲药业",
+      "last_date": "20261208",
+      "count": 1,
+      "dates": [
+        "20261208"
+      ],
+      "last_zone": "横盘整理",
+      "last_gene": "模式5景气共振型(弱)",
+      "last_grade": "中性偏弱"
     }
   ]
 }
