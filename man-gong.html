@@ -491,12 +491,23 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
             lines.push('【观察档】');
             t.near_fire.forEach(function (s) { lines.push(s.name + ' ' + s.code); });
         }
+        var expected = t.first.length + (t.near_fire ? t.near_fire.length : 0);
+        lines.push('——共' + expected + '只——');
         var text = lines.join('\n');
         var btn = document.getElementById('mg-copy-btn');
-        function ok() { btn.textContent = '✅ 已复制 ' + (t.first.length + (t.near_fire ? t.near_fire.length : 0)) + '只'; setTimeout(function () { btn.textContent = '📋 复制当天名单'; }, 2500); }
+        function ok() { btn.textContent = '✅ 已复制 ' + expected + '只'; setTimeout(function () { btn.textContent = '📋 复制当天名单'; }, 2500); }
         function fail() { btn.textContent = '❌ 复制失败，请重试'; setTimeout(function () { btn.textContent = '📋 复制当天名单'; }, 3000); }
+        function verifyAndOk() {
+            if (!navigator.clipboard || !navigator.clipboard.readText) { ok(); return; }
+            navigator.clipboard.readText().then(function (pasted) {
+                var actual = pasted.split('\n').filter(function (l) { return l.trim() && !l.match(/^[\u3010\u2014]/); }).length;
+                if (actual >= expected) { ok(); }
+                else if (fallbackCopy(text)) { ok(); }
+                else { fail(); }
+            }).catch(function () { ok(); });
+        }
         if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(text).then(ok).catch(function () {
+            navigator.clipboard.writeText(text).then(verifyAndOk).catch(function () {
                 if (fallbackCopy(text)) ok(); else fail();
             });
         } else if (fallbackCopy(text)) ok(); else fail();
