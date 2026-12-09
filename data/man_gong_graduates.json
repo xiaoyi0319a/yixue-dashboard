@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-09",
+  "graduates": [
+    {
+      "code": "002642",
+      "name": "荣联科技",
+      "grad_date": "2026-12-04",
+      "pattern": "模式5景气共振",
+      "modes": "景气共振·技术概念",
+      "gain_pct": 112,
+      "double_attr": {
+        "date": "2026-12-04",
+        "gain_pct": 112,
+        "chain": "AI应用/算力"
+      },
+      "fire_confirm": {
+        "date": "2026-11-24",
+        "note": "荣耀榜毕业票"
+      },
+      "fire_fail": null,
+      "exit_state": "graduated_double"
+    }
+  ]
+}

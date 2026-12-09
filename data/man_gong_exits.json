@@ -1,0 +1,1 @@
+{"date": "2026-12-09", "exits": [], "rule": "出精选层(掉档/破位/移出)的票≠跟踪终止：入出站观察窗30交易日,周统批量回查结局——涨40%=转正graduate/持续破位=fire_fail回写,负例不漏收。生成挂点=日更存量出列时自动写入{code,name,exit_date,exit_reason,observe_deadline,state:pending}。消费=火源周统Step3a。"}
