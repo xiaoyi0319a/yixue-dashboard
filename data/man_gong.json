@@ -32,7 +32,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·资源品涨价",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.93)",
         "qd_state": "试盘11次·60日11次",
         "dist_low": 14.9,
@@ -63,7 +63,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 2
+        "multi_cluster_n": 2,
+        "fire_score": 3
       },
       {
         "code": "603062",
@@ -72,7 +73,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.95)",
         "qd_state": "试盘8次·60日15次",
         "dist_low": 5.3,
@@ -103,7 +104,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 2
+        "multi_cluster_n": 2,
+        "fire_score": 3
       },
       {
         "code": "002705",
@@ -112,7 +114,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.89)",
         "qd_state": "试盘6次·60日9次",
         "dist_low": 11.1,
@@ -143,7 +145,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 6
+        "multi_cluster_n": 6,
+        "fire_score": 3
       },
       {
         "code": "688357",
@@ -152,7 +155,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.82)",
         "qd_state": "试盘6次·60日17次",
         "dist_low": 9.8,
@@ -183,7 +186,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 2
+        "multi_cluster_n": 2,
+        "fire_score": 3
       },
       {
         "code": "600959",
@@ -192,7 +196,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.70)",
         "qd_state": "试盘6次·60日10次",
         "dist_low": 5.7,
@@ -223,7 +227,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 6
+        "multi_cluster_n": 6,
+        "fire_score": 3
       },
       {
         "code": "000908",
@@ -232,7 +237,7 @@
         "abc": "A",
         "type": "A",
         "modes": "困境反转·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.05)",
         "qd_state": "试盘5次·60日5次",
         "dist_low": 8.4,
@@ -263,7 +268,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 3
+        "multi_cluster_n": 3,
+        "fire_score": 3
       },
       {
         "code": "002480",
@@ -272,7 +278,7 @@
         "abc": "B",
         "type": "B",
         "modes": "景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.89)",
         "qd_state": "试盘5次·60日16次",
         "dist_low": 19.7,
@@ -303,7 +309,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 5
+        "multi_cluster_n": 5,
+        "fire_score": 3
       },
       {
         "code": "300797",
@@ -312,7 +319,7 @@
         "abc": "A",
         "type": "A",
         "modes": "资源品涨价·景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.10)",
         "qd_state": "试盘4次·60日4次",
         "dist_low": 12.8,
@@ -343,7 +350,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 4
+        "multi_cluster_n": 4,
+        "fire_score": 3
       },
       {
         "code": "920100",
@@ -352,7 +360,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.67)",
         "qd_state": "试盘4次·60日11次",
         "dist_low": 11.5,
@@ -383,7 +391,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 2
+        "multi_cluster_n": 2,
+        "fire_score": 3
       },
       {
         "code": "920906",
@@ -392,7 +401,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.08)",
         "qd_state": "试盘4次·60日7次",
         "dist_low": 11.9,
@@ -423,7 +432,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 3
+        "multi_cluster_n": 3,
+        "fire_score": 3
       },
       {
         "code": "300440",
@@ -432,7 +442,7 @@
         "abc": "C",
         "type": "C",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.73)",
         "qd_state": "试盘4次·60日7次",
         "dist_low": 44.2,
@@ -463,7 +473,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 5
+        "multi_cluster_n": 5,
+        "fire_score": 3
       },
       {
         "code": "300484",
@@ -472,7 +483,7 @@
         "abc": "B",
         "type": "B",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.71)",
         "qd_state": "试盘4次·60日12次",
         "dist_low": 15.3,
@@ -503,7 +514,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 7
+        "multi_cluster_n": 7,
+        "fire_score": 3
       },
       {
         "code": "300732",
@@ -512,7 +524,7 @@
         "abc": "A",
         "type": "A",
         "modes": "政策驱动·景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.09)",
         "qd_state": "试盘4次·60日4次",
         "dist_low": 9.3,
@@ -543,7 +555,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 7
+        "multi_cluster_n": 7,
+        "fire_score": 3
       },
       {
         "code": "920873",
@@ -552,7 +565,7 @@
         "abc": "C",
         "type": "C",
         "modes": "技术概念·景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.98)",
         "qd_state": "试盘4次·60日20次",
         "dist_low": 42.1,
@@ -583,7 +596,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 2
+        "multi_cluster_n": 2,
+        "fire_score": 3
       },
       {
         "code": "603181",
@@ -592,7 +606,7 @@
         "abc": "A",
         "type": "A",
         "modes": "技术概念·景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.03)",
         "qd_state": "试盘4次·60日6次",
         "dist_low": 14.1,
@@ -623,7 +637,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 2
+        "multi_cluster_n": 2,
+        "fire_score": 3
       },
       {
         "code": "002057",
@@ -632,7 +647,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.05)",
         "qd_state": "试盘3次·60日4次",
         "dist_low": 9.9,
@@ -663,7 +678,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 9
+        "multi_cluster_n": 9,
+        "fire_score": 3
       },
       {
         "code": "920198",
@@ -672,7 +688,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.10)",
         "qd_state": "试盘3次·60日3次",
         "dist_low": 9.6,
@@ -703,7 +719,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 2
+        "multi_cluster_n": 2,
+        "fire_score": 3
       },
       {
         "code": "920363",
@@ -712,7 +729,7 @@
         "abc": "B",
         "type": "B",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.94)",
         "qd_state": "试盘3次·60日3次",
         "dist_low": 16.3,
@@ -743,7 +760,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 4
+        "multi_cluster_n": 4,
+        "fire_score": 3
       },
       {
         "code": "300062",
@@ -752,7 +770,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.59)",
         "qd_state": "试盘3次·60日3次",
         "dist_low": 8.4,
@@ -783,7 +801,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 4
+        "multi_cluster_n": 4,
+        "fire_score": 3
       },
       {
         "code": "301280",
@@ -792,7 +811,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.96)",
         "qd_state": "试盘3次·60日7次",
         "dist_low": 11.7,
@@ -823,7 +842,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 5
+        "multi_cluster_n": 5,
+        "fire_score": 3
       },
       {
         "code": "300858",
@@ -832,7 +852,7 @@
         "abc": "A",
         "type": "A",
         "modes": "困境反转·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.99)",
         "qd_state": "试盘3次·60日4次",
         "dist_low": 14.5,
@@ -861,7 +881,8 @@
         "shortboard": "无涨停试盘(倍量/大阳代替)",
         "trigger": "升档:首板试盘涨停→升梯队 / 降档:破11.60元(-3%)",
         "fire": false,
-        "is_new": true
+        "is_new": true,
+        "fire_score": 3
       },
       {
         "code": "002097",
@@ -870,7 +891,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.59)",
         "qd_state": "试盘3次·60日11次",
         "dist_low": 9.6,
@@ -901,7 +922,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 10
+        "multi_cluster_n": 10,
+        "fire_score": 3
       },
       {
         "code": "002278",
@@ -910,7 +932,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.56)",
         "qd_state": "试盘3次·60日10次",
         "dist_low": 8.7,
@@ -941,7 +963,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 9
+        "multi_cluster_n": 9,
+        "fire_score": 3
       },
       {
         "code": "002801",
@@ -950,7 +973,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.92)",
         "qd_state": "试盘3次·60日11次",
         "dist_low": 10.7,
@@ -981,7 +1004,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 6
+        "multi_cluster_n": 6,
+        "fire_score": 3
       },
       {
         "code": "300527",
@@ -990,7 +1014,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.86)",
         "qd_state": "试盘3次·60日16次",
         "dist_low": 7.7,
@@ -1021,7 +1045,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 5
+        "multi_cluster_n": 5,
+        "fire_score": 3
       },
       {
         "code": "300746",
@@ -1030,7 +1055,7 @@
         "abc": "C",
         "type": "C",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.67)",
         "qd_state": "试盘3次·60日17次",
         "dist_low": 49.6,
@@ -1061,7 +1086,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 8
+        "multi_cluster_n": 8,
+        "fire_score": 3
       },
       {
         "code": "301616",
@@ -1070,7 +1096,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.72)",
         "qd_state": "试盘3次·60日9次",
         "dist_low": 11.7,
@@ -1099,7 +1125,8 @@
         "shortboard": "量价配合待确认",
         "trigger": "升档:首板试盘涨停→升梯队 / 降档:破25.51元(-3%)",
         "fire": false,
-        "is_new": true
+        "is_new": true,
+        "fire_score": 3
       },
       {
         "code": "600764",
@@ -1108,7 +1135,7 @@
         "abc": "A",
         "type": "A",
         "modes": "政策驱动·景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.76)",
         "qd_state": "试盘3次·60日15次",
         "dist_low": 10.1,
@@ -1139,7 +1166,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 5
+        "multi_cluster_n": 5,
+        "fire_score": 3
       },
       {
         "code": "603758",
@@ -1148,7 +1176,7 @@
         "abc": "A",
         "type": "A",
         "modes": "技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.55)",
         "qd_state": "试盘3次·60日9次",
         "dist_low": 12.6,
@@ -1179,7 +1207,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 3
+        "multi_cluster_n": 3,
+        "fire_score": 3
       },
       {
         "code": "301063",
@@ -1188,7 +1217,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.93)",
         "qd_state": "试盘3次·60日7次",
         "dist_low": 13.6,
@@ -1219,7 +1248,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 6
+        "multi_cluster_n": 6,
+        "fire_score": 3
       },
       {
         "code": "301167",
@@ -1228,7 +1258,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.02)",
         "qd_state": "试盘3次·60日4次",
         "dist_low": 13.2,
@@ -1259,7 +1289,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 6
+        "multi_cluster_n": 6,
+        "fire_score": 3
       },
       {
         "code": "003027",
@@ -1268,7 +1299,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.05)",
         "qd_state": "试盘3次·60日6次",
         "dist_low": 12.0,
@@ -1299,7 +1330,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 5
+        "multi_cluster_n": 5,
+        "fire_score": 3
       },
       {
         "code": "605259",
@@ -1308,7 +1340,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.78)",
         "qd_state": "试盘3次·60日8次",
         "dist_low": 6.3,
@@ -1339,7 +1371,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 4
+        "multi_cluster_n": 4,
+        "fire_score": 3
       },
       {
         "code": "300693",
@@ -1348,7 +1381,7 @@
         "abc": "B",
         "type": "B",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.03)",
         "qd_state": "试盘3次·60日6次",
         "dist_low": 16.6,
@@ -1379,7 +1412,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 3
+        "multi_cluster_n": 3,
+        "fire_score": 3
       },
       {
         "code": "920879",
@@ -1388,7 +1422,7 @@
         "abc": "A",
         "type": "A",
         "modes": "技术概念·景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.03)",
         "qd_state": "试盘3次·60日7次",
         "dist_low": 7.1,
@@ -1419,7 +1453,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 4
+        "multi_cluster_n": 4,
+        "fire_score": 3
       },
       {
         "code": "688100",
@@ -1428,7 +1463,7 @@
         "abc": "B",
         "type": "B",
         "modes": "技术概念·景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.98)",
         "qd_state": "试盘3次·60日5次",
         "dist_low": 16.2,
@@ -1459,7 +1494,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 5
+        "multi_cluster_n": 5,
+        "fire_score": 3
       },
       {
         "code": "002296",
@@ -1468,7 +1504,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.78)",
         "qd_state": "试盘2次·60日7次",
         "dist_low": 13.4,
@@ -1499,7 +1535,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 9
+        "multi_cluster_n": 9,
+        "fire_score": 3
       },
       {
         "code": "603418",
@@ -1508,7 +1545,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.68)",
         "qd_state": "试盘2次·60日29次",
         "dist_low": 8.0,
@@ -1539,7 +1576,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 3
+        "multi_cluster_n": 3,
+        "fire_score": 3
       },
       {
         "code": "001208",
@@ -1548,7 +1586,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.02)",
         "qd_state": "试盘2次·60日3次",
         "dist_low": 11.5,
@@ -1579,7 +1617,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 8
+        "multi_cluster_n": 8,
+        "fire_score": 3
       },
       {
         "code": "002133",
@@ -1588,7 +1627,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.92)",
         "qd_state": "试盘2次·60日5次",
         "dist_low": 11.3,
@@ -1619,7 +1658,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 6
+        "multi_cluster_n": 6,
+        "fire_score": 3
       },
       {
         "code": "002151",
@@ -1628,7 +1668,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.97)",
         "qd_state": "试盘2次·60日6次",
         "dist_low": 10.3,
@@ -1659,7 +1699,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 8
+        "multi_cluster_n": 8,
+        "fire_score": 3
       },
       {
         "code": "002906",
@@ -1668,7 +1709,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.06)",
         "qd_state": "试盘2次·60日5次",
         "dist_low": 11.7,
@@ -1699,7 +1740,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 8
+        "multi_cluster_n": 8,
+        "fire_score": 3
       },
       {
         "code": "600416",
@@ -1708,7 +1750,7 @@
         "abc": "A",
         "type": "A",
         "modes": "政策驱动·景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.08)",
         "qd_state": "试盘2次·60日6次",
         "dist_low": 6.7,
@@ -1739,7 +1781,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 6
+        "multi_cluster_n": 6,
+        "fire_score": 3
       },
       {
         "code": "600855",
@@ -1748,7 +1791,7 @@
         "abc": "A",
         "type": "A",
         "modes": "政策驱动·景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.04)",
         "qd_state": "试盘2次·60日7次",
         "dist_low": 14.8,
@@ -1779,7 +1822,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 4
+        "multi_cluster_n": 4,
+        "fire_score": 3
       },
       {
         "code": "688186",
@@ -1788,7 +1832,7 @@
         "abc": "A",
         "type": "A",
         "modes": "政策驱动·景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.98)",
         "qd_state": "试盘2次·60日5次",
         "dist_low": 14.4,
@@ -1819,7 +1863,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 6
+        "multi_cluster_n": 6,
+        "fire_score": 3
       },
       {
         "code": "688522",
@@ -1828,7 +1873,7 @@
         "abc": "A",
         "type": "A",
         "modes": "政策驱动·景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.07)",
         "qd_state": "试盘2次·60日7次",
         "dist_low": 12.5,
@@ -1859,7 +1904,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 4
+        "multi_cluster_n": 4,
+        "fire_score": 3
       },
       {
         "code": "002023",
@@ -1868,7 +1914,7 @@
         "abc": "A",
         "type": "A",
         "modes": "政策驱动·景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.85)",
         "qd_state": "试盘2次·60日3次",
         "dist_low": 12.7,
@@ -1899,7 +1945,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 8
+        "multi_cluster_n": 8,
+        "fire_score": 3
       },
       {
         "code": "002446",
@@ -1908,7 +1955,7 @@
         "abc": "B",
         "type": "B",
         "modes": "政策驱动·景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.11)",
         "qd_state": "试盘2次·60日2次",
         "dist_low": 15.1,
@@ -1939,7 +1986,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 5
+        "multi_cluster_n": 5,
+        "fire_score": 3
       },
       {
         "code": "301552",
@@ -1948,7 +1996,7 @@
         "abc": "A",
         "type": "A",
         "modes": "政策驱动·景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.03)",
         "qd_state": "试盘2次·60日2次",
         "dist_low": 10.8,
@@ -1979,7 +2027,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 6
+        "multi_cluster_n": 6,
+        "fire_score": 3
       },
       {
         "code": "600774",
@@ -1988,7 +2037,7 @@
         "abc": "A",
         "type": "A",
         "modes": "困境反转·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.80)",
         "qd_state": "试盘2次·60日4次",
         "dist_low": 13.2,
@@ -2019,7 +2068,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 4
+        "multi_cluster_n": 4,
+        "fire_score": 3
       },
       {
         "code": "688091",
@@ -2028,7 +2078,7 @@
         "abc": "A",
         "type": "A",
         "modes": "困境反转·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.91)",
         "qd_state": "试盘2次·60日2次",
         "dist_low": 9.7,
@@ -2059,7 +2109,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 2
+        "multi_cluster_n": 2,
+        "fire_score": 3
       },
       {
         "code": "920130",
@@ -2068,7 +2119,7 @@
         "abc": "A",
         "type": "A",
         "modes": "技术概念·景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.05)",
         "qd_state": "试盘2次·60日7次",
         "dist_low": 14.0,
@@ -2099,7 +2150,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 3
+        "multi_cluster_n": 3,
+        "fire_score": 3
       },
       {
         "code": "600661",
@@ -2108,7 +2160,7 @@
         "abc": "A",
         "type": "A",
         "modes": "技术概念·景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.73)",
         "qd_state": "试盘2次·60日9次",
         "dist_low": 12.6,
@@ -2139,7 +2191,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 2
+        "multi_cluster_n": 2,
+        "fire_score": 3
       },
       {
         "code": "601519",
@@ -2148,7 +2201,7 @@
         "abc": "A",
         "type": "A",
         "modes": "技术概念·景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.65)",
         "qd_state": "试盘2次·60日19次",
         "dist_low": 6.7,
@@ -2177,7 +2230,8 @@
         "shortboard": "量价配合待确认",
         "trigger": "升档:首板试盘涨停→升梯队 / 降档:破6.53元(-3%)",
         "fire": false,
-        "is_new": true
+        "is_new": true,
+        "fire_score": 3
       },
       {
         "code": "688657",
@@ -2186,7 +2240,7 @@
         "abc": "B",
         "type": "B",
         "modes": "技术概念·景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.07)",
         "qd_state": "试盘2次·60日4次",
         "dist_low": 17.3,
@@ -2217,7 +2271,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 2
+        "multi_cluster_n": 2,
+        "fire_score": 3
       },
       {
         "code": "002115",
@@ -2226,7 +2281,7 @@
         "abc": "A",
         "type": "A",
         "modes": "技术概念·景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.75)",
         "qd_state": "试盘2次·60日5次",
         "dist_low": 14.9,
@@ -2257,7 +2312,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 6
+        "multi_cluster_n": 6,
+        "fire_score": 3
       },
       {
         "code": "002400",
@@ -2266,7 +2322,7 @@
         "abc": "A",
         "type": "A",
         "modes": "技术概念·景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.69)",
         "qd_state": "试盘2次·60日6次",
         "dist_low": 13.4,
@@ -2297,7 +2353,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 6
+        "multi_cluster_n": 6,
+        "fire_score": 3
       },
       {
         "code": "301185",
@@ -2306,7 +2363,7 @@
         "abc": "A",
         "type": "A",
         "modes": "技术概念·景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.07)",
         "qd_state": "试盘2次·60日4次",
         "dist_low": 12.6,
@@ -2337,7 +2394,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 5
+        "multi_cluster_n": 5,
+        "fire_score": 3
       },
       {
         "code": "301381",
@@ -2346,7 +2404,7 @@
         "abc": "C",
         "type": "C",
         "modes": "技术概念·景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.69)",
         "qd_state": "试盘2次·60日8次",
         "dist_low": 47.8,
@@ -2377,7 +2435,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 2
+        "multi_cluster_n": 2,
+        "fire_score": 3
       },
       {
         "code": "600644",
@@ -2386,7 +2445,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.97)",
         "qd_state": "试盘2次·60日10次",
         "dist_low": 12.1,
@@ -2417,7 +2476,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 3
+        "multi_cluster_n": 3,
+        "fire_score": 3
       },
       {
         "code": "300129",
@@ -2426,7 +2486,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.63)",
         "qd_state": "试盘2次·60日8次",
         "dist_low": 9.6,
@@ -2457,7 +2517,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 3
+        "multi_cluster_n": 3,
+        "fire_score": 3
       },
       {
         "code": "300371",
@@ -2466,7 +2527,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.84)",
         "qd_state": "试盘2次·60日3次",
         "dist_low": 14.0,
@@ -2497,7 +2558,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 6
+        "multi_cluster_n": 6,
+        "fire_score": 3
       },
       {
         "code": "301155",
@@ -2506,7 +2568,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.49)",
         "qd_state": "试盘2次·60日18次",
         "dist_low": 7.2,
@@ -2535,7 +2597,8 @@
         "shortboard": "无涨停试盘(倍量/大阳代替)",
         "trigger": "升档:首板试盘涨停→升梯队 / 降档:破33.09元(-3%)",
         "fire": false,
-        "is_new": true
+        "is_new": true,
+        "fire_score": 3
       },
       {
         "code": "603168",
@@ -2544,7 +2607,7 @@
         "abc": "A",
         "type": "A",
         "modes": "消费复苏·困境反转",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.59)",
         "qd_state": "试盘2次·60日10次",
         "dist_low": 11.3,
@@ -2575,7 +2638,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 2
+        "multi_cluster_n": 2,
+        "fire_score": 3
       },
       {
         "code": "603697",
@@ -2584,7 +2648,7 @@
         "abc": "B",
         "type": "B",
         "modes": "消费复苏·困境反转",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.82)",
         "qd_state": "试盘2次·60日6次",
         "dist_low": 16.1,
@@ -2613,7 +2677,8 @@
         "shortboard": "无涨停试盘(倍量/大阳代替)",
         "trigger": "升档:首板试盘涨停→升梯队 / 降档:破8.49元(-3%)",
         "fire": false,
-        "is_new": true
+        "is_new": true,
+        "fire_score": 3
       },
       {
         "code": "605567",
@@ -2622,7 +2687,7 @@
         "abc": "A",
         "type": "A",
         "modes": "消费复苏·困境反转",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.80)",
         "qd_state": "试盘2次·60日10次",
         "dist_low": 12.5,
@@ -2651,7 +2716,8 @@
         "shortboard": "无涨停试盘(倍量/大阳代替)",
         "trigger": "升档:首板试盘涨停→升梯队 / 降档:破6.58元(-3%)",
         "fire": false,
-        "is_new": true
+        "is_new": true,
+        "fire_score": 3
       },
       {
         "code": "002956",
@@ -2660,7 +2726,7 @@
         "abc": "B",
         "type": "B",
         "modes": "消费复苏·困境反转",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.99)",
         "qd_state": "试盘2次·60日13次",
         "dist_low": 38.3,
@@ -2689,7 +2755,8 @@
         "shortboard": "无涨停试盘(倍量/大阳代替)",
         "trigger": "升档:首板试盘涨停→升梯队 / 降档:破14.61元(-3%)",
         "fire": false,
-        "is_new": true
+        "is_new": true,
+        "fire_score": 3
       },
       {
         "code": "920029",
@@ -2698,7 +2765,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.09)",
         "qd_state": "试盘2次·60日2次",
         "dist_low": 7.0,
@@ -2729,7 +2796,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 4
+        "multi_cluster_n": 4,
+        "fire_score": 3
       },
       {
         "code": "300707",
@@ -2738,7 +2806,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.92)",
         "qd_state": "试盘2次·60日8次",
         "dist_low": 13.0,
@@ -2769,7 +2837,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 6
+        "multi_cluster_n": 6,
+        "fire_score": 3
       },
       {
         "code": "920556",
@@ -2778,7 +2847,7 @@
         "abc": "B",
         "type": "B",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.93)",
         "qd_state": "试盘2次·60日3次",
         "dist_low": 15.2,
@@ -2809,7 +2878,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 5
+        "multi_cluster_n": 5,
+        "fire_score": 3
       },
       {
         "code": "000008",
@@ -2818,7 +2888,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.89)",
         "qd_state": "试盘1次·60日2次",
         "dist_low": 4.0,
@@ -2849,7 +2919,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 8
+        "multi_cluster_n": 8,
+        "fire_score": 3
       },
       {
         "code": "301202",
@@ -2858,7 +2929,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.08)",
         "qd_state": "试盘1次·60日2次",
         "dist_low": 13.9,
@@ -2889,7 +2960,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 3
+        "multi_cluster_n": 3,
+        "fire_score": 3
       },
       {
         "code": "300079",
@@ -2898,7 +2970,7 @@
         "abc": "B",
         "type": "B",
         "modes": "技术概念·景气共振",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr1.11)",
         "qd_state": "试盘1次·60日4次",
         "dist_low": 15.6,
@@ -2929,7 +3001,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 6
+        "multi_cluster_n": 6,
+        "fire_score": 3
       },
       {
         "code": "002154",
@@ -3588,7 +3661,7 @@
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
-        "match": "中",
+        "match": "高",
         "qidong": "60日<60·20日<40·缩量(volr0.86)",
         "qd_state": "试盘1次·60日1次",
         "dist_low": 11.2,
@@ -3619,7 +3692,8 @@
         "fire": false,
         "is_new": true,
         "multi_cluster": true,
-        "multi_cluster_n": 5
+        "multi_cluster_n": 5,
+        "fire_score": 3
       },
       {
         "code": "688252",
