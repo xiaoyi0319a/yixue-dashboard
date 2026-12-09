@@ -1,214 +1,214 @@
 {
-  "stock": "920112 巴兰仕",
-  "date": "2026-12-08",
-  "generated": "首诊·个股诊断工作流V1.3-patch14",
-  "diagnose_meta": {
-    "snapshot_time": "2026-12-08 13:54",
-    "snapshot_price": 11.79,
-    "close": 11.79,
-    "market_cap": "14.0亿",
-    "pe_ttm": 12.4,
-    "pb": 1.55,
-    "trigger": "首诊",
-    "followed_qimen_version": "V4.1-patch53",
-    "note": "贴底深缩+无模式可归+无报告(4.5c触发V4.7)"
+ "stock": "920112 巴兰仕",
+ "date": "2026-12-08",
+ "generated": "首诊·个股诊断工作流V1.3-patch14",
+ "diagnose_meta": {
+  "snapshot_time": "2026-12-08 13:54",
+  "snapshot_price": 11.79,
+  "close": 11.79,
+  "market_cap": "14.0亿",
+  "pe_ttm": 12.4,
+  "pb": 1.55,
+  "trigger": "首诊",
+  "followed_qimen_version": "V4.1-patch53",
+  "note": "贴底深缩+无模式可归+无报告(4.5c触发V4.7)"
+ },
+ "matrix_grid": {
+  "zones": [
+   "底部区",
+   "横盘整理",
+   "放量突破",
+   "主升",
+   "退潮"
+  ],
+  "grades": [
+   "偏多",
+   "偏强",
+   "中性偏强",
+   "无方向",
+   "中性偏弱",
+   "偏弱",
+   "偏空"
+  ],
+  "current": {
+   "z": 0,
+   "g": 5,
+   "label": "底部区 × 偏弱"
   },
-  "matrix_grid": {
-    "zones": [
-      "底部区",
-      "横盘整理",
-      "放量突破",
-      "主升",
-      "退潮"
-    ],
-    "grades": [
-      "偏多",
-      "偏强",
-      "中性偏强",
-      "无方向",
-      "中性偏弱",
-      "偏弱",
-      "偏空"
-    ],
-    "current": {
-      "z": 0,
-      "g": 5,
-      "label": "底部区 × 偏弱"
-    },
-    "cells": {},
-    "note": "距低<15%+volr<0.7深缩"
+  "cells": {},
+  "note": "距低<15%+volr<0.7深缩"
+ },
+ "matrix_L0": {
+  "v0": {
+   "value": 0,
+   "grade": "偏弱",
+   "detail": "死叉深水段第3日背景"
   },
-  "matrix_L0": {
-    "v0": {
-      "value": 0,
-      "grade": "偏弱",
-      "detail": "死叉深水段第3日背景"
-    },
-    "a_macd": {
-      "value": 0,
-      "detail": "个股级未展开"
-    },
-    "q_bias": -1,
-    "q_detail": "杜门闭塞+生门螣蛇",
-    "cell": {
-      "key": "0_5"
+  "a_macd": {
+   "value": 0,
+   "detail": "个股级未展开"
+  },
+  "q_bias": -1,
+  "q_detail": "杜门闭塞+生门螣蛇",
+  "cell": {
+   "key": "0_5"
+  }
+ },
+ "matrix_L1": {
+  "prototype": {
+   "match": "A底部型·z=0",
+   "score_detail": "距低<15%+深缩+窄幅",
+   "full_detail": "轻量三项全过"
+  },
+  "gene": {
+   "pattern": "无模式可归",
+   "match_detail": "不在9大翻倍基因模式内",
+   "full_detail": "首诊无历史"
+  },
+  "report_update": {
+   "type": "regenerate",
+   "trigger": "4.5c无报告→V4.7补跑",
+   "prev_date": null,
+   "changed_fields": []
+  },
+  "report": null
+ },
+ "matrix_L2": {
+  "active_risks": [
+   "无题材催化",
+   "北交所流动性差",
+   "无模式可归"
+  ],
+  "vetoes": [],
+  "extreme_day": false
+ },
+ "fusion": {
+  "direction": "偏弱",
+  "confidence": "低(首诊无事件)",
+  "form": "杜门闭塞+生门螣蛇",
+  "verdict": "力量通道堵着"
+ },
+ "pricing": {
+  "target_price": {
+   "sources": [
+    {
+     "source": "启动特征量度",
+     "range": "22.68元(+92%)",
+     "basis": "A底部型=年底价×2"
     }
+   ],
+   "overlap_zone": "单源低置信",
+   "divergence_note": "无模式先例/基本面估值源",
+   "confidence": "低"
   },
-  "matrix_L1": {
-    "prototype": {
-      "match": "A底部型·z=0",
-      "score_detail": "距低<15%+深缩+窄幅",
-      "full_detail": "轻量三项全过"
-    },
-    "gene": {
-      "pattern": "无模式可归",
-      "match_detail": "不在9大翻倍基因模式内",
-      "full_detail": "首诊无历史"
-    },
-    "report_update": {
-      "type": "regenerate",
-      "trigger": "4.5c无报告→V4.7补跑",
-      "prev_date": null,
-      "changed_fields": []
-    },
+  "timing": {
+   "timing_window": "无明确窗口",
+   "strength_check": "力量弱→目标价打折看待",
+   "tail_risk": "无"
+  }
+ },
+ "verdict": {
+  "summary": "贴底深缩的无题材冷门票，底部区趴着，偏弱无方向，等题材轮动。",
+  "dims_oneliner": {
+   "gene": "无模式可归",
+   "state": "z=0底部区",
+   "report": "无→V4.7补跑",
+   "forecast": "偏弱"
+  },
+  "key_risk": "无催化",
+  "tracking": "题材轮动+V4.7"
+ },
+ "verification": null,
+ "view_gene": {
+  "total_lit": 0,
+  "total_partial": 0,
+  "total_vars": 0,
+  "top_pattern": "无模式可归",
+  "note": "不在9模式内",
+  "patterns": []
+ },
+ "view_state": {
+  "current_idx": 0,
+  "zones": [
+   {
+    "name": "底部区"
+   },
+   {
+    "name": "横盘整理"
+   },
+   {
+    "name": "放量突破"
+   },
+   {
+    "name": "主升"
+   },
+   {
+    "name": "退潮"
+   }
+  ],
+  "judgment": [
+   {
+    "dim": "价格位置",
+    "status": "lit",
+    "value": "距低<15%",
+    "evidence": "贴底"
+   },
+   {
+    "dim": "量能",
+    "status": "lit",
+    "value": "volr<0.7",
+    "evidence": "深缩"
+   }
+  ],
+  "transitions": [],
+  "note": "A底部型"
+ },
+ "daily_chain": [
+  {
+   "name": "①MACD底座",
+   "tag": "背景",
+   "output": "死叉深水段第3日"
+  },
+  {
+   "name": "②奇门修正",
+   "tag": "问事局13:00乙未",
+   "output": "杜门闭塞+生门螣蛇"
+  },
+  {
+   "name": "③合成定级",
+   "tag": "fusion",
+   "output": "偏弱"
+  }
+ ],
+ "todo_list": [
+  "V4.7全量分析补跑",
+  "题材归因跟踪"
+ ],
+ "history": [
+  {
+   "date": "2026-12-08",
+   "v0": 0,
+   "a_macd": 0,
+   "q_bias": -1,
+   "pred": "偏弱",
+   "actual": "-5.71%(偏空)",
+   "hit": "⚠️",
+   "error_type": "待回填",
+   "cell": "0_5"
+  }
+ ],
+ "prev_diagnose": null,
+ "timeline": [
+  {
+   "date": "2026-12-08",
+   "type": "diagnose",
+   "event": "首诊:z0×偏弱·无模式可归",
+   "dims": {
+    "gene": "无",
+    "state": "z0",
+    "forecast": "偏弱",
     "report": null
-  },
-  "matrix_L2": {
-    "active_risks": [
-      "无题材催化",
-      "北交所流动性差",
-      "无模式可归"
-    ],
-    "vetoes": [],
-    "extreme_day": false
-  },
-  "fusion": {
-    "direction": "偏弱",
-    "confidence": "低(首诊无事件)",
-    "form": "杜门闭塞+生门螣蛇",
-    "verdict": "力量通道堵着"
-  },
-  "pricing": {
-    "target_price": {
-      "sources": [
-        {
-          "source": "启动特征量度",
-          "range": "22.68元(+92%)",
-          "basis": "A底部型=年底价×2"
-        }
-      ],
-      "overlap_zone": "单源低置信",
-      "divergence_note": "无模式先例/基本面估值源",
-      "confidence": "低"
-    },
-    "timing": {
-      "timing_window": "无明确窗口",
-      "strength_check": "力量弱→目标价打折看待",
-      "tail_risk": "无"
-    }
-  },
-  "verdict": {
-    "summary": "贴底深缩的无题材冷门票，底部区趴着，偏弱无方向，等题材轮动。",
-    "dims_oneliner": {
-      "gene": "无模式可归",
-      "state": "z=0底部区",
-      "report": "无→V4.7补跑",
-      "forecast": "偏弱"
-    },
-    "key_risk": "无催化",
-    "tracking": "题材轮动+V4.7"
-  },
-  "verification": null,
-  "view_gene": {
-    "total_lit": 0,
-    "total_partial": 0,
-    "total_vars": 0,
-    "top_pattern": "无模式可归",
-    "note": "不在9模式内",
-    "patterns": []
-  },
-  "view_state": {
-    "current_idx": 0,
-    "zones": [
-      {
-        "name": "底部区"
-      },
-      {
-        "name": "横盘整理"
-      },
-      {
-        "name": "放量突破"
-      },
-      {
-        "name": "主升"
-      },
-      {
-        "name": "退潮"
-      }
-    ],
-    "judgment": [
-      {
-        "dim": "价格位置",
-        "status": "lit",
-        "value": "距低<15%",
-        "evidence": "贴底"
-      },
-      {
-        "dim": "量能",
-        "status": "lit",
-        "value": "volr<0.7",
-        "evidence": "深缩"
-      }
-    ],
-    "transitions": [],
-    "note": "A底部型"
-  },
-  "daily_chain": [
-    {
-      "name": "①MACD底座",
-      "tag": "背景",
-      "output": "死叉深水段第3日"
-    },
-    {
-      "name": "②奇门修正",
-      "tag": "问事局13:00乙未",
-      "output": "杜门闭塞+生门螣蛇"
-    },
-    {
-      "name": "③合成定级",
-      "tag": "fusion",
-      "output": "偏弱"
-    }
-  ],
-  "todo_list": [
-    "V4.7全量分析补跑",
-    "题材归因跟踪"
-  ],
-  "history": [
-    {
-      "date": "2026-12-08",
-      "v0": 0,
-      "a_macd": 0,
-      "q_bias": -1,
-      "pred": "偏弱",
-      "actual": "--",
-      "hit": "待回填",
-      "error_type": "待回填",
-      "cell": "0_5"
-    }
-  ],
-  "prev_diagnose": null,
-  "timeline": [
-    {
-      "date": "2026-12-08",
-      "type": "diagnose",
-      "event": "首诊:z0×偏弱·无模式可归",
-      "dims": {
-        "gene": "无",
-        "state": "z0",
-        "forecast": "偏弱",
-        "report": null
-      }
-    }
-  ]
+   }
+  }
+ ]
 }
