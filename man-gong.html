@@ -392,7 +392,7 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
             var guardBadge = (s.watch_flag && s.watch_flag.indexOf('布防') !== -1) ? '<span class="guard-badge">🛡️</span>' : '';
             var zyBadge = (s.watch_flag && s.watch_flag.indexOf('业绩负') !== -1) ? '<span class="zy-badge" title="业绩为负但有结构触发条件（涨停资金痕迹/集群情绪在烧）——翻倍基因库模式4/7/8/9路径观察票，保留升回通道：等升档触发器（首板试盘涨停/量比升破）点燃，点不着破位即出列">⚠️业绩负·观察</span>' : '';
             var qdColor = s.qd_state === '临界🔥' ? '#ff6b6b' : (s.qd_state === '抬头' ? 'var(--text)' : 'var(--text-dim)');
-            // ⭐12-10画像门槛看板呈现(V4.10): 启动条件段→被点亮的翻倍基因(模式N(点亮/总数)),pass亮绿/weak标红,无判定兜底modes标签
+            // ⭐12-10画像门槛看板呈现(V4.10): 被点亮的翻倍基因(模式N(点亮/总数)),pass亮绿/weak标红,无判定兜底modes标签
             var geneStr;
             if (s.gene_match && s.gene_match.modes && s.gene_match.modes.length) {
                 geneStr = s.gene_match.modes.map(function(m) {
@@ -403,27 +403,32 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
             } else {
                 geneStr = '<span style="color:var(--text-dim)">' + s.modes + '(待判定)</span>';
             }
+            // ⭐12-10精简版卡片(老师17:08拍板): 8行=名字代码/集群类型/基因/启动迹象/事件/短板/量度/触发器——说明性前缀全砍,悬浮title保留
+            var evLine = (function(){ var ev=s.events||{}; var its=ev.items||[];
+                var st=null; for(var i=0;i<its.length;i++){ if(its[i].strength==='强'){st=its[i];break;} }
+                if(!st) for(var j=0;j<its.length;j++){ if(its[j].strength==='中'){st=its[j];break;} }
+                var t = st ? String(st.type).replace(/\(.*?\)/,'') : '';
+                if(st && /负面|终止|刑拘|立案|处罚|问询/.test(st.title||'')) {
+                    return '<div class="ec-meta">📋 <span style="color:#ff6b6b;font-weight:700">⚠️' + t + '(负面)</span></div>';
+                }
+                if(st) {
+                    return '<div class="ec-meta">📋 <span style="color:' + (st.strength==='强' ? '#ff9f43' : '#d29922') + '">' + t + (st.strength==='强' ? '🔥' : '') + '</span>' + (st.title ? ' <span style="color:var(--text-dim);font-size:10px">' + String(st.title).slice(0,16) + '</span>' : '') + '</div>';
+                }
+                if(ev.has_material_event === false) return '<div class="ec-meta" style="color:var(--text-dim);font-size:11px">📋 无</div>';
+                return '';
+            })();
+            var qdShort = String(s.qd_state||'').replace('试盘','').replace('60日','/60日');
+            var tgtShort = String(s.target||'').replace(/目标价/,'').replace(/\(.*?\)/g,'').replace(/元/g,'');
+            var trigShort = String(s.trigger||'').replace(/升档:/g,'升 ').replace(/降档:/g,' / 降 ').replace(/元/g,'');
             return '<div class="elite-card">' +
                 '<div class="ec-head"><span class="ec-name">' + fireBadge + s.name + newBadge + guardBadge + zyBadge + '</span><span class="ec-code">' + s.code + '</span></div>' +
                 '<div class="ec-theme">' + s.cluster + ' · ' + s.abc + '型</div>' +
-                '<div class="ec-meta">基因: ' + geneStr + ' · <span style="color:' + qdColor + '">[' + s.qd_state + ']</span> · 距低' + fmt(s.dist_low) + '% · ' + fmt(s.mcap) + '亿</div>' +
-                '<div class="ec-meta">量比 ' + fmt(s.volr, 2) + ' · 净利 ' + (s.profit_yoy != null ? '<b style="color:' + (s.profit_yoy > 0 ? '#7bed9f' : '#ff6b6b') + '">' + (s.profit_yoy > 0 ? '+' : '') + Math.round(s.profit_yoy) + '%</b>' : '—') + '</div>' +
-                '<div class="ec-meta" style="color:var(--text-dim)">量度目标: ' + (s.target || '待量度') + '</div>' +
-                '<div class="ec-meta" style="color:var(--text-dim)">短板: ' + (s.shortboard || '—') + '</div>' +
-                '<div class="ec-meta" style="color:var(--text-dim)">触发器: ' + (s.trigger || '—') + '</div>' +
-                // ⭐12-10事件可见(V4.11): 强事件红/中催化黄/无事件灰/负面标注——老师要看板可见+人工提醒回路
-                (function(){ var ev=s.events||{}; var its=ev.items||[];
-                    var st=null; for(var i=0;i<its.length;i++){ if(its[i].strength==='强'){st=its[i];break;} }
-                    if(!st) for(var j=0;j<its.length;j++){ if(its[j].strength==='中'){st=its[j];break;} }
-                    if(st && /负面|终止|刑拘|立案|处罚|问询/.test(st.title||'')) {
-                        return '<div class="ec-meta">📋 <span style="color:#ff6b6b;font-weight:700">⚠️事件: ' + st.type + '(负面)</span></div>';
-                    }
-                    if(st) {
-                        return '<div class="ec-meta">📋 <span style="color:' + (st.strength==='强' ? '#ff9f43' : '#d29922') + '">事件: ' + st.type + (st.strength==='强' ? '🔥' : '') + '</span>' + (st.title ? ' <span style="color:var(--text-dim);font-size:10px">' + String(st.title).slice(0,18) + '</span>' : '') + '</div>';
-                    }
-                    if(ev.has_material_event === false) return '<div class="ec-meta" style="color:var(--text-dim);font-size:11px">📋 无实质事件</div>';
-                    return '';
-                })() +
+                '<div class="ec-meta">' + geneStr + '</div>' +
+                '<div class="ec-meta"><span style="color:' + qdColor + '">' + qdShort + '</span> · 量比' + fmt(s.volr, 2) + ' · 净利' + (s.profit_yoy != null ? '<b style="color:' + (s.profit_yoy > 0 ? '#7bed9f' : '#ff6b6b') + '">' + (s.profit_yoy > 0 ? '+' : '') + Math.round(s.profit_yoy) + '%</b>' : '—') + ' · 低' + fmt(s.dist_low) + '% · ' + fmt(s.mcap) + '亿</div>' +
+                evLine +
+                '<div class="ec-meta" style="color:var(--text-dim)">' + (s.shortboard || '—') + '</div>' +
+                '<div class="ec-meta" style="color:var(--text-dim)">' + (tgtShort || '待量度') + '</div>' +
+                '<div class="ec-meta" style="color:var(--text-dim)">' + (trigShort || '—') + '</div>' +
                 '</div>';
         }
 
