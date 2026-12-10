@@ -418,7 +418,8 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
                 if(st.date){ var dd=new Date(String(st.date).replace(/\./g,'-').replace(/\//g,'-')); if(!isNaN(dd.getTime())) age=Math.floor((Date.now()-dd.getTime())/86400000); }
                 // ⭐12-10老师17:31修正: 年龄=中性信息不判死刑——旧事件未被催化=时滞窗口开着(模式1/8核心变量),旧+新启动迹象=迟点火猎物(火源V2.1迟点火回捞正式研究对象)
                 var ageTag = (age==null) ? '' : (age>10 ? ' ·<span style="color:#8b949e">' + age + '天前</span>' : '');
-                if(/负面|终止|刑拘|立案|处罚|问询/.test(st.title||'')) {
+                // ⭐12-10负面识别扩充: 刑拘→刑事|拘留全称,补立案/调查/退市/冻结/爆雷/造假/违规——负面强事件禁显示为点火样式
+                if(/负面|终止|刑拘|刑事|拘留|立案|调查|处罚|问询|退市|冻结|爆雷|下修|造假|违规|风险/.test(st.title||'')) {
                     return '<div class="ec-meta">事件: <span style="color:#ff6b6b;font-weight:700">⚠️' + t + '(负面)</span>' + ageTag + '</div>';
                 }
                 return '<div class="ec-meta">事件: <span style="color:' + (st.strength==='强' ? '#ff9f43' : '#d29922') + '">' + t + (st.strength==='强' ? '🔥' : '') + '</span>' + (st.title ? ' <span style="color:var(--text-dim);font-size:10px">' + String(st.title).slice(0,16) + '</span>' : '') + ageTag + '</div>';
