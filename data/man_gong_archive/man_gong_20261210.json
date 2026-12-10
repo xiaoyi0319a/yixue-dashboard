@@ -65,7 +65,24 @@
         "attr_zone": null,
         "target": "目标价11.65元(A型底部×2)·空间87%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破5.19元(-3%)"
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破5.19元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "688116",
@@ -107,7 +124,24 @@
         "attr_zone": null,
         "target": "目标价48.08元(A型底部×2)·空间75%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破24.78元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破24.78元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 1,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002845",
@@ -149,7 +183,24 @@
         "attr_zone": null,
         "target": "目标价19.28元(A型底部×2)·空间76%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破9.92元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破9.92元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300584",
@@ -191,7 +242,24 @@
         "attr_zone": null,
         "target": "目标价48.0元(B型1:1量度)·空间88%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破22.95元(-3%)"
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破22.95元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "920541",
@@ -233,7 +301,24 @@
         "attr_zone": null,
         "target": "目标价13.46元(A型底部×2)·空间75%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破6.86元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破6.86元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "600939",
@@ -275,7 +360,24 @@
         "attr_zone": null,
         "target": "目标价3.73元(B型1:1量度)·空间38%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破2.4元(-3%)"
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破2.4元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "605228",
@@ -317,7 +419,24 @@
         "attr_zone": null,
         "target": "目标价15.0元(B型1:1量度)·空间62%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破7.97元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破7.97元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "688080",
@@ -359,7 +478,24 @@
         "attr_zone": null,
         "target": "目标价53.93元(B型1:1量度)·空间85%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破25.0元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破25.0元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "688697",
@@ -401,7 +537,24 @@
         "attr_zone": null,
         "target": "目标价21.02元(B型1:1量度)·空间88%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破9.56元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破9.56元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "000795",
@@ -443,7 +596,24 @@
         "attr_zone": null,
         "target": "目标价15.41元(A型底部×2)·空间99%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破6.95元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破6.95元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002184",
@@ -485,7 +655,24 @@
         "attr_zone": null,
         "target": "目标价14.84元(B型1:1量度)·空间64%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破7.68元(-3%)"
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破7.68元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002219",
@@ -527,7 +714,24 @@
         "attr_zone": null,
         "target": "目标价3.49元(A型底部×2)·空间95%",
         "shortboard": "平量变体·脉冲待确认",
-        "trigger": "升档:缩量后放量→临界 / 降档:破1.63元(-3%)"
+        "trigger": "升档:缩量后放量→临界 / 降档:破1.63元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002380",
@@ -569,7 +773,24 @@
         "attr_zone": null,
         "target": "目标价39.54元(B型1:1量度)·空间63%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破19.77元(-3%)"
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破19.77元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300168",
@@ -611,7 +832,24 @@
         "attr_zone": null,
         "target": "目标价6.44元(B型1:1量度)·空间48%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破3.74元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破3.74元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300275",
@@ -653,7 +891,24 @@
         "attr_zone": null,
         "target": "目标价11.21元(B型1:1量度)·空间34%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破7.09元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破7.09元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300823",
@@ -695,7 +950,24 @@
         "attr_zone": null,
         "target": "目标价20.05元(B型1:1量度)·空间75%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破9.9元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破9.9元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "301598",
@@ -737,7 +1009,24 @@
         "attr_zone": null,
         "target": "目标价91.46元(A型底部×2)·空间98%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破41.5元(-3%)"
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破41.5元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "920037",
@@ -779,49 +1068,24 @@
         "attr_zone": null,
         "target": "目标价49.89元(B型1:1量度)·空间46%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破29.98元(-3%)"
-      },
-      {
-        "code": "920169",
-        "name": "七丰精工",
-        "cluster": "军工/商业航天/低空",
-        "abc": "A",
-        "type": "A",
-        "modes": "景气共振·困境消息",
-        "match": "高",
-        "qidong": "60日<60·20日<40·缩量(volr0.57)",
-        "qd_state": "试盘3次·60日16次",
-        "dist_low": 1.7,
-        "dist_high": -6.5,
-        "mcap": 14.0,
-        "volr": 0.57,
-        "volr3": 0.483,
-        "profit_yoy": 1.1,
-        "rng60": 53.9,
-        "rng20": 32.5,
-        "limitups": 0,
-        "limitups5": 0,
-        "limitups60": 0,
-        "platform_break": false,
-        "platform_bottom": 16.15,
-        "platform_top": 24.86,
-        "close": 16.86,
-        "last_day_lu": false,
-        "strong": 1,
-        "weak": 2,
-        "quiet_ok": false,
-        "volr_t30": 0.957,
-        "amp_t30": 7.06,
-        "dif_pos30": 20.0,
-        "fire": false,
-        "is_new": true,
-        "multi_cluster": null,
-        "multi_cluster_n": null,
-        "fire_score": 3,
-        "attr_zone": null,
-        "target": "目标价33.16元(A型底部×2)·空间97%",
-        "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破15.67元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破29.98元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "920641",
@@ -863,7 +1127,24 @@
         "attr_zone": null,
         "target": "目标价21.82元(B型1:1量度)·空间88%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破10.22元(-3%)"
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破10.22元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "000922",
@@ -905,7 +1186,24 @@
         "attr_zone": null,
         "target": "目标价16.65元(A型底部×2)·空间77%",
         "shortboard": "平量变体·脉冲待确认",
-        "trigger": "升档:缩量后放量→临界 / 降档:破8.22元(-3%)"
+        "trigger": "升档:缩量后放量→临界 / 降档:破8.22元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式4",
+              "lit": 1,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002194",
@@ -947,7 +1245,24 @@
         "attr_zone": null,
         "target": "目标价16.17元(B型1:1量度)·空间78%",
         "shortboard": "平量变体·脉冲待确认",
-        "trigger": "升档:缩量后放量→临界 / 降档:破7.5元(-3%)"
+        "trigger": "升档:缩量后放量→临界 / 降档:破7.5元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式4",
+              "lit": 1,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300067",
@@ -989,7 +1304,24 @@
         "attr_zone": null,
         "target": "目标价8.9元(A型底部×2)·空间95%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破4.09元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破4.09元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式4",
+              "lit": 1,
+              "total": 6,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "301571",
@@ -1031,7 +1363,24 @@
         "attr_zone": null,
         "target": "目标价118.81元(A型底部×2)·空间92%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破52.65元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破52.65元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "600479",
@@ -1073,7 +1422,24 @@
         "attr_zone": null,
         "target": "目标价21.25元(A型底部×2)·空间98%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破9.33元(-3%)"
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破9.33元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 1,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300357",
@@ -1115,7 +1481,24 @@
         "attr_zone": null,
         "target": "目标价46.45元(A型底部×2)·空间99%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破17.93元(-3%)"
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破17.93元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 1,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300436",
@@ -1157,7 +1540,24 @@
         "attr_zone": null,
         "target": "目标价127.62元(B型1:1量度)·空间95%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破57.6元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破57.6元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 1,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300723",
@@ -1199,7 +1599,24 @@
         "attr_zone": null,
         "target": "目标价55.33元(B型1:1量度)·空间125%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破21.6元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破21.6元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300871",
@@ -1241,49 +1658,24 @@
         "attr_zone": null,
         "target": "目标价33.04元(A型底部×2)·空间94%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破15.72元(-3%)"
-      },
-      {
-        "code": "920184",
-        "name": "国源科技",
-        "cluster": "AI应用/算力/AIDC/信创",
-        "abc": "A",
-        "type": "A",
-        "modes": "景气共振·跨界转型",
-        "match": "高",
-        "qidong": "60日<60·20日<40·缩量(volr1.004)",
-        "qd_state": "试盘4次·60日8次",
-        "dist_low": 5.7,
-        "dist_high": -5.5,
-        "mcap": 13.2,
-        "volr": 1.004,
-        "volr3": 0.571,
-        "profit_yoy": 8.1544,
-        "rng60": 48.9,
-        "rng20": 27.6,
-        "limitups": 0,
-        "limitups5": 0,
-        "limitups60": 0,
-        "platform_break": false,
-        "platform_bottom": 8.65,
-        "platform_top": 13.2,
-        "close": 9.78,
-        "last_day_lu": false,
-        "strong": 1,
-        "weak": 3,
-        "quiet_ok": false,
-        "volr_t30": 0.789,
-        "amp_t30": 5.3,
-        "dif_pos30": 0.0,
-        "fire": false,
-        "is_new": true,
-        "multi_cluster": null,
-        "multi_cluster_n": null,
-        "fire_score": 3,
-        "attr_zone": null,
-        "target": "目标价18.51元(A型底部×2)·空间89%",
-        "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破8.39元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破15.72元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "688579",
@@ -1325,7 +1717,24 @@
         "attr_zone": null,
         "target": "目标价11.58元(B型1:1量度)·空间76%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破5.66元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破5.66元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式2",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "301162",
@@ -1367,7 +1776,24 @@
         "attr_zone": null,
         "target": "目标价52.26元(B型1:1量度)·空间85%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破24.72元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破24.72元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式2",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "920177",
@@ -1409,133 +1835,24 @@
         "attr_zone": null,
         "target": "目标价37.2元(A型底部×2)·空间99%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破16.98元(-3%)"
-      },
-      {
-        "code": "601908",
-        "name": "京运通",
-        "cluster": "电力/能源",
-        "abc": "A",
-        "type": "A",
-        "modes": "景气共振·周期反转",
-        "match": "高",
-        "qidong": "60日<60·20日<40·缩量(volr0.928)",
-        "qd_state": "试盘3次·60日5次",
-        "dist_low": 11.4,
-        "dist_high": -0.1,
-        "mcap": 59.64,
-        "volr": 0.928,
-        "volr3": 0.746,
-        "profit_yoy": 83.05,
-        "rng60": 29.7,
-        "rng20": 20.8,
-        "limitups": 1,
-        "limitups5": 0,
-        "limitups60": 1,
-        "platform_break": false,
-        "platform_bottom": 2.36,
-        "platform_top": 3.06,
-        "close": 2.47,
-        "last_day_lu": false,
-        "strong": 2,
-        "weak": 1,
-        "quiet_ok": false,
-        "volr_t30": 1.126,
-        "amp_t30": 3.78,
-        "dif_pos30": 0.0,
-        "fire": false,
-        "is_new": true,
-        "multi_cluster": null,
-        "multi_cluster_n": null,
-        "fire_score": 3,
-        "attr_zone": null,
-        "target": "目标价4.43元(A型底部×2)·空间80%",
-        "shortboard": "平量变体·脉冲待确认",
-        "trigger": "升档:缩量后放量→临界 / 降档:破2.29元(-3%)"
-      },
-      {
-        "code": "002582",
-        "name": "好想你",
-        "cluster": "消费/食品/零售",
-        "abc": "B",
-        "type": "B",
-        "modes": "周期反转·游资情绪",
-        "match": "高",
-        "qidong": "60日<60·20日<40·缩量(volr1.073)",
-        "qd_state": "试盘5次·60日10次",
-        "dist_low": 15.0,
-        "dist_high": -20.2,
-        "mcap": 42.85,
-        "volr": 1.073,
-        "volr3": 1.08,
-        "profit_yoy": 92.57,
-        "rng60": 24.5,
-        "rng20": 15.3,
-        "limitups": 0,
-        "limitups5": 0,
-        "limitups60": 0,
-        "platform_break": false,
-        "platform_bottom": 8.73,
-        "platform_top": 11.05,
-        "close": 9.57,
-        "last_day_lu": false,
-        "strong": 1,
-        "weak": 4,
-        "quiet_ok": false,
-        "volr_t30": 1.314,
-        "amp_t30": 4.18,
-        "dif_pos30": 46.7,
-        "fire": false,
-        "is_new": true,
-        "multi_cluster": null,
-        "multi_cluster_n": null,
-        "fire_score": 3,
-        "attr_zone": null,
-        "target": "目标价13.37元(B型1:1量度)·空间40%",
-        "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破8.47元(-3%)"
-      },
-      {
-        "code": "002626",
-        "name": "金达威",
-        "cluster": "消费/食品/零售",
-        "abc": "B",
-        "type": "B",
-        "modes": "周期反转·游资情绪",
-        "match": "高",
-        "qidong": "60日<60·20日<40·缩量(volr1.048)",
-        "qd_state": "试盘2次·60日11次",
-        "dist_low": 26.4,
-        "dist_high": -15.1,
-        "mcap": 99.42,
-        "volr": 1.048,
-        "volr3": 1.078,
-        "profit_yoy": 58.19,
-        "rng60": 41.0,
-        "rng20": 27.3,
-        "limitups": 0,
-        "limitups5": 0,
-        "limitups60": 0,
-        "platform_break": false,
-        "platform_bottom": 13.61,
-        "platform_top": 19.19,
-        "close": 16.3,
-        "last_day_lu": false,
-        "strong": 2,
-        "weak": 0,
-        "quiet_ok": false,
-        "volr_t30": 1.046,
-        "amp_t30": 4.83,
-        "dif_pos30": 43.3,
-        "fire": false,
-        "is_new": true,
-        "multi_cluster": null,
-        "multi_cluster_n": null,
-        "fire_score": 3,
-        "attr_zone": null,
-        "target": "目标价24.77元(B型1:1量度)·空间52%",
-        "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破13.2元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破16.98元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "301548",
@@ -1577,49 +1894,24 @@
         "attr_zone": null,
         "target": "目标价83.66元(B型1:1量度)·空间90%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破36.96元(-3%)"
-      },
-      {
-        "code": "000758",
-        "name": "中色股份",
-        "cluster": "稀土永磁",
-        "abc": "A",
-        "type": "A",
-        "modes": "景气共振·技术概念",
-        "match": "高",
-        "qidong": "60日<60·20日<40·缩量(volr1.084)",
-        "qd_state": "试盘3次·60日3次",
-        "dist_low": 10.4,
-        "dist_high": -35.6,
-        "mcap": 101.68,
-        "volr": 1.084,
-        "volr3": 0.904,
-        "profit_yoy": 18.72,
-        "rng60": 38.4,
-        "rng20": 23.5,
-        "limitups": 0,
-        "limitups5": 0,
-        "limitups60": 0,
-        "platform_break": false,
-        "platform_bottom": 4.63,
-        "platform_top": 6.41,
-        "close": 5.11,
-        "last_day_lu": false,
-        "strong": 1,
-        "weak": 2,
-        "quiet_ok": false,
-        "volr_t30": 1.015,
-        "amp_t30": 3.5,
-        "dif_pos30": 0.0,
-        "fire": false,
-        "is_new": true,
-        "multi_cluster": null,
-        "multi_cluster_n": null,
-        "fire_score": 3,
-        "attr_zone": null,
-        "target": "目标价9.26元(A型底部×2)·空间81%",
-        "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破4.49元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破36.96元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 1,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002705",
@@ -1661,7 +1953,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 6,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "688357",
@@ -1703,7 +2012,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 2,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "600959",
@@ -1745,7 +2071,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 6,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "000908",
@@ -1787,49 +2130,30 @@
         "multi_cluster": true,
         "multi_cluster_n": 3,
         "fire_score": 3,
-        "attr_zone": null
-      },
-      {
-        "code": "002480",
-        "name": "新筑股份",
-        "cluster": "电力/能源",
-        "abc": "B",
-        "type": "B",
-        "modes": "景气共振",
-        "match": "高",
-        "qidong": "60日<60·20日<40·缩量(volr0.89)",
-        "qd_state": "试盘5次·60日16次",
-        "dist_low": 19.7,
-        "dist_high": -29.2,
-        "mcap": 39.77,
-        "volr": 0.681,
-        "volr3": 0.512,
-        "profit_yoy": 106.08,
-        "rng60": 51.2,
-        "rng20": 29.6,
-        "limitups": 2,
-        "limitups5": 0,
-        "limitups60": 2,
-        "platform_break": false,
-        "platform_bottom": 4.32,
-        "platform_top": 6.53,
-        "close": 5.03,
-        "last_day_lu": false,
-        "strong": 3,
-        "weak": 2,
-        "quiet_ok": false,
-        "volr_t30": 0.883,
-        "amp_t30": 4.22,
-        "dif_pos30": 3.3,
-        "target": "目标价8.74元(B型上沿+平台高度)·空间69%",
-        "shortboard": "量价配合待确认",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破4.19元(-3%)",
-        "fire": false,
-        "is_new": false,
-        "multi_cluster": true,
-        "multi_cluster_n": 5,
-        "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式7",
+              "lit": 0,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式4",
+              "lit": 2,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300797",
@@ -1871,7 +2195,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 4,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式6",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "920100",
@@ -1913,7 +2254,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 2,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "920198",
@@ -1955,7 +2313,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 2,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "920363",
@@ -1997,7 +2372,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 4,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300062",
@@ -2039,7 +2431,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 4,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002278",
@@ -2081,7 +2490,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 9,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002801",
@@ -2123,7 +2549,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 6,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "301616",
@@ -2163,7 +2606,24 @@
         "fire": false,
         "is_new": false,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "301167",
@@ -2205,7 +2665,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 6,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "920879",
@@ -2247,7 +2724,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 4,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式5",
+              "lit": 1,
+              "total": 5,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "688522",
@@ -2289,7 +2783,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 4,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            },
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "920130",
@@ -2331,7 +2842,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 3,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "601519",
@@ -2371,7 +2899,24 @@
         "fire": false,
         "is_new": false,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "688657",
@@ -2413,7 +2958,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 2,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "301185",
@@ -2455,49 +3017,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 5,
         "fire_score": 3,
-        "attr_zone": null
-      },
-      {
-        "code": "600644",
-        "name": "乐山电力",
-        "cluster": "电力/能源",
-        "abc": "A",
-        "type": "A",
-        "modes": "景气共振",
-        "match": "高",
-        "qidong": "60日<60·20日<40·缩量(volr0.97)",
-        "qd_state": "试盘2次·60日10次",
-        "dist_low": 12.1,
-        "dist_high": -47.0,
-        "mcap": 42.91,
-        "volr": 0.791,
-        "volr3": 0.544,
-        "profit_yoy": 1.34,
-        "rng60": 59.5,
-        "rng20": 24.5,
-        "limitups": 0,
-        "limitups5": 0,
-        "limitups60": 0,
-        "platform_break": false,
-        "platform_bottom": 6.62,
-        "platform_top": 10.56,
-        "close": 7.42,
-        "last_day_lu": false,
-        "strong": 1,
-        "weak": 1,
-        "quiet_ok": false,
-        "volr_t30": 0.765,
-        "amp_t30": 4.02,
-        "dif_pos30": 0.0,
-        "target": "目标价13.24元(A型底部×2)·空间78%",
-        "shortboard": "平量变体·脉冲待确认",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破6.42元(-3%)",
-        "fire": false,
-        "is_new": false,
-        "multi_cluster": true,
-        "multi_cluster_n": 3,
-        "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "920029",
@@ -2539,7 +3076,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 4,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 1,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "920556",
@@ -2581,7 +3135,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 5,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 1,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "000008",
@@ -2623,7 +3194,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 8,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300079",
@@ -2665,52 +3253,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 6,
         "fire_score": 3,
-        "attr_zone": null
-      },
-      {
-        "code": "002154",
-        "name": "报喜鸟",
-        "cluster": "消费/食品/零售",
-        "abc": "A",
-        "type": "A",
-        "modes": "消费复苏·困境反转",
-        "match": "中",
-        "qidong": "60日<60·20日<40·缩量(volr0.89)",
-        "qd_state": "试盘11次·60日14次",
-        "dist_low": 2.6,
-        "dist_high": 0,
-        "mcap": 47.28,
-        "volr": 0.813,
-        "volr3": 0.816,
-        "profit_yoy": 30.03,
-        "pb": null,
-        "rng60": 33.8,
-        "rng20": 30.2,
-        "limitups": 1,
-        "limitups5": 0,
-        "limitups60": 0,
-        "platform_break": false,
-        "platform_bottom": 3.11,
-        "platform_top": 4.19,
-        "close": 3.27,
-        "last_day_lu": false,
-        "strong": 6,
-        "weak": 3,
-        "quiet_ok": false,
-        "volr_t30": 1.67,
-        "amp_t30": 3.98,
-        "dif_pos30": 0.0,
-        "target": "目标价6.22元(A型底部×2)·空间87%",
-        "shortboard": "Q3净利+30.0%",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破3.02元(-3%)",
-        "fire": false,
-        "fire_score": 39,
-        "is_new": false,
-        "multi_cluster": true,
-        "multi_cluster_n": 4,
-        "strong60": 9,
-        "weak60": 5,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "603776",
@@ -2755,7 +3315,24 @@
         "multi_cluster_n": 4,
         "strong60": 2,
         "weak60": 10,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300733",
@@ -2800,7 +3377,24 @@
         "multi_cluster_n": 4,
         "strong60": 3,
         "weak60": 11,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "000676",
@@ -2845,7 +3439,18 @@
         "multi_cluster_n": 6,
         "strong60": 5,
         "weak60": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "000032",
@@ -2890,7 +3495,24 @@
         "multi_cluster_n": 7,
         "strong60": 5,
         "weak60": 5,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "300801",
@@ -2933,7 +3555,24 @@
         "is_new": false,
         "multi_cluster": true,
         "multi_cluster_n": 4,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300143",
@@ -2976,7 +3615,24 @@
         "is_new": false,
         "multi_cluster": true,
         "multi_cluster_n": 6,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "600881",
@@ -3022,7 +3678,30 @@
         "drop_reason": "分型带外(在带1/3: 量比5v60=0.637(带0.806-1.154);DIF零轴占比=0.0(带40-84.15))",
         "drop_date": "2026-12-08",
         "attr_zone": null,
-        "升回": "drop→first"
+        "升回": "drop→first",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式7",
+              "lit": 0,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 5,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式4",
+              "lit": 2,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002577",
@@ -3070,7 +3749,24 @@
         "drop_reason": "分型带外(在带0/3); 跌出近火窗(volr0.60)",
         "drop_date": "2026-12-09",
         "attr_zone": null,
-        "升回": "drop→first"
+        "升回": "drop→first",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "301584",
@@ -3118,7 +3814,24 @@
         "drop_reason": "跌出近火窗(volr0.57)",
         "drop_date": "2026-12-09",
         "attr_zone": null,
-        "升回": "drop→first"
+        "升回": "drop→first",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002635",
@@ -3166,7 +3879,24 @@
         "drop_reason": "跌出近火窗(volr0.62)",
         "drop_date": "2026-12-09",
         "attr_zone": null,
-        "升回": "drop→first"
+        "升回": "drop→first",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "301587",
@@ -3214,7 +3944,24 @@
         "drop_reason": "跌出近火窗(volr0.69)",
         "drop_date": "2026-12-09",
         "attr_zone": null,
-        "升回": "drop→first"
+        "升回": "drop→first",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002985",
@@ -3262,7 +4009,24 @@
         "drop_reason": "跌出近火窗(volr0.74)",
         "drop_date": "2026-12-09",
         "attr_zone": null,
-        "升回": "drop→first"
+        "升回": "drop→first",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            },
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300226",
@@ -3310,7 +4074,24 @@
         "drop_reason": "跌出近火窗(volr0.65)",
         "drop_date": "2026-12-09",
         "attr_zone": null,
-        "升回": "drop→first"
+        "升回": "drop→first",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "920138",
@@ -3358,7 +4139,18 @@
         "drop_reason": "跌出近火窗(volr0.72)",
         "drop_date": "2026-12-09",
         "attr_zone": null,
-        "升回": "drop→first"
+        "升回": "drop→first",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002322",
@@ -3406,7 +4198,24 @@
         "drop_reason": "毕业(距低41.1%≥40%)",
         "drop_date": "2026-12-09",
         "attr_zone": null,
-        "升回": "drop→first"
+        "升回": "drop→first",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            }
+          ]
+        }
       }
     ],
     "near_fire": [
@@ -3450,7 +4259,24 @@
         "attr_zone": null,
         "target": "目标价16.97元(A型底部×2)·空间93%",
         "shortboard": "无涨停/大阳试盘·仅弱痕迹",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破7.87元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破7.87元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "920270",
@@ -3493,7 +4319,24 @@
         "watch_flag": "业绩负·待触发",
         "target": "目标价17.26元(B型1:1量度)·空间93%",
         "shortboard": "业绩负增长-27.08%",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破7.95元(-3%)"
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破7.95元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "920418",
@@ -3536,7 +4379,24 @@
         "watch_flag": "业绩负·待触发",
         "target": "目标价29.48元(A型底部×2)·空间74%",
         "shortboard": "业绩负增长-22.7%",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破15.68元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破15.68元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "920806",
@@ -3579,7 +4439,24 @@
         "watch_flag": "业绩负·待触发",
         "target": "目标价14.48元(B型1:1量度)·空间72%",
         "shortboard": "业绩负增长-44.16%",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破7.51元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破7.51元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "600577",
@@ -3621,7 +4498,24 @@
         "attr_zone": null,
         "target": "目标价11.95元(A型底部×2)·空间76%",
         "shortboard": "无涨停/大阳试盘·仅弱痕迹",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破5.73元(-3%)"
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破5.73元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "600615",
@@ -3664,50 +4558,24 @@
         "watch_flag": "业绩负·待触发",
         "target": "目标价13.95元(A型底部×2)·空间93%",
         "shortboard": "业绩负增长-47.06%",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破6.5元(-3%)"
-      },
-      {
-        "code": "601137",
-        "name": "博威合金",
-        "cluster": "机器人/人形机器人",
-        "abc": "B",
-        "type": "B",
-        "modes": "景气共振·技术概念",
-        "match": "中",
-        "qidong": "60日<60·20日<40·缩量(volr1.081)",
-        "qd_state": "试盘2次·60日2次",
-        "dist_low": 15.2,
-        "dist_high": -4.3,
-        "mcap": 135.5,
-        "volr": 1.081,
-        "volr3": 0.855,
-        "profit_yoy": -31.9,
-        "rng60": 56.0,
-        "rng20": 23.6,
-        "limitups": 0,
-        "limitups5": 0,
-        "limitups60": 0,
-        "platform_break": false,
-        "platform_bottom": 13.45,
-        "platform_top": 21.55,
-        "close": 14.87,
-        "last_day_lu": false,
-        "strong": 0,
-        "weak": 2,
-        "quiet_ok": false,
-        "volr_t30": 0.872,
-        "amp_t30": 3.98,
-        "dif_pos30": 0.0,
-        "fire": false,
-        "is_new": true,
-        "multi_cluster": null,
-        "multi_cluster_n": null,
-        "fire_score": 3,
-        "attr_zone": null,
-        "watch_flag": "业绩负·待触发",
-        "target": "目标价29.65元(B型1:1量度)·空间99%",
-        "shortboard": "业绩负增长-31.9%",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破13.05元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破6.5元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "688358",
@@ -3750,7 +4618,24 @@
         "watch_flag": "业绩负·待触发",
         "target": "目标价38.35元(B型1:1量度)·空间65%",
         "shortboard": "业绩负增长-0.8%",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破20.03元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破20.03元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "688533",
@@ -3793,93 +4678,24 @@
         "watch_flag": "业绩负·待触发",
         "target": "目标价29.31元(A型底部×2)·空间76%",
         "shortboard": "业绩负增长-49.9%",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破14.89元(-3%)"
-      },
-      {
-        "code": "000599",
-        "name": "青岛双星",
-        "cluster": "机器人/人形机器人",
-        "abc": "A",
-        "type": "A",
-        "modes": "景气共振·技术概念",
-        "match": "中",
-        "qidong": "60日<60·20日<40·缩量(volr0.731)",
-        "qd_state": "试盘3次·60日11次",
-        "dist_low": 7.0,
-        "dist_high": -5.6,
-        "mcap": 85.02,
-        "volr": 0.731,
-        "volr3": 0.658,
-        "profit_yoy": -8.7288,
-        "rng60": 45.8,
-        "rng20": 19.4,
-        "limitups": 0,
-        "limitups5": 0,
-        "limitups60": 0,
-        "platform_break": false,
-        "platform_bottom": 3.3,
-        "platform_top": 4.81,
-        "close": 3.48,
-        "last_day_lu": false,
-        "strong": 1,
-        "weak": 2,
-        "quiet_ok": false,
-        "volr_t30": 1.605,
-        "amp_t30": 4.38,
-        "dif_pos30": 0.0,
-        "fire": false,
-        "is_new": true,
-        "multi_cluster": null,
-        "multi_cluster_n": null,
-        "fire_score": 3,
-        "attr_zone": null,
-        "watch_flag": "业绩负·待触发",
-        "target": "目标价6.5元(A型底部×2)·空间87%",
-        "shortboard": "业绩负增长-8.7288%",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破3.2元(-3%)"
-      },
-      {
-        "code": "000970",
-        "name": "中科三环",
-        "cluster": "机器人/人形机器人",
-        "abc": "B",
-        "type": "B",
-        "modes": "景气共振·技术概念",
-        "match": "中",
-        "qidong": "60日<60·20日<40·缩量(volr1.076)",
-        "qd_state": "试盘4次·60日4次",
-        "dist_low": 28.7,
-        "dist_high": -4.6,
-        "mcap": 106.6,
-        "volr": 1.076,
-        "volr3": 0.808,
-        "profit_yoy": -15.8,
-        "rng60": 46.2,
-        "rng20": 28.7,
-        "limitups": 0,
-        "limitups5": 0,
-        "limitups60": 0,
-        "platform_break": false,
-        "platform_bottom": 8.12,
-        "platform_top": 12.05,
-        "close": 8.88,
-        "last_day_lu": false,
-        "strong": 2,
-        "weak": 2,
-        "quiet_ok": false,
-        "volr_t30": 1.056,
-        "amp_t30": 4.05,
-        "dif_pos30": 0.0,
-        "fire": false,
-        "is_new": true,
-        "multi_cluster": null,
-        "multi_cluster_n": null,
-        "fire_score": 3,
-        "attr_zone": null,
-        "watch_flag": "业绩负·待触发",
-        "target": "目标价15.98元(B型1:1量度)·空间80%",
-        "shortboard": "业绩负增长-15.8%",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破7.88元(-3%)"
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破14.89元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002101",
@@ -3922,93 +4738,24 @@
         "watch_flag": "业绩负·待触发",
         "target": "目标价13.74元(A型底部×2)·空间95%",
         "shortboard": "业绩负增长-24.94%",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破6.46元(-3%)"
-      },
-      {
-        "code": "002139",
-        "name": "拓邦股份",
-        "cluster": "机器人/人形机器人",
-        "abc": "A",
-        "type": "A",
-        "modes": "景气共振·技术概念",
-        "match": "中",
-        "qidong": "60日<60·20日<40·缩量(volr0.761)",
-        "qd_state": "试盘4次·60日7次",
-        "dist_low": 12.7,
-        "dist_high": -3.4,
-        "mcap": 118.35,
-        "volr": 0.761,
-        "volr3": 0.736,
-        "profit_yoy": -23.99,
-        "rng60": 26.0,
-        "rng20": 22.3,
-        "limitups": 0,
-        "limitups5": 0,
-        "limitups60": 0,
-        "platform_break": false,
-        "platform_bottom": 8.57,
-        "platform_top": 10.8,
-        "close": 9.54,
-        "last_day_lu": false,
-        "strong": 1,
-        "weak": 3,
-        "quiet_ok": false,
-        "volr_t30": 1.28,
-        "amp_t30": 3.76,
-        "dif_pos30": 50.0,
-        "fire": false,
-        "is_new": true,
-        "multi_cluster": null,
-        "multi_cluster_n": null,
-        "fire_score": 3,
-        "attr_zone": null,
-        "watch_flag": "业绩负·待触发",
-        "target": "目标价16.93元(A型底部×2)·空间77%",
-        "shortboard": "业绩负增长-23.99%",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破8.31元(-3%)"
-      },
-      {
-        "code": "002182",
-        "name": "宝武镁业",
-        "cluster": "机器人/人形机器人",
-        "abc": "A",
-        "type": "A",
-        "modes": "景气共振·技术概念",
-        "match": "中",
-        "qidong": "60日<60·20日<40·缩量(volr0.81)",
-        "qd_state": "试盘2次·60日6次",
-        "dist_low": 11.5,
-        "dist_high": -5.9,
-        "mcap": 93.72,
-        "volr": 0.81,
-        "volr3": 0.793,
-        "profit_yoy": -42.16,
-        "rng60": 47.1,
-        "rng20": 24.4,
-        "limitups": 0,
-        "limitups5": 0,
-        "limitups60": 0,
-        "platform_break": false,
-        "platform_bottom": 8.5,
-        "platform_top": 12.5,
-        "close": 9.45,
-        "last_day_lu": false,
-        "strong": 0,
-        "weak": 2,
-        "quiet_ok": false,
-        "volr_t30": 0.791,
-        "amp_t30": 3.95,
-        "dif_pos30": 0.0,
-        "fire": false,
-        "is_new": true,
-        "multi_cluster": null,
-        "multi_cluster_n": null,
-        "fire_score": 3,
-        "attr_zone": null,
-        "watch_flag": "业绩负·待触发",
-        "target": "目标价16.95元(A型底部×2)·空间79%",
-        "shortboard": "业绩负增长-42.16%",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破8.24元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破6.46元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002354",
@@ -4050,7 +4797,24 @@
         "attr_zone": null,
         "target": "目标价11.45元(B型1:1量度)·空间76%",
         "shortboard": "无涨停/大阳试盘·仅弱痕迹",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破6.02元(-3%)"
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破6.02元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002471",
@@ -4092,7 +4856,24 @@
         "attr_zone": null,
         "target": "目标价7.54元(A型底部×2)·空间79%",
         "shortboard": "无涨停/大阳试盘·仅弱痕迹",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破3.74元(-3%)"
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破3.74元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002813",
@@ -4134,7 +4915,24 @@
         "attr_zone": null,
         "target": "目标价38.45元(B型1:1量度)·空间72%",
         "shortboard": "无涨停/大阳试盘·仅弱痕迹",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破19.93元(-3%)"
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破19.93元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002988",
@@ -4177,7 +4975,24 @@
         "watch_flag": "业绩负·待触发",
         "target": "目标价57.03元(A型底部×2)·空间97%",
         "shortboard": "业绩负增长-47.5508%",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破22.39元(-3%)"
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破22.39元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300065",
@@ -4219,7 +5034,24 @@
         "attr_zone": null,
         "target": "目标价23.66元(A型底部×2)·空间94%",
         "shortboard": "无涨停/大阳试盘·仅弱痕迹",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破10.21元(-3%)"
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破10.21元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300099",
@@ -4262,7 +5094,24 @@
         "watch_flag": "业绩负·待触发",
         "target": "目标价9.11元(A型底部×2)·空间77%",
         "shortboard": "业绩负增长-20.9%",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破4.46元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破4.46元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300249",
@@ -4304,7 +5153,24 @@
         "attr_zone": null,
         "target": "目标价20.77元(A型底部×2)·空间93%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破8.85元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破8.85元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300543",
@@ -4347,7 +5213,24 @@
         "watch_flag": "业绩负·待触发",
         "target": "目标价10.24元(B型1:1量度)·空间58%",
         "shortboard": "业绩负增长-33.16%",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破5.57元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破5.57元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "301229",
@@ -4390,49 +5273,24 @@
         "watch_flag": "业绩负·待触发",
         "target": "目标价17.24元(B型1:1量度)·空间95%",
         "shortboard": "业绩负增长-31.62%",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破7.78元(-3%)"
-      },
-      {
-        "code": "600459",
-        "name": "贵研铂业",
-        "cluster": "军工/商业航天/低空",
-        "abc": "A",
-        "type": "A",
-        "modes": "景气共振·困境消息",
-        "match": "高",
-        "qidong": "60日<60·20日<40·缩量(volr1.086)",
-        "qd_state": "试盘2次·60日3次",
-        "dist_low": 4.1,
-        "dist_high": -4.8,
-        "mcap": 121.4,
-        "volr": 1.086,
-        "volr3": 0.896,
-        "profit_yoy": 4.4,
-        "rng60": 48.3,
-        "rng20": 23.9,
-        "limitups": 0,
-        "limitups5": 0,
-        "limitups60": 0,
-        "platform_break": false,
-        "platform_bottom": 13.58,
-        "platform_top": 21.13,
-        "close": 14.99,
-        "last_day_lu": false,
-        "strong": 0,
-        "weak": 2,
-        "quiet_ok": false,
-        "volr_t30": 0.931,
-        "amp_t30": 3.93,
-        "dif_pos30": 0.0,
-        "fire": false,
-        "is_new": true,
-        "multi_cluster": null,
-        "multi_cluster_n": null,
-        "fire_score": 3,
-        "attr_zone": null,
-        "target": "目标价28.8元(A型底部×2)·空间92%",
-        "shortboard": "无涨停/大阳试盘·仅弱痕迹",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破13.17元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破7.78元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "603332",
@@ -4474,49 +5332,24 @@
         "attr_zone": null,
         "target": "目标价18.08元(B型1:1量度)·空间67%",
         "shortboard": "无涨停/大阳试盘·仅弱痕迹",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破9.51元(-3%)"
-      },
-      {
-        "code": "300447",
-        "name": "全信股份",
-        "cluster": "军工/商业航天/低空",
-        "abc": "B",
-        "type": "B",
-        "modes": "景气共振·困境消息",
-        "match": "高",
-        "qidong": "60日<60·20日<40·缩量(volr0.935)",
-        "qd_state": "试盘2次·60日7次",
-        "dist_low": 18.5,
-        "dist_high": -5.0,
-        "mcap": 36.5,
-        "volr": 0.935,
-        "volr3": 0.923,
-        "profit_yoy": 10.2,
-        "rng60": 41.3,
-        "rng20": 30.6,
-        "limitups": 0,
-        "limitups5": 0,
-        "limitups60": 0,
-        "platform_break": false,
-        "platform_bottom": 10.32,
-        "platform_top": 14.58,
-        "close": 11.58,
-        "last_day_lu": false,
-        "strong": 0,
-        "weak": 2,
-        "quiet_ok": false,
-        "volr_t30": 1.117,
-        "amp_t30": 4.97,
-        "dif_pos30": 0.0,
-        "fire": false,
-        "is_new": true,
-        "multi_cluster": null,
-        "multi_cluster_n": null,
-        "fire_score": 3,
-        "attr_zone": null,
-        "target": "目标价18.84元(B型1:1量度)·空间63%",
-        "shortboard": "无涨停/大阳试盘·仅弱痕迹",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破10.01元(-3%)"
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破9.51元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "300777",
@@ -4558,7 +5391,24 @@
         "attr_zone": null,
         "target": "目标价28.62元(A型底部×2)·空间76%",
         "shortboard": "无涨停/大阳试盘·仅弱痕迹",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破14.28元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破14.28元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "300573",
@@ -4600,7 +5450,24 @@
         "attr_zone": null,
         "target": "目标价61.43元(A型底部×2)·空间90%",
         "shortboard": "无涨停/大阳试盘·仅弱痕迹",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破29.62元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破29.62元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 1,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300575",
@@ -4642,7 +5509,24 @@
         "attr_zone": null,
         "target": "目标价9.11元(A型底部×2)·空间81%",
         "shortboard": "无涨停/大阳试盘·仅弱痕迹",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破4.48元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破4.48元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "301126",
@@ -4684,91 +5568,24 @@
         "attr_zone": null,
         "target": "目标价14.87元(B型1:1量度)·空间92%",
         "shortboard": "无涨停/大阳试盘·仅弱痕迹",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破6.72元(-3%)"
-      },
-      {
-        "code": "300958",
-        "name": "建工修复",
-        "cluster": "AI应用/算力/AIDC/信创",
-        "abc": "A",
-        "type": "A",
-        "modes": "景气共振·跨界转型",
-        "match": "高",
-        "qidong": "60日<60·20日<40·缩量(volr0.792)",
-        "qd_state": "试盘2次·60日4次",
-        "dist_low": 13.6,
-        "dist_high": -3.6,
-        "mcap": 14.5,
-        "volr": 0.792,
-        "volr3": 0.76,
-        "profit_yoy": 9.3,
-        "rng60": 50.1,
-        "rng20": 25.2,
-        "limitups": 0,
-        "limitups5": 0,
-        "limitups60": 0,
-        "platform_break": false,
-        "platform_bottom": 8.48,
-        "platform_top": 12.73,
-        "close": 9.15,
-        "last_day_lu": false,
-        "strong": 0,
-        "weak": 2,
-        "quiet_ok": false,
-        "volr_t30": 0.956,
-        "amp_t30": 4.21,
-        "dif_pos30": 0.0,
-        "fire": false,
-        "is_new": true,
-        "multi_cluster": null,
-        "multi_cluster_n": null,
-        "fire_score": 3,
-        "attr_zone": null,
-        "target": "目标价16.11元(A型底部×2)·空间76%",
-        "shortboard": "无涨停/大阳试盘·仅弱痕迹",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破8.23元(-3%)"
-      },
-      {
-        "code": "600692",
-        "name": "亚通股份",
-        "cluster": "电力/能源",
-        "abc": "A",
-        "type": "A",
-        "modes": "景气共振·周期反转",
-        "match": "高",
-        "qidong": "60日<60·20日<40·缩量(volr0.916)",
-        "qd_state": "试盘2次·60日2次",
-        "dist_low": 4.2,
-        "dist_high": -3.8,
-        "mcap": 17.8,
-        "volr": 0.916,
-        "volr3": 0.893,
-        "profit_yoy": 235.8,
-        "rng60": 46.2,
-        "rng20": 25.4,
-        "limitups": 0,
-        "limitups5": 0,
-        "limitups60": 0,
-        "platform_break": false,
-        "platform_bottom": 4.65,
-        "platform_top": 6.82,
-        "close": 5.07,
-        "last_day_lu": false,
-        "strong": 0,
-        "weak": 2,
-        "quiet_ok": false,
-        "volr_t30": 0.912,
-        "amp_t30": 4.24,
-        "dif_pos30": 0.0,
-        "fire": false,
-        "is_new": true,
-        "multi_cluster": null,
-        "multi_cluster_n": null,
-        "fire_score": 3,
-        "attr_zone": null,
-        "target": "目标价9.73元(A型底部×2)·空间92%",
-        "shortboard": "无涨停/大阳试盘·仅弱痕迹",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破4.51元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破6.72元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002666",
@@ -4810,7 +5627,24 @@
         "attr_zone": null,
         "target": "目标价6.06元(A型底部×2)·空间89%",
         "shortboard": "无涨停/大阳试盘·仅弱痕迹",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破2.94元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破2.94元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 1,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "301273",
@@ -4852,7 +5686,24 @@
         "attr_zone": null,
         "target": "目标价64.14元(C型前高×1.272)·空间55%",
         "shortboard": "无涨停/大阳试盘·仅弱痕迹",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破33.44元(-3%)"
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破33.44元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "603701",
@@ -4894,7 +5745,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 5,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 1,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "688252",
@@ -4939,7 +5807,18 @@
         "multi_cluster_n": 2,
         "strong60": 4,
         "weak60": 4,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300095",
@@ -4984,7 +5863,24 @@
         "multi_cluster_n": 8,
         "strong60": 0,
         "weak60": 9,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "688443",
@@ -5029,7 +5925,30 @@
         "multi_cluster_n": 1,
         "strong60": 1,
         "weak60": 8,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式7",
+              "lit": 0,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "000756",
@@ -5075,7 +5994,30 @@
         "strong60": 9,
         "weak60": 7,
         "watch_flag": "业绩负·待触发",
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式7",
+              "lit": 0,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式4",
+              "lit": 2,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300484",
@@ -5117,7 +6059,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 7,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "603181",
@@ -5159,7 +6118,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 2,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式5",
+              "lit": 1,
+              "total": 5,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "002057",
@@ -5201,7 +6177,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 9,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300858",
@@ -5241,7 +6234,30 @@
         "fire": false,
         "is_new": false,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式7",
+              "lit": 0,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "002097",
@@ -5283,7 +6299,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 10,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300527",
@@ -5325,7 +6358,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 5,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "600764",
@@ -5367,7 +6417,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 5,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            },
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "301063",
@@ -5409,7 +6476,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 6,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "003027",
@@ -5451,7 +6535,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 5,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "605259",
@@ -5493,7 +6594,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 4,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002296",
@@ -5535,7 +6653,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 9,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002133",
@@ -5577,7 +6712,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 6,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002151",
@@ -5619,7 +6771,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 8,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002906",
@@ -5661,7 +6830,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 8,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "600416",
@@ -5703,7 +6889,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 6,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            },
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "600855",
@@ -5745,7 +6948,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 4,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            },
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "688186",
@@ -5787,7 +7007,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 6,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            },
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002023",
@@ -5829,7 +7066,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 8,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            },
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002446",
@@ -5871,7 +7125,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 5,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            },
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "600774",
@@ -5913,7 +7184,30 @@
         "multi_cluster": true,
         "multi_cluster_n": 4,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式7",
+              "lit": 0,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "688091",
@@ -5955,7 +7249,30 @@
         "multi_cluster": true,
         "multi_cluster_n": 2,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式7",
+              "lit": 0,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "600661",
@@ -5997,7 +7314,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 2,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002115",
@@ -6039,7 +7373,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 6,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002400",
@@ -6081,7 +7432,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 6,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300129",
@@ -6123,7 +7491,18 @@
         "multi_cluster": true,
         "multi_cluster_n": 3,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 1,
+              "total": 5,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300371",
@@ -6165,7 +7544,18 @@
         "multi_cluster": true,
         "multi_cluster_n": 6,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 1,
+              "total": 5,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "301155",
@@ -6205,7 +7595,18 @@
         "fire": false,
         "is_new": false,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 1,
+              "total": 5,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "603168",
@@ -6247,7 +7648,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 2,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式7",
+              "lit": 0,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式4",
+              "lit": 1,
+              "total": 6,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "605567",
@@ -6287,7 +7705,24 @@
         "fire": false,
         "is_new": false,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式7",
+              "lit": 0,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "002956",
@@ -6327,7 +7762,24 @@
         "fire": false,
         "is_new": false,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式7",
+              "lit": 0,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "300707",
@@ -6369,7 +7821,24 @@
         "multi_cluster": true,
         "multi_cluster_n": 6,
         "fire_score": 3,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 1,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "920021",
@@ -6414,7 +7883,24 @@
         "multi_cluster_n": 4,
         "strong60": 5,
         "weak60": 16,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            },
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002745",
@@ -6457,7 +7943,24 @@
         "is_new": false,
         "multi_cluster": true,
         "multi_cluster_n": 8,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002067",
@@ -6500,7 +8003,24 @@
         "is_new": false,
         "multi_cluster": true,
         "multi_cluster_n": 6,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300463",
@@ -6543,7 +8063,24 @@
         "is_new": false,
         "multi_cluster": true,
         "multi_cluster_n": 5,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "301289",
@@ -6586,7 +8123,24 @@
         "is_new": false,
         "multi_cluster": true,
         "multi_cluster_n": 4,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "600851",
@@ -6631,7 +8185,30 @@
         "multi_cluster_n": 2,
         "strong60": 6,
         "weak60": 8,
-        "attr_zone": null
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式7",
+              "lit": 0,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            }
+          ]
+        }
       },
       {
         "code": "603062",
@@ -6674,7 +8251,24 @@
         "multi_cluster_n": 2,
         "fire_score": 3,
         "attr_zone": null,
-        "watch_flag": "通道票·降级"
+        "watch_flag": "通道票·降级",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 1,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "600681",
@@ -6720,7 +8314,24 @@
         "drop_reason": "精选层第三层·排序信号最弱(12-08分层)",
         "drop_date": "2026-12-08",
         "attr_zone": null,
-        "watch_flag": "业绩负·待触发"
+        "watch_flag": "业绩负·待触发",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002953",
@@ -6766,7 +8377,24 @@
         "drop_reason": "精选层第三层·排序信号最弱(12-08分层)",
         "drop_date": "2026-12-08",
         "attr_zone": null,
-        "watch_flag": "业绩负·待触发"
+        "watch_flag": "业绩负·待触发",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002628",
@@ -6812,7 +8440,24 @@
         "drop_reason": "掉档",
         "drop_date": "2026-12-08",
         "attr_zone": null,
-        "watch_flag": "业绩负·待触发"
+        "watch_flag": "业绩负·待触发",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002559",
@@ -6858,7 +8503,24 @@
         "drop_reason": "精选层第三层·排序信号最弱(12-08分层)",
         "drop_date": "2026-12-08",
         "attr_zone": null,
-        "watch_flag": "业绩负·待触发"
+        "watch_flag": "业绩负·待触发",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002698",
@@ -6904,7 +8566,24 @@
         "drop_reason": "精选层第三层·排序信号最弱(12-08分层)",
         "drop_date": "2026-12-08",
         "attr_zone": null,
-        "watch_flag": "业绩负·待触发"
+        "watch_flag": "业绩负·待触发",
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 2,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300303",
@@ -6950,7 +8629,24 @@
         "drop_reason": "精选层第三层·排序信号最弱(12-08分层)",
         "drop_date": "2026-12-08",
         "attr_zone": null,
-        "watch_flag": "业绩负·待触发"
+        "watch_flag": "业绩负·待触发",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002697",
@@ -6998,7 +8694,24 @@
         "drop_reason": "业绩转负(Q3-2.8%)",
         "drop_date": "2026-12-09",
         "attr_zone": null,
-        "watch_flag": "业绩负·待触发"
+        "watch_flag": "业绩负·待触发",
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 2,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "301330",
@@ -7046,7 +8759,24 @@
         "drop_reason": "业绩转负(Q3-3.3%)",
         "drop_date": "2026-12-09",
         "attr_zone": null,
-        "watch_flag": "业绩负·待触发"
+        "watch_flag": "业绩负·待触发",
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 2,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "001380",
@@ -7094,7 +8824,24 @@
         "drop_reason": "业绩转负(Q3-20.1%); 跌出近火窗(volr0.55)",
         "drop_date": "2026-12-09",
         "attr_zone": null,
-        "watch_flag": "业绩负·待触发"
+        "watch_flag": "业绩负·待触发",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "300415",
@@ -7142,7 +8889,24 @@
         "drop_reason": "业绩转负(Q3-17.6%); 跌出近火窗(volr0.67)",
         "drop_date": "2026-12-09",
         "attr_zone": null,
-        "watch_flag": "业绩负·待触发"
+        "watch_flag": "业绩负·待触发",
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 2,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "600742",
@@ -7190,7 +8954,24 @@
         "drop_reason": "业绩转负(Q3-30.4%)",
         "drop_date": "2026-12-09",
         "attr_zone": null,
-        "watch_flag": "业绩负·待触发"
+        "watch_flag": "业绩负·待触发",
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 2,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "600960",
@@ -7238,7 +9019,24 @@
         "drop_reason": "业绩转负(Q3-46.8%); 跌出近火窗(volr0.78)",
         "drop_date": "2026-12-09",
         "attr_zone": null,
-        "watch_flag": "业绩负·待触发"
+        "watch_flag": "业绩负·待触发",
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 2,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "920454",
@@ -7286,7 +9084,24 @@
         "drop_reason": "业绩转负(Q3-1.6%); 跌出近火窗(volr0.66)",
         "drop_date": "2026-12-09",
         "attr_zone": null,
-        "watch_flag": "业绩负·待触发"
+        "watch_flag": "业绩负·待触发",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "002031",
@@ -7334,7 +9149,24 @@
         "drop_reason": "业绩转负(Q3-40.2%); 跌出近火窗(volr0.70)",
         "drop_date": "2026-12-09",
         "attr_zone": null,
-        "watch_flag": "业绩负·待触发"
+        "watch_flag": "业绩负·待触发",
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 2,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "003008",
@@ -7382,7 +9214,24 @@
         "drop_reason": "业绩转负(Q3-10.8%)",
         "drop_date": "2026-12-09",
         "attr_zone": null,
-        "watch_flag": "业绩负·待触发"
+        "watch_flag": "业绩负·待触发",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       },
       {
         "code": "600587",
@@ -7430,7 +9279,24 @@
         "drop_reason": "业绩转负(Q3-16.9%)",
         "drop_date": "2026-12-09",
         "attr_zone": null,
-        "watch_flag": "业绩负·待触发"
+        "watch_flag": "业绩负·待触发",
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 2,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        }
       }
     ],
     "drop": [
@@ -16630,13 +18496,1107 @@
         "drop_reason": "池级四件套未过(出池级)",
         "drop_date": "2026-12-10",
         "attr_zone": null
+      },
+      {
+        "code": "920169",
+        "name": "七丰精工",
+        "cluster": "军工/商业航天/低空",
+        "abc": "A",
+        "type": "A",
+        "modes": "景气共振·困境消息",
+        "match": "高",
+        "qidong": "60日<60·20日<40·缩量(volr0.57)",
+        "qd_state": "试盘3次·60日16次",
+        "dist_low": 1.7,
+        "dist_high": -6.5,
+        "mcap": 14.0,
+        "volr": 0.57,
+        "volr3": 0.483,
+        "profit_yoy": 1.1,
+        "rng60": 53.9,
+        "rng20": 32.5,
+        "limitups": 0,
+        "limitups5": 0,
+        "limitups60": 0,
+        "platform_break": false,
+        "platform_bottom": 16.15,
+        "platform_top": 24.86,
+        "close": 16.86,
+        "last_day_lu": false,
+        "strong": 1,
+        "weak": 2,
+        "quiet_ok": false,
+        "volr_t30": 0.957,
+        "amp_t30": 7.06,
+        "dif_pos30": 20.0,
+        "fire": false,
+        "is_new": true,
+        "multi_cluster": null,
+        "multi_cluster_n": null,
+        "fire_score": 3,
+        "attr_zone": null,
+        "target": "目标价33.16元(A型底部×2)·空间97%",
+        "shortboard": "无涨停试盘(倍量/大阳代替)",
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破15.67元(-3%)",
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            }
+          ]
+        },
+        "attr": "弱画像·V4.10追溯(gene_match weak)",
+        "drop_reason": "弱画像禁入(V4.10画像门槛·追溯)"
+      },
+      {
+        "code": "920184",
+        "name": "国源科技",
+        "cluster": "AI应用/算力/AIDC/信创",
+        "abc": "A",
+        "type": "A",
+        "modes": "景气共振·跨界转型",
+        "match": "高",
+        "qidong": "60日<60·20日<40·缩量(volr1.004)",
+        "qd_state": "试盘4次·60日8次",
+        "dist_low": 5.7,
+        "dist_high": -5.5,
+        "mcap": 13.2,
+        "volr": 1.004,
+        "volr3": 0.571,
+        "profit_yoy": 8.1544,
+        "rng60": 48.9,
+        "rng20": 27.6,
+        "limitups": 0,
+        "limitups5": 0,
+        "limitups60": 0,
+        "platform_break": false,
+        "platform_bottom": 8.65,
+        "platform_top": 13.2,
+        "close": 9.78,
+        "last_day_lu": false,
+        "strong": 1,
+        "weak": 3,
+        "quiet_ok": false,
+        "volr_t30": 0.789,
+        "amp_t30": 5.3,
+        "dif_pos30": 0.0,
+        "fire": false,
+        "is_new": true,
+        "multi_cluster": null,
+        "multi_cluster_n": null,
+        "fire_score": 3,
+        "attr_zone": null,
+        "target": "目标价18.51元(A型底部×2)·空间89%",
+        "shortboard": "无涨停试盘(倍量/大阳代替)",
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破8.39元(-3%)",
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式2",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": false
+            }
+          ]
+        },
+        "attr": "弱画像·V4.10追溯(gene_match weak)",
+        "drop_reason": "弱画像禁入(V4.10画像门槛·追溯)"
+      },
+      {
+        "code": "601908",
+        "name": "京运通",
+        "cluster": "电力/能源",
+        "abc": "A",
+        "type": "A",
+        "modes": "景气共振·周期反转",
+        "match": "高",
+        "qidong": "60日<60·20日<40·缩量(volr0.928)",
+        "qd_state": "试盘3次·60日5次",
+        "dist_low": 11.4,
+        "dist_high": -0.1,
+        "mcap": 59.64,
+        "volr": 0.928,
+        "volr3": 0.746,
+        "profit_yoy": 83.05,
+        "rng60": 29.7,
+        "rng20": 20.8,
+        "limitups": 1,
+        "limitups5": 0,
+        "limitups60": 1,
+        "platform_break": false,
+        "platform_bottom": 2.36,
+        "platform_top": 3.06,
+        "close": 2.47,
+        "last_day_lu": false,
+        "strong": 2,
+        "weak": 1,
+        "quiet_ok": false,
+        "volr_t30": 1.126,
+        "amp_t30": 3.78,
+        "dif_pos30": 0.0,
+        "fire": false,
+        "is_new": true,
+        "multi_cluster": null,
+        "multi_cluster_n": null,
+        "fire_score": 3,
+        "attr_zone": null,
+        "target": "目标价4.43元(A型底部×2)·空间80%",
+        "shortboard": "平量变体·脉冲待确认",
+        "trigger": "升档:缩量后放量→临界 / 降档:破2.29元(-3%)",
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 1,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式7",
+              "lit": 0,
+              "total": 5,
+              "hard_lit": false
+            }
+          ]
+        },
+        "attr": "弱画像·V4.10追溯(gene_match weak)",
+        "drop_reason": "弱画像禁入(V4.10画像门槛·追溯)"
+      },
+      {
+        "code": "002582",
+        "name": "好想你",
+        "cluster": "消费/食品/零售",
+        "abc": "B",
+        "type": "B",
+        "modes": "周期反转·游资情绪",
+        "match": "高",
+        "qidong": "60日<60·20日<40·缩量(volr1.073)",
+        "qd_state": "试盘5次·60日10次",
+        "dist_low": 15.0,
+        "dist_high": -20.2,
+        "mcap": 42.85,
+        "volr": 1.073,
+        "volr3": 1.08,
+        "profit_yoy": 92.57,
+        "rng60": 24.5,
+        "rng20": 15.3,
+        "limitups": 0,
+        "limitups5": 0,
+        "limitups60": 0,
+        "platform_break": false,
+        "platform_bottom": 8.73,
+        "platform_top": 11.05,
+        "close": 9.57,
+        "last_day_lu": false,
+        "strong": 1,
+        "weak": 4,
+        "quiet_ok": false,
+        "volr_t30": 1.314,
+        "amp_t30": 4.18,
+        "dif_pos30": 46.7,
+        "fire": false,
+        "is_new": true,
+        "multi_cluster": null,
+        "multi_cluster_n": null,
+        "fire_score": 3,
+        "attr_zone": null,
+        "target": "目标价13.37元(B型1:1量度)·空间40%",
+        "shortboard": "无涨停试盘(倍量/大阳代替)",
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破8.47元(-3%)",
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式7",
+              "lit": 0,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式9",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": true
+            }
+          ]
+        },
+        "attr": "弱画像·V4.10追溯(gene_match weak)",
+        "drop_reason": "弱画像禁入(V4.10画像门槛·追溯)"
+      },
+      {
+        "code": "002626",
+        "name": "金达威",
+        "cluster": "消费/食品/零售",
+        "abc": "B",
+        "type": "B",
+        "modes": "周期反转·游资情绪",
+        "match": "高",
+        "qidong": "60日<60·20日<40·缩量(volr1.048)",
+        "qd_state": "试盘2次·60日11次",
+        "dist_low": 26.4,
+        "dist_high": -15.1,
+        "mcap": 99.42,
+        "volr": 1.048,
+        "volr3": 1.078,
+        "profit_yoy": 58.19,
+        "rng60": 41.0,
+        "rng20": 27.3,
+        "limitups": 0,
+        "limitups5": 0,
+        "limitups60": 0,
+        "platform_break": false,
+        "platform_bottom": 13.61,
+        "platform_top": 19.19,
+        "close": 16.3,
+        "last_day_lu": false,
+        "strong": 2,
+        "weak": 0,
+        "quiet_ok": false,
+        "volr_t30": 1.046,
+        "amp_t30": 4.83,
+        "dif_pos30": 43.3,
+        "fire": false,
+        "is_new": true,
+        "multi_cluster": null,
+        "multi_cluster_n": null,
+        "fire_score": 3,
+        "attr_zone": null,
+        "target": "目标价24.77元(B型1:1量度)·空间52%",
+        "shortboard": "无涨停试盘(倍量/大阳代替)",
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破13.2元(-3%)",
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式7",
+              "lit": 0,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式9",
+              "lit": 0,
+              "total": 5,
+              "hard_lit": false
+            }
+          ]
+        },
+        "attr": "弱画像·V4.10追溯(gene_match weak)",
+        "drop_reason": "弱画像禁入(V4.10画像门槛·追溯)"
+      },
+      {
+        "code": "000758",
+        "name": "中色股份",
+        "cluster": "稀土永磁",
+        "abc": "A",
+        "type": "A",
+        "modes": "景气共振·技术概念",
+        "match": "高",
+        "qidong": "60日<60·20日<40·缩量(volr1.084)",
+        "qd_state": "试盘3次·60日3次",
+        "dist_low": 10.4,
+        "dist_high": -35.6,
+        "mcap": 101.68,
+        "volr": 1.084,
+        "volr3": 0.904,
+        "profit_yoy": 18.72,
+        "rng60": 38.4,
+        "rng20": 23.5,
+        "limitups": 0,
+        "limitups5": 0,
+        "limitups60": 0,
+        "platform_break": false,
+        "platform_bottom": 4.63,
+        "platform_top": 6.41,
+        "close": 5.11,
+        "last_day_lu": false,
+        "strong": 1,
+        "weak": 2,
+        "quiet_ok": false,
+        "volr_t30": 1.015,
+        "amp_t30": 3.5,
+        "dif_pos30": 0.0,
+        "fire": false,
+        "is_new": true,
+        "multi_cluster": null,
+        "multi_cluster_n": null,
+        "fire_score": 3,
+        "attr_zone": null,
+        "target": "目标价9.26元(A型底部×2)·空间81%",
+        "shortboard": "无涨停试盘(倍量/大阳代替)",
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破4.49元(-3%)",
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 2,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        },
+        "attr": "弱画像·V4.10追溯(gene_match weak)",
+        "drop_reason": "弱画像禁入(V4.10画像门槛·追溯)"
+      },
+      {
+        "code": "002480",
+        "name": "新筑股份",
+        "cluster": "电力/能源",
+        "abc": "B",
+        "type": "B",
+        "modes": "景气共振",
+        "match": "高",
+        "qidong": "60日<60·20日<40·缩量(volr0.89)",
+        "qd_state": "试盘5次·60日16次",
+        "dist_low": 19.7,
+        "dist_high": -29.2,
+        "mcap": 39.77,
+        "volr": 0.681,
+        "volr3": 0.512,
+        "profit_yoy": 106.08,
+        "rng60": 51.2,
+        "rng20": 29.6,
+        "limitups": 2,
+        "limitups5": 0,
+        "limitups60": 2,
+        "platform_break": false,
+        "platform_bottom": 4.32,
+        "platform_top": 6.53,
+        "close": 5.03,
+        "last_day_lu": false,
+        "strong": 3,
+        "weak": 2,
+        "quiet_ok": false,
+        "volr_t30": 0.883,
+        "amp_t30": 4.22,
+        "dif_pos30": 3.3,
+        "target": "目标价8.74元(B型上沿+平台高度)·空间69%",
+        "shortboard": "量价配合待确认",
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破4.19元(-3%)",
+        "fire": false,
+        "is_new": false,
+        "multi_cluster": true,
+        "multi_cluster_n": 5,
+        "fire_score": 3,
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 1,
+              "total": 5,
+              "hard_lit": true
+            }
+          ]
+        },
+        "attr": "弱画像·V4.10追溯(gene_match weak)",
+        "drop_reason": "弱画像禁入(V4.10画像门槛·追溯)"
+      },
+      {
+        "code": "600644",
+        "name": "乐山电力",
+        "cluster": "电力/能源",
+        "abc": "A",
+        "type": "A",
+        "modes": "景气共振",
+        "match": "高",
+        "qidong": "60日<60·20日<40·缩量(volr0.97)",
+        "qd_state": "试盘2次·60日10次",
+        "dist_low": 12.1,
+        "dist_high": -47.0,
+        "mcap": 42.91,
+        "volr": 0.791,
+        "volr3": 0.544,
+        "profit_yoy": 1.34,
+        "rng60": 59.5,
+        "rng20": 24.5,
+        "limitups": 0,
+        "limitups5": 0,
+        "limitups60": 0,
+        "platform_break": false,
+        "platform_bottom": 6.62,
+        "platform_top": 10.56,
+        "close": 7.42,
+        "last_day_lu": false,
+        "strong": 1,
+        "weak": 1,
+        "quiet_ok": false,
+        "volr_t30": 0.765,
+        "amp_t30": 4.02,
+        "dif_pos30": 0.0,
+        "target": "目标价13.24元(A型底部×2)·空间78%",
+        "shortboard": "平量变体·脉冲待确认",
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破6.42元(-3%)",
+        "fire": false,
+        "is_new": false,
+        "multi_cluster": true,
+        "multi_cluster_n": 3,
+        "fire_score": 3,
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 0,
+              "total": 5,
+              "hard_lit": false
+            }
+          ]
+        },
+        "attr": "弱画像·V4.10追溯(gene_match weak)",
+        "drop_reason": "弱画像禁入(V4.10画像门槛·追溯)"
+      },
+      {
+        "code": "002154",
+        "name": "报喜鸟",
+        "cluster": "消费/食品/零售",
+        "abc": "A",
+        "type": "A",
+        "modes": "消费复苏·困境反转",
+        "match": "中",
+        "qidong": "60日<60·20日<40·缩量(volr0.89)",
+        "qd_state": "试盘11次·60日14次",
+        "dist_low": 2.6,
+        "dist_high": 0,
+        "mcap": 47.28,
+        "volr": 0.813,
+        "volr3": 0.816,
+        "profit_yoy": 30.03,
+        "pb": null,
+        "rng60": 33.8,
+        "rng20": 30.2,
+        "limitups": 1,
+        "limitups5": 0,
+        "limitups60": 0,
+        "platform_break": false,
+        "platform_bottom": 3.11,
+        "platform_top": 4.19,
+        "close": 3.27,
+        "last_day_lu": false,
+        "strong": 6,
+        "weak": 3,
+        "quiet_ok": false,
+        "volr_t30": 1.67,
+        "amp_t30": 3.98,
+        "dif_pos30": 0.0,
+        "target": "目标价6.22元(A型底部×2)·空间87%",
+        "shortboard": "Q3净利+30.0%",
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破3.02元(-3%)",
+        "fire": false,
+        "fire_score": 39,
+        "is_new": false,
+        "multi_cluster": true,
+        "multi_cluster_n": 4,
+        "strong60": 9,
+        "weak60": 5,
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式7",
+              "lit": 0,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式4",
+              "lit": 1,
+              "total": 6,
+              "hard_lit": false
+            }
+          ]
+        },
+        "attr": "弱画像·V4.10追溯(gene_match weak)",
+        "drop_reason": "弱画像禁入(V4.10画像门槛·追溯)"
+      },
+      {
+        "code": "601137",
+        "name": "博威合金",
+        "cluster": "机器人/人形机器人",
+        "abc": "B",
+        "type": "B",
+        "modes": "景气共振·技术概念",
+        "match": "中",
+        "qidong": "60日<60·20日<40·缩量(volr1.081)",
+        "qd_state": "试盘2次·60日2次",
+        "dist_low": 15.2,
+        "dist_high": -4.3,
+        "mcap": 135.5,
+        "volr": 1.081,
+        "volr3": 0.855,
+        "profit_yoy": -31.9,
+        "rng60": 56.0,
+        "rng20": 23.6,
+        "limitups": 0,
+        "limitups5": 0,
+        "limitups60": 0,
+        "platform_break": false,
+        "platform_bottom": 13.45,
+        "platform_top": 21.55,
+        "close": 14.87,
+        "last_day_lu": false,
+        "strong": 0,
+        "weak": 2,
+        "quiet_ok": false,
+        "volr_t30": 0.872,
+        "amp_t30": 3.98,
+        "dif_pos30": 0.0,
+        "fire": false,
+        "is_new": true,
+        "multi_cluster": null,
+        "multi_cluster_n": null,
+        "fire_score": 3,
+        "attr_zone": null,
+        "watch_flag": "业绩负·待触发",
+        "target": "目标价29.65元(B型1:1量度)·空间99%",
+        "shortboard": "业绩负增长-31.9%",
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破13.05元(-3%)",
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 2,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        },
+        "attr": "弱画像·V4.10追溯(gene_match weak)",
+        "drop_reason": "弱画像禁入(V4.10画像门槛·新进追溯)"
+      },
+      {
+        "code": "000599",
+        "name": "青岛双星",
+        "cluster": "机器人/人形机器人",
+        "abc": "A",
+        "type": "A",
+        "modes": "景气共振·技术概念",
+        "match": "中",
+        "qidong": "60日<60·20日<40·缩量(volr0.731)",
+        "qd_state": "试盘3次·60日11次",
+        "dist_low": 7.0,
+        "dist_high": -5.6,
+        "mcap": 85.02,
+        "volr": 0.731,
+        "volr3": 0.658,
+        "profit_yoy": -8.7288,
+        "rng60": 45.8,
+        "rng20": 19.4,
+        "limitups": 0,
+        "limitups5": 0,
+        "limitups60": 0,
+        "platform_break": false,
+        "platform_bottom": 3.3,
+        "platform_top": 4.81,
+        "close": 3.48,
+        "last_day_lu": false,
+        "strong": 1,
+        "weak": 2,
+        "quiet_ok": false,
+        "volr_t30": 1.605,
+        "amp_t30": 4.38,
+        "dif_pos30": 0.0,
+        "fire": false,
+        "is_new": true,
+        "multi_cluster": null,
+        "multi_cluster_n": null,
+        "fire_score": 3,
+        "attr_zone": null,
+        "watch_flag": "业绩负·待触发",
+        "target": "目标价6.5元(A型底部×2)·空间87%",
+        "shortboard": "业绩负增长-8.7288%",
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破3.2元(-3%)",
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 2,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        },
+        "attr": "弱画像·V4.10追溯(gene_match weak)",
+        "drop_reason": "弱画像禁入(V4.10画像门槛·新进追溯)"
+      },
+      {
+        "code": "000970",
+        "name": "中科三环",
+        "cluster": "机器人/人形机器人",
+        "abc": "B",
+        "type": "B",
+        "modes": "景气共振·技术概念",
+        "match": "中",
+        "qidong": "60日<60·20日<40·缩量(volr1.076)",
+        "qd_state": "试盘4次·60日4次",
+        "dist_low": 28.7,
+        "dist_high": -4.6,
+        "mcap": 106.6,
+        "volr": 1.076,
+        "volr3": 0.808,
+        "profit_yoy": -15.8,
+        "rng60": 46.2,
+        "rng20": 28.7,
+        "limitups": 0,
+        "limitups5": 0,
+        "limitups60": 0,
+        "platform_break": false,
+        "platform_bottom": 8.12,
+        "platform_top": 12.05,
+        "close": 8.88,
+        "last_day_lu": false,
+        "strong": 2,
+        "weak": 2,
+        "quiet_ok": false,
+        "volr_t30": 1.056,
+        "amp_t30": 4.05,
+        "dif_pos30": 0.0,
+        "fire": false,
+        "is_new": true,
+        "multi_cluster": null,
+        "multi_cluster_n": null,
+        "fire_score": 3,
+        "attr_zone": null,
+        "watch_flag": "业绩负·待触发",
+        "target": "目标价15.98元(B型1:1量度)·空间80%",
+        "shortboard": "业绩负增长-15.8%",
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破7.88元(-3%)",
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 2,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        },
+        "attr": "弱画像·V4.10追溯(gene_match weak)",
+        "drop_reason": "弱画像禁入(V4.10画像门槛·新进追溯)"
+      },
+      {
+        "code": "002139",
+        "name": "拓邦股份",
+        "cluster": "机器人/人形机器人",
+        "abc": "A",
+        "type": "A",
+        "modes": "景气共振·技术概念",
+        "match": "中",
+        "qidong": "60日<60·20日<40·缩量(volr0.761)",
+        "qd_state": "试盘4次·60日7次",
+        "dist_low": 12.7,
+        "dist_high": -3.4,
+        "mcap": 118.35,
+        "volr": 0.761,
+        "volr3": 0.736,
+        "profit_yoy": -23.99,
+        "rng60": 26.0,
+        "rng20": 22.3,
+        "limitups": 0,
+        "limitups5": 0,
+        "limitups60": 0,
+        "platform_break": false,
+        "platform_bottom": 8.57,
+        "platform_top": 10.8,
+        "close": 9.54,
+        "last_day_lu": false,
+        "strong": 1,
+        "weak": 3,
+        "quiet_ok": false,
+        "volr_t30": 1.28,
+        "amp_t30": 3.76,
+        "dif_pos30": 50.0,
+        "fire": false,
+        "is_new": true,
+        "multi_cluster": null,
+        "multi_cluster_n": null,
+        "fire_score": 3,
+        "attr_zone": null,
+        "watch_flag": "业绩负·待触发",
+        "target": "目标价16.93元(A型底部×2)·空间77%",
+        "shortboard": "业绩负增长-23.99%",
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破8.31元(-3%)",
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 2,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        },
+        "attr": "弱画像·V4.10追溯(gene_match weak)",
+        "drop_reason": "弱画像禁入(V4.10画像门槛·新进追溯)"
+      },
+      {
+        "code": "002182",
+        "name": "宝武镁业",
+        "cluster": "机器人/人形机器人",
+        "abc": "A",
+        "type": "A",
+        "modes": "景气共振·技术概念",
+        "match": "中",
+        "qidong": "60日<60·20日<40·缩量(volr0.81)",
+        "qd_state": "试盘2次·60日6次",
+        "dist_low": 11.5,
+        "dist_high": -5.9,
+        "mcap": 93.72,
+        "volr": 0.81,
+        "volr3": 0.793,
+        "profit_yoy": -42.16,
+        "rng60": 47.1,
+        "rng20": 24.4,
+        "limitups": 0,
+        "limitups5": 0,
+        "limitups60": 0,
+        "platform_break": false,
+        "platform_bottom": 8.5,
+        "platform_top": 12.5,
+        "close": 9.45,
+        "last_day_lu": false,
+        "strong": 0,
+        "weak": 2,
+        "quiet_ok": false,
+        "volr_t30": 0.791,
+        "amp_t30": 3.95,
+        "dif_pos30": 0.0,
+        "fire": false,
+        "is_new": true,
+        "multi_cluster": null,
+        "multi_cluster_n": null,
+        "fire_score": 3,
+        "attr_zone": null,
+        "watch_flag": "业绩负·待触发",
+        "target": "目标价16.95元(A型底部×2)·空间79%",
+        "shortboard": "业绩负增长-42.16%",
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破8.24元(-3%)",
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 2,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        },
+        "attr": "弱画像·V4.10追溯(gene_match weak)",
+        "drop_reason": "弱画像禁入(V4.10画像门槛·新进追溯)"
+      },
+      {
+        "code": "600459",
+        "name": "贵研铂业",
+        "cluster": "军工/商业航天/低空",
+        "abc": "A",
+        "type": "A",
+        "modes": "景气共振·困境消息",
+        "match": "高",
+        "qidong": "60日<60·20日<40·缩量(volr1.086)",
+        "qd_state": "试盘2次·60日3次",
+        "dist_low": 4.1,
+        "dist_high": -4.8,
+        "mcap": 121.4,
+        "volr": 1.086,
+        "volr3": 0.896,
+        "profit_yoy": 4.4,
+        "rng60": 48.3,
+        "rng20": 23.9,
+        "limitups": 0,
+        "limitups5": 0,
+        "limitups60": 0,
+        "platform_break": false,
+        "platform_bottom": 13.58,
+        "platform_top": 21.13,
+        "close": 14.99,
+        "last_day_lu": false,
+        "strong": 0,
+        "weak": 2,
+        "quiet_ok": false,
+        "volr_t30": 0.931,
+        "amp_t30": 3.93,
+        "dif_pos30": 0.0,
+        "fire": false,
+        "is_new": true,
+        "multi_cluster": null,
+        "multi_cluster_n": null,
+        "fire_score": 3,
+        "attr_zone": null,
+        "target": "目标价28.8元(A型底部×2)·空间92%",
+        "shortboard": "无涨停/大阳试盘·仅弱痕迹",
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破13.17元(-3%)",
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            }
+          ]
+        },
+        "attr": "弱画像·V4.10追溯(gene_match weak)",
+        "drop_reason": "弱画像禁入(V4.10画像门槛·新进追溯)"
+      },
+      {
+        "code": "300447",
+        "name": "全信股份",
+        "cluster": "军工/商业航天/低空",
+        "abc": "B",
+        "type": "B",
+        "modes": "景气共振·困境消息",
+        "match": "高",
+        "qidong": "60日<60·20日<40·缩量(volr0.935)",
+        "qd_state": "试盘2次·60日7次",
+        "dist_low": 18.5,
+        "dist_high": -5.0,
+        "mcap": 36.5,
+        "volr": 0.935,
+        "volr3": 0.923,
+        "profit_yoy": 10.2,
+        "rng60": 41.3,
+        "rng20": 30.6,
+        "limitups": 0,
+        "limitups5": 0,
+        "limitups60": 0,
+        "platform_break": false,
+        "platform_bottom": 10.32,
+        "platform_top": 14.58,
+        "close": 11.58,
+        "last_day_lu": false,
+        "strong": 0,
+        "weak": 2,
+        "quiet_ok": false,
+        "volr_t30": 1.117,
+        "amp_t30": 4.97,
+        "dif_pos30": 0.0,
+        "fire": false,
+        "is_new": true,
+        "multi_cluster": null,
+        "multi_cluster_n": null,
+        "fire_score": 3,
+        "attr_zone": null,
+        "target": "目标价18.84元(B型1:1量度)·空间63%",
+        "shortboard": "无涨停/大阳试盘·仅弱痕迹",
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破10.01元(-3%)",
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            }
+          ]
+        },
+        "attr": "弱画像·V4.10追溯(gene_match weak)",
+        "drop_reason": "弱画像禁入(V4.10画像门槛·新进追溯)"
+      },
+      {
+        "code": "300958",
+        "name": "建工修复",
+        "cluster": "AI应用/算力/AIDC/信创",
+        "abc": "A",
+        "type": "A",
+        "modes": "景气共振·跨界转型",
+        "match": "高",
+        "qidong": "60日<60·20日<40·缩量(volr0.792)",
+        "qd_state": "试盘2次·60日4次",
+        "dist_low": 13.6,
+        "dist_high": -3.6,
+        "mcap": 14.5,
+        "volr": 0.792,
+        "volr3": 0.76,
+        "profit_yoy": 9.3,
+        "rng60": 50.1,
+        "rng20": 25.2,
+        "limitups": 0,
+        "limitups5": 0,
+        "limitups60": 0,
+        "platform_break": false,
+        "platform_bottom": 8.48,
+        "platform_top": 12.73,
+        "close": 9.15,
+        "last_day_lu": false,
+        "strong": 0,
+        "weak": 2,
+        "quiet_ok": false,
+        "volr_t30": 0.956,
+        "amp_t30": 4.21,
+        "dif_pos30": 0.0,
+        "fire": false,
+        "is_new": true,
+        "multi_cluster": null,
+        "multi_cluster_n": null,
+        "fire_score": 3,
+        "attr_zone": null,
+        "target": "目标价16.11元(A型底部×2)·空间76%",
+        "shortboard": "无涨停/大阳试盘·仅弱痕迹",
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破8.23元(-3%)",
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式2",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": false
+            }
+          ]
+        },
+        "attr": "弱画像·V4.10追溯(gene_match weak)",
+        "drop_reason": "弱画像禁入(V4.10画像门槛·新进追溯)"
+      },
+      {
+        "code": "600692",
+        "name": "亚通股份",
+        "cluster": "电力/能源",
+        "abc": "A",
+        "type": "A",
+        "modes": "景气共振·周期反转",
+        "match": "高",
+        "qidong": "60日<60·20日<40·缩量(volr0.916)",
+        "qd_state": "试盘2次·60日2次",
+        "dist_low": 4.2,
+        "dist_high": -3.8,
+        "mcap": 17.8,
+        "volr": 0.916,
+        "volr3": 0.893,
+        "profit_yoy": 235.8,
+        "rng60": 46.2,
+        "rng20": 25.4,
+        "limitups": 0,
+        "limitups5": 0,
+        "limitups60": 0,
+        "platform_break": false,
+        "platform_bottom": 4.65,
+        "platform_top": 6.82,
+        "close": 5.07,
+        "last_day_lu": false,
+        "strong": 0,
+        "weak": 2,
+        "quiet_ok": false,
+        "volr_t30": 0.912,
+        "amp_t30": 4.24,
+        "dif_pos30": 0.0,
+        "fire": false,
+        "is_new": true,
+        "multi_cluster": null,
+        "multi_cluster_n": null,
+        "fire_score": 3,
+        "attr_zone": null,
+        "target": "目标价9.73元(A型底部×2)·空间92%",
+        "shortboard": "无涨停/大阳试盘·仅弱痕迹",
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破4.51元(-3%)",
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 1,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式7",
+              "lit": 0,
+              "total": 5,
+              "hard_lit": false
+            }
+          ]
+        },
+        "attr": "弱画像·V4.10追溯(gene_match weak)",
+        "drop_reason": "弱画像禁入(V4.10画像门槛·新进追溯)"
       }
     ]
   },
   "stats": {
-    "first": 79,
-    "near": 93,
-    "drop": 203,
+    "first": 70,
+    "near": 84,
+    "drop": 221,
     "new_pool": 72,
     "exited": 101,
     "ignite_handoff": 4,
