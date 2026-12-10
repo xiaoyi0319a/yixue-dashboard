@@ -390,7 +390,7 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
             var fireBadge = s.fire ? '<span style="color:#ff6b6b">🔥</span> ' : '';
             var newBadge = s.is_new ? '<span class="new-badge">新</span>' : '';
             var guardBadge = (s.watch_flag && s.watch_flag.indexOf('布防') !== -1) ? '<span class="guard-badge">🛡️</span>' : '';
-            var zyBadge = (s.watch_flag && s.watch_flag.indexOf('业绩负') !== -1) ? '<span class="zy-badge" title="业绩为负但有结构触发条件（涨停资金痕迹/集群情绪在烧）——翻倍基因库模式4/7/8/9路径观察票，不升一梯队保留升回通道">⚠️待触发</span>' : '';
+            var zyBadge = (s.watch_flag && s.watch_flag.indexOf('业绩负') !== -1) ? '<span class="zy-badge" title="业绩为负但有结构触发条件（涨停资金痕迹/集群情绪在烧）——翻倍基因库模式4/7/8/9路径观察票，保留升回通道：等升档触发器（首板试盘涨停/量比升破）点燃，点不着破位即出列">⚠️业绩负·观察</span>' : '';
             var qdColor = s.qd_state === '临界🔥' ? '#ff6b6b' : (s.qd_state === '抬头' ? 'var(--text)' : 'var(--text-dim)');
             return '<div class="elite-card">' +
                 '<div class="ec-head"><span class="ec-name">' + fireBadge + s.name + newBadge + guardBadge + zyBadge + '</span><span class="ec-code">' + s.code + '</span></div>' +
