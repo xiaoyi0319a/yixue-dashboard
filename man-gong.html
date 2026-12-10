@@ -423,12 +423,12 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
             return '<div class="elite-card">' +
                 '<div class="ec-head"><span class="ec-name">' + fireBadge + s.name + newBadge + guardBadge + zyBadge + '</span><span class="ec-code">' + s.code + '</span></div>' +
                 '<div class="ec-theme">' + s.cluster + ' · ' + s.abc + '型</div>' +
-                '<div class="ec-meta">' + geneStr + '</div>' +
-                '<div class="ec-meta"><span style="color:' + qdColor + '">' + qdShort + '</span> · 量比' + fmt(s.volr, 2) + ' · 净利' + (s.profit_yoy != null ? '<b style="color:' + (s.profit_yoy > 0 ? '#7bed9f' : '#ff6b6b') + '">' + (s.profit_yoy > 0 ? '+' : '') + Math.round(s.profit_yoy) + '%</b>' : '—') + ' · 低' + fmt(s.dist_low) + '% · ' + fmt(s.mcap) + '亿</div>' +
-                evLine +
-                '<div class="ec-meta" style="color:var(--text-dim)">' + (s.shortboard || '—') + '</div>' +
-                '<div class="ec-meta" style="color:var(--text-dim)">' + (tgtShort || '待量度') + '</div>' +
-                '<div class="ec-meta" style="color:var(--text-dim)">' + (trigShort || '—') + '</div>' +
+                '<div class="ec-meta">基因: ' + geneStr + '</div>' +
+                '<div class="ec-meta">试盘: <span style="color:' + qdColor + '">' + qdShort + '</span></div>' +
+                evLine.replace('<div class="ec-meta">📋 ', '<div class="ec-meta">事件: ').replace('📋 <span style="color:var(--text-dim);font-size:11px">无</span>', '<span style="color:var(--text-dim)">无</span>') +
+                '<div class="ec-meta" style="color:var(--text-dim)">短板: ' + (s.shortboard || '—') + '</div>' +
+                '<div class="ec-meta" style="color:var(--text-dim)">量度: ' + (tgtShort || '待量度') + '</div>' +
+                '<div class="ec-meta" style="color:var(--text-dim)">触发: ' + (trigShort || '—') + '</div>' +
                 '</div>';
         }
 
