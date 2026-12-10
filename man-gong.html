@@ -591,7 +591,9 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
         render(mainData, diagData);
     }
 
-    fetch('data/man_gong.json', { cache: 'no-store' })
+    // ⭐22:36加载优化②(老师反馈变化不大后诊断=网络RTT是瓶颈): 三fetch并行+当天缓存键——同日内二次进入走浏览器缓存免下载
+    var _dayKey = new Date().toISOString().slice(0, 10);
+    fetch('data/man_gong.json?t=' + _dayKey)
         .then(function (r) {
             if (!r.ok) throw new Error('HTTP ' + r.status);
             return r.json();
@@ -605,13 +607,13 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
         });
 
     /* 荣耀榜数据：失败静默跳过 */
-    fetch('data/man_gong_glory.json?t=' + Date.now(), { cache: 'no-store' })
+    fetch('data/man_gong_glory.json?t=' + _dayKey)
         .then(function (r) { return r.ok ? r.json() : null; })
         .then(function (d) { gloryData = d; tryRender(); })
         .catch(function () { /* 无荣耀数据时静默 */ });
 
     /* 诊断分层数据：失败静默跳过（诊断块不显示），不影响主数据 */
-    fetch('data/man_gong_diagnose.json?t=' + Date.now(), { cache: 'no-store' })
+    fetch('data/man_gong_diagnose.json?t=' + _dayKey)
         .then(function (r) { return r.ok ? r.json() : null; })
         .then(function (d) { diagData = d; tryRender(); })
         .catch(function () { /* 无诊断数据时静默 */ });
