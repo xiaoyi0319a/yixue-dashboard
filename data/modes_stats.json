@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "modes": {
     "模式5景气共振": {
       "fire_confirm": 1,
@@ -10,5 +10,6 @@
       "weighted_ok": false,
       "rule": "加权门槛=样本≥3且点火率≥40%（个案attr_zone禁直接触发加权）"
     }
-  }
+  },
+  "event_types": {}
 }
