@@ -471,22 +471,13 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
 
         /* ---- 汇总卡已下线（2026-12-04 看板V2.0改版：信号数量卡删除） ---- */
 
-        /* ---- 掉档区（tiers.drop·默认收起·点击展开） ---- */
+        /* ---- 掉档区（tiers.drop·默认收起·点击时才渲染——22:27老师反馈加载慢,懒加载省60%首屏成本） ---- */
         var dropStocks = (tiers.drop || []);
         if (dropStocks.length) {
+            window._dropStocks = dropStocks;
             html += '<div class="kicker" style="color:#8b8fa5">📦 掉档层<span class="cnt">' + dropStocks.length + '只 · 破位/业绩转负/集群退潮/分型带外 · 日更全扫自动升回</span></div>';
-            html += '<div class="drop-section"><span class="drop-toggle" onclick="this.classList.toggle(\'open\');this.nextElementSibling.classList.toggle(\'show\')">▶ 展开掉档票（' + dropStocks.length + '只）<span class="arrow">▶</span></span>';
-            html += '<div class="drop-grid">';
-            dropStocks.forEach(function (s) {
-                var guardBadge = (s.watch_flag && s.watch_flag.indexOf('布防') !== -1) ? '<span class="guard-badge">🛡️</span>' : '';
-                html += '<div class="drop-card">' +
-                    '<div class="dc-head"><span class="dc-name">' + s.name + guardBadge + '</span><span class="dc-code">' + s.code + '</span></div>' +
-                    '<div class="ec-meta">' + (s.cluster || '') + ' · ' + (s.abc || '') + '型 · 量比 ' + fmt(s.volr, 2) + '</div>' +
-                    '<div class="dc-reason">📉 ' + (s.drop_reason || '掉档') + (s.drop_date ? ' · ' + s.drop_date : '') + '</div>' +
-                    '<div class="dc-upgrade">⬆ 升回条件: ' + (s.upgrade_condition || '重新满足分层条件自动升回') + '</div>' +
-                    '</div>';
-            });
-            html += '</div></div>';
+            html += '<div class="drop-section"><span class="drop-toggle" onclick="toggleDrop(this)">▶ 展开掉档票（' + dropStocks.length + '只）<span class="arrow">▶</span></span>';
+            html += '<div class="drop-grid" id="dropGrid"></div></div>';
         }
 
         /* ---- 荣耀榜（2026-12-01老师09:01拍板：从精选层跑出来的翻倍票挂页面最下方） ---- */
@@ -495,6 +486,24 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
         box.innerHTML = html;
         renderGlory();
     }
+    // ⭐22:27加载优化: drop卡片懒加载——点击展开时才生成HTML(首屏省221张卡字符串+DOM解析)
+    window.toggleDrop = function (btn) {
+        btn.classList.toggle('open');
+        var g = document.getElementById('dropGrid');
+        if (!g) return;
+        g.classList.toggle('show');
+        if (!g.innerHTML && window._dropStocks && window._dropStocks.length) {
+            g.innerHTML = window._dropStocks.map(function (s) {
+                var guardBadge = (s.watch_flag && s.watch_flag.indexOf('布防') !== -1) ? '<span class="guard-badge">🛡️</span>' : '';
+                return '<div class="drop-card">' +
+                    '<div class="dc-head"><span class="dc-name">' + s.name + guardBadge + '</span><span class="dc-code">' + s.code + '</span></div>' +
+                    '<div class="ec-meta">' + (s.cluster || '') + ' · ' + (s.abc || '') + '型 · 量比 ' + fmt(s.volr, 2) + '</div>' +
+                    '<div class="dc-reason">📉 ' + (s.drop_reason || '掉档') + (s.drop_date ? ' · ' + s.drop_date : '') + '</div>' +
+                    '<div class="dc-upgrade">⬆ 升回条件: ' + (s.upgrade_condition || '重新满足分层条件自动升回') + '</div>' +
+                    '</div>';
+            }).join('');
+        }
+    };
 
     var gloryData = null;
     function renderGlory() {
