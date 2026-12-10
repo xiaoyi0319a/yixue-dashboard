@@ -417,9 +417,9 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
                 if(ev.has_material_event === false) return '<div class="ec-meta" style="color:var(--text-dim);font-size:11px">📋 无</div>';
                 return '';
             })();
-            var qdShort = String(s.qd_state||'').replace('试盘','').replace('60日','/60日');
+            var qdShort = String(s.qd_state||'').replace('试盘','').replace('·60日','/60日');
             var tgtShort = String(s.target||'').replace(/目标价/,'').replace(/\(.*?\)/g,'').replace(/元/g,'');
-            var trigShort = String(s.trigger||'').replace(/升档:/g,'升 ').replace(/降档:/g,' / 降 ').replace(/元/g,'');
+            var trigShort = String(s.trigger||'').replace(/升档:/g,'升 ').replace(/ \/ 降档:/g,' / 降 ').replace(/元/g,'');
             return '<div class="elite-card">' +
                 '<div class="ec-head"><span class="ec-name">' + fireBadge + s.name + newBadge + guardBadge + zyBadge + '</span><span class="ec-code">' + s.code + '</span></div>' +
                 '<div class="ec-theme">' + s.cluster + ' · ' + s.abc + '型</div>' +
