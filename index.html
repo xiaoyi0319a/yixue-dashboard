@@ -251,7 +251,14 @@ body.daily4 {
         <g id="trigrams" fill="#e8c46a"></g>
         </svg>
         <h1>羿学天天看</h1>
-        <div class="date">2026年12月10日 周四</div>
+        <div class="date" id="dashDate"></div>
+<script>
+(function(){
+  var d=new Date(),wk=['周日','周一','周二','周三','周四','周五','周六'][d.getDay()];
+  var el=document.getElementById('dashDate');
+  if(el)el.textContent=d.getFullYear()+'年'+(d.getMonth()+1)+'月'+d.getDate()+'日 '+wk;
+})();
+</script>
         <div class="ganzhi">丙午年 庚子月 戊午日 | 大雪 阴遁7局 值符天芮·死门</div>
     </div>
 
