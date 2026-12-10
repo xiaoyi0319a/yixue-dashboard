@@ -411,6 +411,19 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
                 '<div class="ec-meta" style="color:var(--text-dim)">量度目标: ' + (s.target || '待量度') + '</div>' +
                 '<div class="ec-meta" style="color:var(--text-dim)">短板: ' + (s.shortboard || '—') + '</div>' +
                 '<div class="ec-meta" style="color:var(--text-dim)">触发器: ' + (s.trigger || '—') + '</div>' +
+                // ⭐12-10事件可见(V4.11): 强事件红/中催化黄/无事件灰/负面标注——老师要看板可见+人工提醒回路
+                (function(){ var ev=s.events||{}; var its=ev.items||[];
+                    var st=null; for(var i=0;i<its.length;i++){ if(its[i].strength==='强'){st=its[i];break;} }
+                    if(!st) for(var j=0;j<its.length;j++){ if(its[j].strength==='中'){st=its[j];break;} }
+                    if(st && /负面|终止|刑拘|立案|处罚|问询/.test(st.title||'')) {
+                        return '<div class="ec-meta">📋 <span style="color:#ff6b6b;font-weight:700">⚠️事件: ' + st.type + '(负面)</span></div>';
+                    }
+                    if(st) {
+                        return '<div class="ec-meta">📋 <span style="color:' + (st.strength==='强' ? '#ff9f43' : '#d29922') + '">事件: ' + st.type + (st.strength==='强' ? '🔥' : '') + '</span>' + (st.title ? ' <span style="color:var(--text-dim);font-size:10px">' + String(st.title).slice(0,18) + '</span>' : '') + '</div>';
+                    }
+                    if(ev.has_material_event === false) return '<div class="ec-meta" style="color:var(--text-dim);font-size:11px">📋 无实质事件</div>';
+                    return '';
+                })() +
                 '</div>';
         }
 
