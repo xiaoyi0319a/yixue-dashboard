@@ -869,6 +869,18 @@
    "last_zone": "底部区",
    "last_gene": "无模式可归",
    "last_grade": "偏弱"
+  },
+  {
+   "code": "601888",
+   "name": "中国中免",
+   "last_date": "20261211",
+   "count": 1,
+   "dates": [
+    "20261211"
+   ],
+   "last_zone": "横盘整理(z=1)",
+   "last_gene": "无干净归属(亲缘模式7)",
+   "last_grade": "偏多(g=0)"
   }
  ]
 }
