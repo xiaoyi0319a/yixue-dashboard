@@ -449,22 +449,23 @@ function renderReport(){
 
   const g=(D.matrix_L1||{}).gene||{};
   const p=(D.matrix_L1||{}).prototype||{};
-  const pq=r.plain_qa||{};
-  const vs=r.valuation_split||[];
-  const sc=r.scenarios||[];
-  const wr=r.weight_ranking||[];
-  const cats=r.catalysts||[];
-  const fal=r.falsify||{};
-  const vn=r.valid_nodes||[];
+  const pq=(r.plain_qa&&typeof r.plain_qa==='object')?r.plain_qa:{};
+  // ⭐12-11旧schema兼容（12-09前诊断）：全量字段可能为字符串而非数组——归一化为单行展示，禁止.map崩溃（301381点不开实锤：scenarios为字符串→sc.map崩→整条渲染链断）
+  const vs=Array.isArray(r.valuation_split)?r.valuation_split:(r.valuation_split?[{part:'估值拆解(旧档)',value:'—',basis:String(r.valuation_split)}]:[]);
+  const sc=Array.isArray(r.scenarios)?r.scenarios:(r.scenarios?[{name:'情景(旧档)',prob:'',range:'',trigger:String(r.scenarios)}]:[]);
+  const wr=Array.isArray(r.weight_ranking)?r.weight_ranking:(r.weight_ranking?[{change:String(r.weight_ranking),level:'旧档',contribution:''}]:[]);
+  const cats=Array.isArray(r.catalysts)?r.catalysts:[];
+  const fal=(r.falsify&&typeof r.falsify==='object')?r.falsify:{};
+  const vn=Array.isArray(r.valid_nodes)?r.valid_nodes:(r.valid_nodes?[{time:'节点(旧档)',event:String(r.valid_nodes),verify:'',miss_action:''}]:[]);
 
   const qaItem=(q,a,icon)=>a?`<div style="padding:10px 0;border-bottom:1px solid #21262d"><div style="color:#58a6ff;font-weight:700;font-size:13px;margin-bottom:4px">${icon} ${q}</div><div style="color:#c9d1d9;line-height:1.7">${a}</div></div>`:'';
   const vsRows=vs.map(v=>`<tr${v.highlight?' style="background:#d2992215"':''}><td style="padding:6px 10px 6px 0;color:#c9d1d9;white-space:nowrap">${v.part}${v.highlight?' ⭐':''}</td><td style="padding:6px 10px;color:#58a6ff;font-weight:600;white-space:nowrap">${v.value}</td><td style="padding:6px 0;color:#8b949e">${v.basis}</td></tr>`).join('');
   const scRows=sc.map(s=>`<div style="display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid #21262d"><div style="min-width:60px;font-weight:700;color:${s.most_likely?'#58a6ff':'#8b949e'}">${s.name}${s.most_likely?' ◄':''}</div><div style="min-width:50px;color:#8b949e">${s.prob}</div><div style="min-width:110px;color:#c9d1d9;font-weight:600">${s.range}</div><div style="color:#8b949e;font-size:11px;flex:1">${s.trigger}</div></div>`).join('');
   const wrRows=wr.map(w=>`<div style="display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:1px solid #21262d;font-size:12px"><span style="min-width:140px;color:#c9d1d9">${w.change}</span><span style="min-width:36px;text-align:center;padding:1px 6px;border-radius:3px;font-size:10px;font-weight:700;background:${w.level==='底'?'#3fb95022':w.level==='顶'?'#bc8cff22':w.level==='噪'?'#d2992222':'#8b949e22'};color:${w.level==='底'?'#3fb950':w.level==='顶'?'#bc8cff':w.level==='噪'?'#d29922':'#8b949e'}">${w.level}</span><span style="color:#8b949e">${w.contribution}</span></div>`).join('');
   const catStatus=(s)=>{const st=(s||'');if(st.includes('✅')||st.includes('兑现'))return '#3fb950';if(st.includes('❌')||st.includes('证伪'))return '#f85149';return '#d29922'};
-  const catRows=cats.map(c=>`<div style="display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid #21262d"><div style="flex:1"><div style="color:#c9d1d9">${c.text}</div>${c.note?`<div style="color:#8b949e;font-size:11px;margin-top:2px">${c.note}</div>`:''}</div><span style="white-space:nowrap;font-size:11px;font-weight:700;color:${catStatus(c.status)}">${c.status}</span></div>`).join('');
+  const catRows=cats.map(c=>`<div style="display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid #21262d"><div style="flex:1"><div style="color:#c9d1d9">${c.text||c.item||''}</div>${c.note?`<div style="color:#8b949e;font-size:11px;margin-top:2px">${c.note}</div>`:''}</div><span style="white-space:nowrap;font-size:11px;font-weight:700;color:${catStatus(c.status)}">${c.status||''}</span></div>`).join('');
   const vnRows=vn.map(v=>`<tr><td style="padding:6px 10px 6px 0;color:#58a6ff;white-space:nowrap;font-weight:600">${v.time}</td><td style="padding:6px 10px;color:#c9d1d9;white-space:nowrap">${v.event}</td><td style="padding:6px 10px;color:#8b949e">${v.verify}</td><td style="padding:6px 0;color:#d29922;font-size:11px">${v.miss_action}</td></tr>`).join('');
-  const evs=r.event_analysis||[];
+  const evs=Array.isArray(r.event_analysis)?r.event_analysis:[];
   const evRows=evs.map(e=>`<div style="padding:10px 0;border-bottom:1px solid #21262d"><div style="color:#c9d1d9;font-weight:700">${e.event}</div><div style="margin-top:6px;font-size:12px;color:#8b949e;line-height:1.8"><span style="color:#58a6ff">是什么：</span>${e.what}<br><span style="color:#d29922">基本面账本：</span>${e.impact}<br><span style="color:#3fb950">交易含义：</span>${e.trade_logic}</div></div>`).join('');
 
   body.innerHTML=`
@@ -484,7 +485,7 @@ function renderReport(){
     ${wrRows?`<div class="card" style="margin-bottom:12px"><div class="card-title">🎯 变化权重（底=基石/顶=想象/噪=水分/雾=易散）</div>${wrRows}</div>`:''}
     ${evRows?`<div class="card" style="margin-bottom:12px"><div class="card-title">🔍 事件深挖（是什么→账本影响→交易含义）</div>${evRows}</div>`:''}
     ${catRows?`<div class="card" style="margin-bottom:12px"><div class="card-title">🚀 催化剂追踪</div>${catRows}</div>`:''}
-    ${fal.condition?`<div class="card" style="margin-bottom:12px"><div class="card-title">🛑 证伪信号</div><div style="padding:6px 0"><span style="color:#c9d1d9">${fal.condition}</span> <span style="color:${fal.status&&fal.status.includes('未触发')?'#3fb950':'#f85149'};font-size:11px;font-weight:700">${fal.status}</span></div></div>`:''}
+    ${(fal.condition||fal.signal)?`<div class="card" style="margin-bottom:12px"><div class="card-title">🛑 证伪信号</div><div style="padding:6px 0"><span style="color:#c9d1d9">${fal.condition||fal.signal}</span> <span style="color:${fal.status&&fal.status.includes('未触发')?'#3fb950':'#f85149'};font-size:11px;font-weight:700">${fal.status||''}</span></div></div>`:''}
     ${vnRows?`<div class="card" style="margin-bottom:12px"><div class="card-title">📅 验证节点</div><table><tr><th>时间</th><th>事件</th><th>验证什么</th><th>miss怎么办</th></tr>${vnRows}</table></div>`:''}
     <div class="card" style="margin-bottom:12px">
       <div class="card-title">🔗 与其他维度交叉</div>
