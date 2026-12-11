@@ -162,7 +162,7 @@ td{color:#c9d1d9}
     <input id="searchBox" placeholder="输入代码/名称定位…" oninput="onSearchInput()" onkeydown="if(event.key==='Enter')jumpSearch()" style="background:#0d1117;border:1px solid #30363d;border-radius:6px;color:#f0f6fc;font-size:13px;padding:5px 10px;width:150px;font-family:inherit">
     <button onclick="toggleList()" style="background:#21262d;border:1px solid #30363d;border-radius:6px;color:#c9d1d9;font-size:12px;padding:5px 12px;cursor:pointer;font-family:inherit">▼ 档案 <span id="stockCount">0</span></button>
     <span id="curStock" style="color:#58a6ff;font-weight:600"></span>
-    <span style="color:#8b949e;font-size:11px">📱 新诊断：kimi-claw对话发送「诊断 300142」</span>
+    <span style="color:#8b949e;font-size:11px">📱 新诊断：kimi-claw对话发送「诊断 股票代码」</span>
     <div id="searchDrop" style="display:none;position:absolute;top:34px;left:60px;background:#161b22;border:1px solid #30363d;border-radius:6px;z-index:99;min-width:240px;max-height:300px;overflow-y:auto"></div>
     <div id="stockListPanel" style="display:none;position:absolute;top:34px;left:210px;background:#161b22;border:1px solid #30363d;border-radius:6px;z-index:99;min-width:320px;max-height:400px;overflow-y:auto"></div>
   </div>
@@ -400,7 +400,7 @@ let IDX={stocks:[]},CUR={code:null};
 function showView(v){document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('active',t.dataset.view===v));document.querySelectorAll('.view').forEach(x=>x.classList.toggle('active',x.id==='view-'+v))}
 
 function renderAll(){
-  document.getElementById('h-stock').textContent=D.stock||'300142';
+  document.getElementById('h-stock').textContent=(typeof D.stock==='object'&&D.stock)?(D.stock.code+' '+D.stock.name):(D.stock||'--');
   document.getElementById('h-date').textContent=D.date||'--';
   document.getElementById('h-ver').textContent=D.version||'';
   renderMatrix();renderLayers();renderGene();renderState();renderDaily();renderCompare();renderTimeline();renderReport();renderTargetPrice();renderVerdict();
