@@ -19,15 +19,7 @@
    },
    "fire_fail": null,
    "exit_state": "graduated_double"
-  },
-  {
-   "code": "002956",
-   "name": "西麦食品",
-   "gain_from_bottom": 47.61,
-   "tier_at_exit": "near_fire",
-   "cluster": "消费/食品/零售",
-   "base_price": 15.06,
-   "grad_date": "2026-12-11"
   }
- ]
+ ],
+ "note": "2026-12-11口径重判:毕业线改从选入日算(老师拍板),002956西麦食品撤销(选入后仅+8.28%,距底+47.6%中87%为选入前涨幅)"
 }
