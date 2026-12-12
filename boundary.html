@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>边界扫描 · 每周一期</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0d1117;color:#c9d1d9;padding:16px;max-width:880px;margin:0 auto}
+h1{font-size:20px;color:#f0f6fc;margin-bottom:2px}
+.sub{font-size:12px;color:#8b949e;margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin-bottom:14px}
+.stat{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:10px;text-align:center}
+.stat .n{font-size:20px;font-weight:800;color:#f0f6fc}
+.stat .l{font-size:11px;color:#8b949e;margin-top:2px}
+.filters{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+.fbtn{background:#161b22;border:1px solid #30363d;color:#c9d1d9;border-radius:16px;padding:5px 14px;font-size:12px;cursor:pointer}
+.fbtn.on{background:#d29922;border-color:#d29922;color:#0d1117;font-weight:700}
+.issue{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:14px 16px;margin-bottom:16px}
+.ihead{display:flex;align-items:baseline;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.ihead .w{font-size:15px;font-weight:800;color:#f0f6fc}
+.ihead .d{font-size:11px;color:#8b949e}
+.ihead .note{font-size:11px;color:#8b949e;margin-left:auto;text-align:right;max-width:45%}
+.item{border-top:1px solid #21262d;padding:10px 0}
+.item:first-of-type{border-top:none}
+.ititle{font-size:14px;font-weight:700;color:#f0f6fc;margin-bottom:6px;line-height:1.5}
+.tag{display:inline-block;font-size:10px;border-radius:4px;padding:1px 7px;margin-right:6px;vertical-align:1px;font-weight:600}
+.t-qm{background:rgba(63,185,80,.15);color:#3fb950;border:1px solid rgba(63,185,80,.35)}
+.t-mg{background:rgba(88,166,255,.15);color:#58a6ff;border:1px solid rgba(88,166,255,.35)}
+.t-wait{background:rgba(139,148,158,.15);color:#8b949e;border:1px solid #30363d}
+.row{display:flex;font-size:12px;line-height:1.8;margin-bottom:2px}
+.row .k{flex:0 0 62px;color:#8b949e}
+.row .v{flex:1;color:#c9d1d9}
+.q{margin-top:10px;background:rgba(210,153,34,.07);border:1px solid rgba(210,153,34,.25);border-radius:8px;padding:10px 12px;font-size:12px;line-height:1.9}
+.q b{color:#d29922}
+.q .qv{color:#c9d1d9}
+.empty{text-align:center;color:#8b949e;padding:60px 0;font-size:13px}
+.err{color:#f85149;font-size:12px;padding:20px;text-align:center}
+.foot{font-size:11px;color:#484f58;text-align:center;margin-top:8px}
+@media(max-width:600px){.ihead .note{max-width:100%;margin-left:0}}
+</style>
+</head>
+<body>
+<h1>边界扫描</h1>
+<div class="sub" id="motto">每周一期 · 只服务奇门大盘与满弓 · 能不能变成钱是唯一标准</div>
+
+<div class="stats">
+  <div class="stat"><div class="n" id="sN">–</div><div class="l">已刊期数</div></div>
+  <div class="stat"><div class="n" id="sI">–</div><div class="l">累计条目</div></div>
+  <div class="stat"><div class="n" id="sC">–</div><div class="l">候选在池</div></div>
+  <div class="stat"><div class="n" id="sD">–</div><div class="l">已入试用轨</div></div>
+</div>
+
+<div class="filters" id="filters">
+  <button class="fbtn on" data-f="all">全部</button>
+  <button class="fbtn" data-f="奇门大盘">奇门大盘</button>
+  <button class="fbtn" data-f="满弓">满弓</button>
+</div>
+
+<div id="list"><div class="empty">加载中…</div></div>
+<div class="foot">连载档案：时间长了，这就是知识资产</div>
+
+<script>
+const _dayKey=new Date().toISOString().slice(0,10);
+let DATA=null, FILTER='all';
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const dirTag=d=>d==='满弓'?'<span class="tag t-mg">满弓</span>':'<span class="tag t-qm">奇门大盘</span>';
+const stTag=s=>`<span class="tag t-wait">${esc(s||'候选')}</span>`;
+
+function render(){
+  const el=document.getElementById('list');
+  if(!DATA||!DATA.issues||!DATA.issues.length){el.innerHTML='<div class="empty">还没有期刊</div>';return}
+  const issues=[...DATA.issues].reverse().filter(iss=>
+    FILTER==='all'||!iss.items||(iss.items.some?iss.items.some(it=>it.direction===FILTER):false));
+  if(!issues.length){el.innerHTML='<div class="empty">该方向暂无期刊</div>';return}
+  el.innerHTML=issues.map(iss=>{
+    const items=(iss.items||[]).filter(it=>FILTER==='all'||it.direction===FILTER);
+    return `<div class="issue">
+      <div class="ihead"><span class="w">${esc(iss.issue)}</span><span class="d">${esc(iss.date)} · ${esc(iss.week||'')}</span>${iss.note?`<div class="note">${esc(iss.note)}</div>`:''}</div>
+      ${items.map(it=>`<div class="item">
+        <div class="ititle">${dirTag(it.direction)}${stTag(it.status)}${esc(it.title)}</div>
+        <div class="row"><div class="k">说了啥</div><div class="v">${esc(it.what)}</div></div>
+        <div class="row"><div class="k">哪来的</div><div class="v">${esc(it.source)}</div></div>
+        <div class="row"><div class="k">接到咱哪</div><div class="v">${esc(it.where)}</div></div>
+        <div class="row"><div class="k">值不值</div><div class="v">${esc(it.worth)}</div></div>
+      </div>`).join('')}
+      ${iss.boundary_question?`<div class="q"><b>边界之问</b>　<span class="qv">${esc(iss.boundary_question)}</span></div>`:''}
+    </div>`;
+  }).join('');
+}
+
+function stats(){
+  const iss=DATA.issues||[];
+  const all=iss.flatMap(i=>i.items||[]);
+  document.getElementById('sN').textContent=iss.length;
+  document.getElementById('sI').textContent=all.length;
+  document.getElementById('sC').textContent=all.filter(i=>i.status==='候选').length;
+  document.getElementById('sD').textContent=all.filter(i=>i.status&&i.status!=='候选').length;
+  if(DATA.motto)document.getElementById('motto').textContent=DATA.motto;
+}
+
+fetch('data/boundary_archive.json?t='+_dayKey).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
+  DATA=j;stats();render();
+}).catch(()=>{document.getElementById('list').innerHTML='<div class="err">连载档案加载失败（boundary_archive.json）</div>'});
+
+document.getElementById('filters').addEventListener('click',e=>{
+  const b=e.target.closest('.fbtn');if(!b)return;
+  document.querySelectorAll('.fbtn').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on');FILTER=b.dataset.f;render();
+});
+</script>
+</body>
+</html>
