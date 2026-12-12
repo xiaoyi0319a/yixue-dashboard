@@ -82,6 +82,7 @@ function render(){
         <div class="row"><div class="k">说了啥</div><div class="v">${esc(it.what)}</div></div>
         <div class="row"><div class="k">哪来的</div><div class="v">${esc(it.source)}</div></div>
         <div class="row"><div class="k">接到咱哪</div><div class="v">${esc(it.where)}</div></div>
+        ${it.feed?`<div class="row"><div class="k">反哺路径</div><div class="v">${esc(it.feed)}</div></div>`:''}
         <div class="row"><div class="k">值不值</div><div class="v">${esc(it.worth)}</div></div>
       </div>`).join('')}
       ${iss.boundary_question?`<div class="q"><b>边界之问</b>　<span class="qv">${esc(iss.boundary_question)}</span></div>`:''}
