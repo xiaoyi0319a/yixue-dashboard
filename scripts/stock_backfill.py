@@ -99,6 +99,11 @@ def scan():
                     continue
                 from datetime import date, timedelta
                 t1 = date(int(hd[:4]), int(hd[4:6]), int(hd[6:8])) + timedelta(days=1)
+                # 准则84(12-12立): need_date必须跳到下一交易日，禁止自然日T+1——
+                # 周五诊断need_date=周六，周末cron撞幽灵行(涨跌幅空+收盘=昨收)，
+                # 照字面写hit=--会把预测行永久关闭(write幂等跳过)并污染命中率统计。
+                while t1.weekday() >= 5:
+                    t1 += timedelta(days=1)
                 out.append({'code': code, 'name': s.get('name', ''),
                             'hist_date': h.get('date'), 'pred': pred,
                             'need_date': t1.strftime('%Y%m%d')})
