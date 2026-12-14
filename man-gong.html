@@ -179,6 +179,13 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
     display: flex; align-items: center; gap: 10px; }
 .dt-head .n { display: inline-block; min-width: 22px; padding: 0 9px; border-radius: 999px;
     font-family: "SF Mono",Consolas,monospace; font-size: .82em; font-weight: 700; }
+.view-toggle { margin-left: 12px; }
+.vt-btn { background: transparent; border: 1px solid rgba(255,255,255,.25); color: var(--text-dim); font-size: 11px; padding: 2px 10px; border-radius: 10px; cursor: pointer; margin-left: 6px; }
+.vt-btn.on { color: var(--gold-bright); border-color: var(--gold-bright); }
+.clu-group { margin-bottom: 16px; }
+.clu-ghead { font-size: 13px; font-weight: 700; color: var(--text); padding: 8px 4px 6px; border-bottom: 1px solid rgba(255,255,255,.1); margin-bottom: 10px; }
+.clu-ghead .cnt { font-weight: 400; font-size: 11px; color: var(--text-dim); margin-left: 8px; }
+
 .tier-first .dt-head { color: var(--gold-bright); text-shadow: 0 0 14px rgba(232,196,106,.5); }
 .tier-first .dt-head .n { background: rgba(232,196,106,.2); color: var(--gold-bright); border: 1px solid rgba(232,196,106,.55); }
 .tier-watch .dt-head { color: var(--cyan); text-shadow: 0 0 14px rgba(86,216,228,.4); }
@@ -439,11 +446,41 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
                 '</div>';
         }
 
+        /* ---- 第一梯队按集群分组视图（12-14老师拍板"根据集群分个类"） ---- */
+        function mgSetFirstView(v) { localStorage.setItem('mg-first-view', v); location.reload(); }
+        function mgGroupByCluster(cards, clusters) {
+            var byClu = {};
+            cards.forEach(function (c) { (byClu[c.cluster] = byClu[c.cluster] || []).push(c); });
+            var meta = {};
+            (clusters || []).forEach(function (c) { meta[c.name] = c; });
+            var names = Object.keys(byClu);
+            names.sort(function (a, b) {
+                var da = meta[a] && meta[a].D ? 1 : 0, db = meta[b] && meta[b].D ? 1 : 0;
+                if (da !== db) return db - da;               // 🔥共振集群置顶
+                return byClu[b].length - byClu[a].length;    // 同热度按只数降序
+            });
+            var out = '';
+            names.forEach(function (n) {
+                var m = meta[n] || {};
+                out += '<div class="clu-group"><div class="clu-ghead">' + (m.D ? '🔥' + (m.fire_n || '') : '⚪') + ' ' + n +
+                    '<span class="cnt">' + byClu[n].length + '只 · 池' + (m.n || '-') + '/选' + (m.sel || '-') + '</span></div>' +
+                    '<div class="elite-grid">' + byClu[n].map(v2Card).join('') + '</div></div>';
+            });
+            return out;
+        }
+
         /* ---- V2.0 第一梯队 + 近火观察 ---- */
         var tiers = d.tiers || {};
         if (tiers.first && tiers.first.length) {
-            html += '<div class="kicker">🥇 第一梯队<span class="cnt">试盘档 · ' + tiers.first.length + '只 · 按启动概率排序（时间+动作信号密度）</span></div>';
-            html += '<div class="elite-grid">' + tiers.first.map(v2Card).join('') + '</div>';
+            var _fv = localStorage.getItem('mg-first-view') || 'group'; // 12-14默认按集群分组(老师"根据集群分个类")
+            html += '<div class="kicker">🥇 第一梯队<span class="cnt">试盘档 · ' + tiers.first.length + '只</span>' +
+                '<span class="view-toggle"><button class="vt-btn' + (_fv === 'prob' ? ' on' : '') + '" onclick="mgSetFirstView(\'prob\')">按启动概率</button>' +
+                '<button class="vt-btn' + (_fv === 'group' ? ' on' : '') + '" onclick="mgSetFirstView(\'group\')">按集群分组</button></span></div>';
+            if (_fv === 'group') {
+                html += mgGroupByCluster(tiers.first, d.clusters || []);
+            } else {
+                html += '<div class="elite-grid">' + tiers.first.map(v2Card).join('') + '</div>';
+            }
         }
         if (tiers.near_fire && tiers.near_fire.length) {
             html += '<div class="kicker">⚡ 近火观察档<span class="cnt">万事俱备火柴在手边 · ' + tiers.near_fire.length + '只 · 按量比降序，>0.8最先点火</span></div>';
