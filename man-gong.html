@@ -8,6 +8,30 @@
 <meta name="theme-color" content="#0d1117">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon.svg">
+<script>
+/* 满弓看板全局函数区(12-14: 视图切换/集群分组必须挂window——render是IIFE局部作用域,onclick够不着) */
+function mgSetFirstView(v) { try { localStorage.setItem('mg-first-view', v); } catch (e) {} location.reload(); }
+function mgGroupByCluster(cards, clusters, cardFn) {
+    var byClu = {};
+    (cards || []).forEach(function (c) { (byClu[c.cluster] = byClu[c.cluster] || []).push(c); });
+    var meta = {};
+    (clusters || []).forEach(function (c) { meta[c.name] = c; });
+    var names = Object.keys(byClu);
+    names.sort(function (a, b) {
+        var da = meta[a] && meta[a].D ? 1 : 0, db = meta[b] && meta[b].D ? 1 : 0;
+        if (da !== db) return db - da;               /* 🔥共振集群置顶 */
+        return byClu[b].length - byClu[a].length;    /* 同热度按只数降序 */
+    });
+    var out = '';
+    names.forEach(function (n) {
+        var m = meta[n] || {};
+        out += '<div class="clu-group"><div class="clu-ghead">' + (m.D ? '🔥' + (m.fire_n || '') : '⚪') + ' ' + n +
+            '<span class="cnt">' + byClu[n].length + '只 · 池' + (m.n || '-') + '/选' + (m.sel || '-') + '</span></div>' +
+            '<div class="elite-grid">' + byClu[n].map(cardFn).join('') + '</div></div>';
+    });
+    return out;
+}
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
@@ -453,28 +477,8 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
                 '</div>';
         }
 
-        /* ---- 第一梯队按集群分组视图（12-14老师拍板"根据集群分个类"） ---- */
-        function mgSetFirstView(v) { localStorage.setItem('mg-first-view', v); location.reload(); }
-        function mgGroupByCluster(cards, clusters) {
-            var byClu = {};
-            cards.forEach(function (c) { (byClu[c.cluster] = byClu[c.cluster] || []).push(c); });
-            var meta = {};
-            (clusters || []).forEach(function (c) { meta[c.name] = c; });
-            var names = Object.keys(byClu);
-            names.sort(function (a, b) {
-                var da = meta[a] && meta[a].D ? 1 : 0, db = meta[b] && meta[b].D ? 1 : 0;
-                if (da !== db) return db - da;               // 🔥共振集群置顶
-                return byClu[b].length - byClu[a].length;    // 同热度按只数降序
-            });
-            var out = '';
-            names.forEach(function (n) {
-                var m = meta[n] || {};
-                out += '<div class="clu-group"><div class="clu-ghead">' + (m.D ? '🔥' + (m.fire_n || '') : '⚪') + ' ' + n +
-                    '<span class="cnt">' + byClu[n].length + '只 · 池' + (m.n || '-') + '/选' + (m.sel || '-') + '</span></div>' +
-                    '<div class="elite-grid">' + byClu[n].map(v2Card).join('') + '</div></div>';
-            });
-            return out;
-        }
+        /* ---- 第一梯队按集群分组视图(12-14) ---- */
+        /* 注: mgSetFirstView/mgGroupByCluster 为全局函数,定义在head的独立script块(原误放render内部致按钮点不动) */
 
         /* ---- V2.0 第一梯队 + 近火观察 ---- */
         var tiers = d.tiers || {};
@@ -484,7 +488,7 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
                 '<span class="view-toggle"><button class="vt-btn' + (_fv === 'prob' ? ' on' : '') + '" onclick="mgSetFirstView(\'prob\')">按启动概率</button>' +
                 '<button class="vt-btn' + (_fv === 'group' ? ' on' : '') + '" onclick="mgSetFirstView(\'group\')">按集群分组</button></span></div>';
             if (_fv === 'group') {
-                html += mgGroupByCluster(tiers.first, d.clusters || []);
+                html += mgGroupByCluster(tiers.first, d.clusters || [], v2Card);
             } else {
                 html += '<div class="elite-grid">' + tiers.first.map(v2Card).join('') + '</div>';
             }
