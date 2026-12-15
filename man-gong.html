@@ -459,18 +459,27 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
                 if (!firstByCluster[c]) { firstByCluster[c] = []; clusterOrder.push(c); }
                 firstByCluster[c].push(s);
             });
-            // 按cluster强弱分排序（天梯数据驱动）
+            // 按cluster强弱分排序（天梯数据驱动），无票的板块排最后
             var csMap = d.cluster_strength || {};
+            var ladderBoards = (d.ladder || []).map(function(x) { return x.board; });
             clusterOrder.sort(function(a, b) {
                 var sa = csMap[a] !== undefined ? csMap[a] : -999;
                 var sb = csMap[b] !== undefined ? csMap[b] : -999;
                 if (sb !== sa) return sb - sa;
                 return firstByCluster[b].length - firstByCluster[a].length;
             });
+            // ⭐12-15：天梯Top8热点但池内无票的板块→显示空组头提示
+            var firstHas = {};
+            clusterOrder.forEach(function(c) { firstHas[c] = true; });
+            var missingHot = ladderBoards.slice(0, 8).filter(function(b) { return !firstHas[b]; });
             clusterOrder.forEach(function(c) {
                 var stocks = firstByCluster[c];
-                html += '<div style="margin:10px 0 6px;padding:4px 10px;background:rgba(232,196,106,0.08);border-left:3px solid var(--gold);border-radius:0 6px 6px 0;font-size:0.85em;color:var(--gold);font-family:var(--serif);letter-spacing:0.1em">' + c + ' · ' + stocks.length + '只</div>';
+                html += '<div style="margin:10px 0 6px;padding:4px 10px;background:rgba(232,196,106,0.08);border-left:3px solid var(--gold);border-radius:0 6px 6px 0;font-size:0.85em;color:var(--gold);font-family:var(--serif);letter-spacing:0.1em">' + c + ' · ' + stocks.length + '只 · 天梯' + (csMap[c] !== undefined ? csMap[c] : '—') + '分</div>';
                 html += '<div class="elite-grid">' + stocks.map(v2Card).join('') + '</div>';
+            });
+            // 天梯热点但池内无票→空组头提示
+            missingHot.forEach(function(b) {
+                html += '<div style="margin:10px 0 6px;padding:4px 10px;background:rgba(255,107,107,0.06);border-left:3px solid #ff6b6b;border-radius:0 6px 6px 0;font-size:0.85em;color:#ff6b6b;font-family:var(--serif);letter-spacing:0.1em">⚠️ ' + b + ' · 池内无票 · 天梯' + (csMap[b] !== undefined ? csMap[b] : '—') + '分</div>';
             });
         }
         /* ---- V2.0 近火观察档：按板块分组显示 ---- */
