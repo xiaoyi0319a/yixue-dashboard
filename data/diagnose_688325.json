@@ -165,7 +165,7 @@
   "view_gene": {
     "total_lit": 4,
     "total_partial": 0,
-    "total_vars": 15,
+    "total_vars": 10,
     "top_pattern": "无核心模式匹配",
     "note": "模式5=2/5·模式9=2/5——都不够线",
     "patterns": [
