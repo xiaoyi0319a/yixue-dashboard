@@ -369,11 +369,10 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
                 var delta = item.today_count - item.yesterday_count;
                 var arrow = delta > 0 ? '<span style="color:#7bed9f">↑' + delta + '</span>' : (delta < 0 ? '<span style="color:#ff6b6b">↓' + Math.abs(delta) + '</span>' : '<span style="color:var(--text-dim)">→</span>');
                 var streakBadge = item.week_max_streak >= 5 ? '<span style="color:#ff6b6b">' + item.week_max_streak + '板</span>' : (item.week_max_streak >= 3 ? '<span style="color:#e8c46a">' + item.week_max_streak + '板</span>' : item.week_max_streak + '板');
-                var hotBadge = item.today_count >= 5 ? '🔥' : '';
                 var trendSpark = item.trend.join('·');
                 var scoreColor = idx < 3 ? 'color:#e8c46a;font-weight:700' : (idx < 6 ? 'color:var(--text)' : 'color:var(--text-dim)');
                 return '<span class="chip" title="周趋势: ' + trendSpark + ' · 强弱分=' + item.strength_score + '">' +
-                    '<span class="cname">' + hotBadge + item.board + '</span>' +
+                    '<span class="cname">' + item.board + '</span>' +
                     '<span class="cnum">' + item.today_count + '只·' + streakBadge + ' ' + arrow + ' <span style="' + scoreColor + ';font-size:0.85em">' + item.strength_score + '</span></span>' +
                     '</span>';
             }).join('');
