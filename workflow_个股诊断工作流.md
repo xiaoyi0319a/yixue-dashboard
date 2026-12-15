@@ -100,9 +100,10 @@ Step 4.5c: ⭐P0硬触发——报告过期兜底（patch1显性化）：检索�
 1. **轻量模块D（诊断当次必做·main session完成）**：4.5c触发时，先产出report最小可用集——plain_qa四问（what/expensive/story/worst）+standing标注"待V4.7补跑"——诊断卡片不空着等子代理
 2. **valuation_split/scenarios/weight_ranking/catalysts/falsify/valid_nodes六字段**：轻量版一律null（无源写null不编造），V4.7跑完后由子代理回填真值
 3. **V4.7子代理触发（诊断当次必做）**：sessions_spawn起一个子代理跑个股分析工作流V4.7，跑完后自动回填report五要素+更新report_update+push看板——主会话不等子代理完成，诊断结论先出
-4. **report_update规范**：轻量版={type:'none', trigger:'V4.7子代理异步补跑中'}；子代理回填后={type:'regenerate', trigger:'4.5c V4.7子代理补跑', prev_date:null, changed_fields:[全部五要素]}
-5. **report.date规范**：轻量版="现场版·待V4.7补跑"；回填后=实际完成日期（禁含"现场版"字样）
-6. **触发顺序铁律**：先读工作流原文→轻量模块D→触发子代理→Step 7留档上板——四步缺一不可
+4. **⭐报告归集必做（12-15补充·老师拍板）**：子代理任务里必须包含归集步骤——`python3 yixue-dashboard/scripts/report_collect.py --exec && cd yixue-dashboard && git add scripts/ _reports/ reports.json && git commit+push`——漏了这步报告库看板不显示（12-15实锤：task漏写归集步 steer补救）
+5. **report_update规范**：轻量版={type:'none', trigger:'V4.7子代理异步补跑中'}；子代理回填后={type:'regenerate', trigger:'4.5c V4.7子代理补跑', prev_date:null, changed_fields:[全部五要素]}
+6. **report.date规范**：轻量版="现场版·待V4.7补跑"；回填后=实际完成日期（禁含"现场版"字样）
+7. **触发顺序铁律**：先读工作流原文→轻量模块D→触发子代理→Step 7留档上板——四步缺一不可
 ```
 
 - **输出**: 五要素表（核心假设/预期差/催化剂+兑现状态/证伪信号+触发状态/三情景）+ 距今天数 + 假设是否仍成立的判断 + 与其他三模块的交叉引用（矛盾标⚠️）
