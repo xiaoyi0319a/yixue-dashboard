@@ -362,18 +362,19 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
         /* ---- 集群统计条：天梯数据驱动（涨停数/连板强度/增减趋势） ---- */
         var ladder = d.ladder || [];
         if (ladder.length) {
-            var ladderChips = ladder.map(function(item) {
+            var ladderChips = ladder.map(function(item, idx) {
                 var delta = item.today_count - item.yesterday_count;
                 var arrow = delta > 0 ? '<span style="color:#7bed9f">↑' + delta + '</span>' : (delta < 0 ? '<span style="color:#ff6b6b">↓' + Math.abs(delta) + '</span>' : '<span style="color:var(--text-dim)">→</span>');
                 var streakBadge = item.week_max_streak >= 5 ? '<span style="color:#ff6b6b">' + item.week_max_streak + '板</span>' : (item.week_max_streak >= 3 ? '<span style="color:#e8c46a">' + item.week_max_streak + '板</span>' : item.week_max_streak + '板');
                 var hotBadge = item.today_count >= 5 ? '🔥' : '';
                 var trendSpark = item.trend.join('·');
-                return '<span class="chip" title="周趋势: ' + trendSpark + '">' +
+                var scoreColor = idx < 3 ? 'color:#e8c46a;font-weight:700' : (idx < 6 ? 'color:var(--text)' : 'color:var(--text-dim)');
+                return '<span class="chip" title="周趋势: ' + trendSpark + ' · 强弱分=' + item.strength_score + '">' +
                     '<span class="cname">' + hotBadge + item.board + '</span>' +
-                    '<span class="cnum">' + item.today_count + '只·' + streakBadge + ' ' + arrow + '</span>' +
+                    '<span class="cnum">' + item.today_count + '只·' + streakBadge + ' ' + arrow + ' <span style="' + scoreColor + ';font-size:0.85em">' + item.strength_score + '</span></span>' +
                     '</span>';
             }).join('');
-            html += '<div class="kicker">📊 天梯集群分布<span class="cnt">' + (d.ladder_date || '') + ' · 左=今日涨停数 · 右=周最高连板 · ↑↓=vs昨日增减</span></div>' +
+            html += '<div class="kicker">📊 天梯集群分布<span class="cnt">' + (d.ladder_date || '') + ' · 按强弱分排序 · 强弱分=涨停×1.0+连板×2.0+增减×1.5</span></div>' +
                     '<div class="clusters">' + ladderChips + '</div>';
         } else {
             /*  fallback: 旧版集群统计 */
@@ -418,8 +419,14 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
                 if (!firstByCluster[c]) { firstByCluster[c] = []; clusterOrder.push(c); }
                 firstByCluster[c].push(s);
             });
-            // 按组内数量降序排列板块
-            clusterOrder.sort(function(a, b) { return firstByCluster[b].length - firstByCluster[a].length; });
+            // 按cluster强弱分排序（天梯数据驱动）
+            var csMap = d.cluster_strength || {};
+            clusterOrder.sort(function(a, b) {
+                var sa = csMap[a] !== undefined ? csMap[a] : -999;
+                var sb = csMap[b] !== undefined ? csMap[b] : -999;
+                if (sb !== sa) return sb - sa;
+                return firstByCluster[b].length - firstByCluster[a].length;
+            });
             clusterOrder.forEach(function(c) {
                 var stocks = firstByCluster[c];
                 html += '<div style="margin:10px 0 6px;padding:4px 10px;background:rgba(232,196,106,0.08);border-left:3px solid var(--gold);border-radius:0 6px 6px 0;font-size:0.85em;color:var(--gold);font-family:var(--serif);letter-spacing:0.1em">' + c + ' · ' + stocks.length + '只</div>';
@@ -436,7 +443,12 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
                 if (!nfByCluster[c]) { nfByCluster[c] = []; nfOrder.push(c); }
                 nfByCluster[c].push(s);
             });
-            nfOrder.sort(function(a, b) { return nfByCluster[b].length - nfByCluster[a].length; });
+            nfOrder.sort(function(a, b) {
+                var sa = csMap[a] !== undefined ? csMap[a] : -999;
+                var sb = csMap[b] !== undefined ? csMap[b] : -999;
+                if (sb !== sa) return sb - sa;
+                return nfByCluster[b].length - nfByCluster[a].length;
+            });
             nfOrder.forEach(function(c) {
                 var stocks = nfByCluster[c];
                 html += '<div style="margin:10px 0 6px;padding:4px 10px;background:rgba(86,216,228,0.06);border-left:3px solid var(--cyan);border-radius:0 6px 6px 0;font-size:0.85em;color:var(--cyan);font-family:var(--serif);letter-spacing:0.1em">' + c + ' · ' + stocks.length + '只</div>';

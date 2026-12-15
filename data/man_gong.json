@@ -47342,18 +47342,17 @@
   "note": "日更增量20261215(周二·branch13韭研集群框架切换重跑): 集群2619→池级1265→带筛774(存量574+新进候选200)→候选200全落蓄水池(业绩排雷124/业绩负无触发74/末日涨停2) / 存量卡按新框架重打集群标(658/661覆盖·untagged 3只出列:002077/920012/002072) / 9模式映射扩展11个新集群名 / weak全量同查移出98(first29/nf69·升回卡stale画像拦截) / 强负面闸门0 / 点火移交8→16:15确权 / drop升回100(first30+nf70·entry重置今日) / 蓄水池200 / 画像批次沿用早晨56只(新进0无需新enrich)",
   "ladder": [
     {
-      "board": "电力",
-      "today_count": 8,
+      "board": "商业航天",
+      "today_count": 4,
       "today_max_streak": 1,
-      "week_max_streak": 2,
-      "yesterday_count": 7,
+      "week_max_streak": 7,
+      "yesterday_count": 0,
       "trend": [
-        2,
-        4,
         7,
-        8
+        4
       ],
-      "active_days": 4
+      "active_days": 2,
+      "strength_score": 24.0
     },
     {
       "board": "国产算力",
@@ -47367,24 +47366,22 @@
         2,
         8
       ],
-      "active_days": 4
+      "active_days": 4,
+      "strength_score": 23.0
     },
     {
-      "board": "机器人",
-      "today_count": 7,
+      "board": "AI应用",
+      "today_count": 4,
       "today_max_streak": 1,
-      "week_max_streak": 6,
-      "yesterday_count": 11,
+      "week_max_streak": 3,
+      "yesterday_count": 0,
       "trend": [
-        7,
-        24,
-        13,
-        6,
-        6,
-        11,
-        7
+        5,
+        2,
+        4
       ],
-      "active_days": 7
+      "active_days": 3,
+      "strength_score": 16.0
     },
     {
       "board": "大消费",
@@ -47401,47 +47398,41 @@
         7,
         4
       ],
-      "active_days": 7
+      "active_days": 7,
+      "strength_score": 15.5
     },
     {
-      "board": "AI应用",
-      "today_count": 4,
-      "today_max_streak": 1,
-      "week_max_streak": 3,
-      "yesterday_count": 0,
-      "trend": [
-        5,
-        2,
-        4
-      ],
-      "active_days": 3
-    },
-    {
-      "board": "商业航天",
-      "today_count": 4,
-      "today_max_streak": 1,
-      "week_max_streak": 7,
-      "yesterday_count": 0,
-      "trend": [
-        7,
-        4
-      ],
-      "active_days": 2
-    },
-    {
-      "board": "AI硬件",
-      "today_count": 3,
+      "board": "电力",
+      "today_count": 8,
       "today_max_streak": 1,
       "week_max_streak": 2,
-      "yesterday_count": 6,
+      "yesterday_count": 7,
       "trend": [
-        4,
         2,
-        3,
-        6,
-        3
+        4,
+        7,
+        8
       ],
-      "active_days": 5
+      "active_days": 4,
+      "strength_score": 13.5
+    },
+    {
+      "board": "机器人",
+      "today_count": 7,
+      "today_max_streak": 1,
+      "week_max_streak": 6,
+      "yesterday_count": 11,
+      "trend": [
+        7,
+        24,
+        13,
+        6,
+        6,
+        11,
+        7
+      ],
+      "active_days": 7,
+      "strength_score": 13.0
     },
     {
       "board": "半导体",
@@ -47456,18 +47447,21 @@
         3,
         2
       ],
-      "active_days": 5
+      "active_days": 5,
+      "strength_score": 10.5
     },
     {
-      "board": "储能",
-      "today_count": 2,
+      "board": "化工材料",
+      "today_count": 1,
       "today_max_streak": 1,
-      "week_max_streak": 1,
+      "week_max_streak": 4,
       "yesterday_count": 0,
       "trend": [
-        2
+        7,
+        1
       ],
-      "active_days": 1
+      "active_days": 2,
+      "strength_score": 10.5
     },
     {
       "board": "其他",
@@ -47484,7 +47478,8 @@
         8,
         1
       ],
-      "active_days": 7
+      "active_days": 7,
+      "strength_score": 8.5
     },
     {
       "board": "医药医疗",
@@ -47496,19 +47491,20 @@
         7,
         1
       ],
-      "active_days": 2
+      "active_days": 2,
+      "strength_score": 8.5
     },
     {
-      "board": "化工材料",
-      "today_count": 1,
+      "board": "储能",
+      "today_count": 2,
       "today_max_streak": 1,
-      "week_max_streak": 4,
+      "week_max_streak": 1,
       "yesterday_count": 0,
       "trend": [
-        7,
-        1
+        2
       ],
-      "active_days": 2
+      "active_days": 1,
+      "strength_score": 7.0
     },
     {
       "board": "旅游",
@@ -47520,7 +47516,48 @@
         8,
         1
       ],
-      "active_days": 2
+      "active_days": 2,
+      "strength_score": 6.5
+    },
+    {
+      "board": "CPO",
+      "today_count": 1,
+      "today_max_streak": 1,
+      "week_max_streak": 1,
+      "yesterday_count": 0,
+      "trend": [
+        1
+      ],
+      "active_days": 1,
+      "strength_score": 4.5
+    },
+    {
+      "board": "资源品",
+      "today_count": 1,
+      "today_max_streak": 1,
+      "week_max_streak": 1,
+      "yesterday_count": 0,
+      "trend": [
+        1
+      ],
+      "active_days": 1,
+      "strength_score": 4.5
+    },
+    {
+      "board": "AI硬件",
+      "today_count": 3,
+      "today_max_streak": 1,
+      "week_max_streak": 2,
+      "yesterday_count": 6,
+      "trend": [
+        4,
+        2,
+        3,
+        6,
+        3
+      ],
+      "active_days": 5,
+      "strength_score": 2.5
     },
     {
       "board": "DeepSeek",
@@ -47533,30 +47570,27 @@
         4,
         1
       ],
-      "active_days": 3
-    },
-    {
-      "board": "CPO",
-      "today_count": 1,
-      "today_max_streak": 1,
-      "week_max_streak": 1,
-      "yesterday_count": 0,
-      "trend": [
-        1
-      ],
-      "active_days": 1
-    },
-    {
-      "board": "资源品",
-      "today_count": 1,
-      "today_max_streak": 1,
-      "week_max_streak": 1,
-      "yesterday_count": 0,
-      "trend": [
-        1
-      ],
-      "active_days": 1
+      "active_days": 3,
+      "strength_score": 0.5
     }
   ],
-  "ladder_date": "2026-12-15"
+  "ladder_date": "2026-12-15",
+  "cluster_strength": {
+    "商业航天": 24.0,
+    "国产算力": 23.0,
+    "AI应用": 16.0,
+    "大消费": 15.5,
+    "电力": 13.5,
+    "机器人": 13.0,
+    "半导体": 10.5,
+    "化工材料": 10.5,
+    "其他": 8.5,
+    "医药医疗": 8.5,
+    "储能": 7.0,
+    "旅游": 6.5,
+    "CPO": 4.5,
+    "资源品": 4.5,
+    "AI硬件": 2.5,
+    "DeepSeek": 0.5
+  }
 }
