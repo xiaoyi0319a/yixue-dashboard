@@ -359,24 +359,34 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
         var html = '';
 
 
-        /* ---- 集群统计条（V2.0带D共振标记） ---- */
-        var clusters = d.clusters || [];
-        if (Array.isArray(clusters) && clusters.length) {
-            var total = 0, chips = clusters.map(function (c) {
-                total += c.n;
-                var selTxt = (c.sel !== undefined) ? '/' + c.sel : '';
-                return '<span class="chip' + (c.D ? ' chip-d' : '') + '"><span class="cname">' + (c.D ? '🔥' : '') + c.name + '</span><span class="cnum">' + c.n + selTxt + '</span></span>';
+        /* ---- 集群统计条：天梯数据驱动（涨停数/连板强度/增减趋势） ---- */
+        var ladder = d.ladder || [];
+        if (ladder.length) {
+            var ladderChips = ladder.map(function(item) {
+                var delta = item.today_count - item.yesterday_count;
+                var arrow = delta > 0 ? '<span style="color:#7bed9f">↑' + delta + '</span>' : (delta < 0 ? '<span style="color:#ff6b6b">↓' + Math.abs(delta) + '</span>' : '<span style="color:var(--text-dim)">→</span>');
+                var streakBadge = item.week_max_streak >= 5 ? '<span style="color:#ff6b6b">' + item.week_max_streak + '板</span>' : (item.week_max_streak >= 3 ? '<span style="color:#e8c46a">' + item.week_max_streak + '板</span>' : item.week_max_streak + '板');
+                var hotBadge = item.today_count >= 5 ? '🔥' : '';
+                var trendSpark = item.trend.join('·');
+                return '<span class="chip" title="周趋势: ' + trendSpark + '">' +
+                    '<span class="cname">' + hotBadge + item.board + '</span>' +
+                    '<span class="cnum">' + item.today_count + '只·' + streakBadge + ' ' + arrow + '</span>' +
+                    '</span>';
             }).join('');
-            html += '<div class="kicker">集群分布<span class="cnt">池 ' + total + ' 只 · 右数=池/入选 · 🔥=近3日共振</span></div>' +
-                    '<div class="clusters">' + chips + '</div>';
+            html += '<div class="kicker">📊 天梯集群分布<span class="cnt">' + (d.ladder_date || '') + ' · 左=今日涨停数 · 右=周最高连板 · ↑↓=vs昨日增减</span></div>' +
+                    '<div class="clusters">' + ladderChips + '</div>';
         } else {
-            var cl = d.clusters || {}, total2 = 0;
-            var chips2 = Object.keys(cl).map(function (k) {
-                total2 += cl[k];
-                return '<span class="chip"><span class="cname">' + k + '</span><span class="cnum">' + cl[k] + '</span></span>';
-            }).join('');
-            html += '<div class="kicker">集群分布<span class="cnt">共 ' + total2 + ' 只入集群</span></div>' +
-                    '<div class="clusters">' + chips2 + '</div>';
+            /*  fallback: 旧版集群统计 */
+            var clusters = d.clusters || [];
+            if (Array.isArray(clusters) && clusters.length) {
+                var total = 0, chips = clusters.map(function (c) {
+                    total += c.n;
+                    var selTxt = (c.sel !== undefined) ? '/' + c.sel : '';
+                    return '<span class="chip' + (c.D ? ' chip-d' : '') + '"><span class="cname">' + (c.D ? '🔥' : '') + c.name + '</span><span class="cnum">' + c.n + selTxt + '</span></span>';
+                }).join('');
+                html += '<div class="kicker">集群分布<span class="cnt">池 ' + total + ' 只 · 右数=池/入选 · 🔥=近3日共振</span></div>' +
+                        '<div class="clusters">' + chips + '</div>';
+            }
         }
 
         /* ---- V2.0 分层卡片渲染函数 ---- */

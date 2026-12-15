@@ -1,26 +1,26 @@
 {
   "date": "2026-12-15",
-  "version": "V4.14-日更增量+rescan-jy-clusters",
+  "version": "V4.14-日更增量",
   "funnel": [
     {
       "stage": "①第一叉(市值<150亿+非ST+净利>-50%)∩集群",
-      "n": 2705
+      "n": 2619
     },
     {
       "stage": "②池级四件套(60<60+20<40+缩量volr<1.5+试盘门槛·12-11放宽)",
-      "n": 1285
+      "n": 1265
     },
     {
       "stage": "③ABC+分位带(带内≥2/3)",
-      "n": 778
+      "n": 774
     },
     {
       "stage": "④9模式×业绩(蓄水池:纯埋伏等fire,日更不入板)",
-      "n": 201
+      "n": 200
     },
     {
       "stage": "⑤两档(点火移交火源)",
-      "n": 286
+      "n": 284
     }
   ],
   "tiers": {
@@ -58,7 +58,7 @@
         "amp_t30": 5.28,
         "dif_pos30": 20.0,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 22.54,
         "multi_cluster": null,
@@ -145,7 +145,7 @@
         "amp_t30": 4.72,
         "dif_pos30": 3.3,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 2.15,
         "multi_cluster": null,
@@ -232,7 +232,7 @@
         "amp_t30": 4.18,
         "dif_pos30": 10.0,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 9.31,
         "multi_cluster": null,
@@ -313,7 +313,7 @@
         "amp_t30": 5.59,
         "dif_pos30": 40.0,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 59.83,
         "multi_cluster": null,
@@ -412,7 +412,7 @@
         "amp_t30": 5.13,
         "dif_pos30": 46.7,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 6.15,
         "multi_cluster": null,
@@ -486,7 +486,7 @@
         "amp_t30": 5.39,
         "dif_pos30": 56.7,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 24.43,
         "multi_cluster": null,
@@ -574,7 +574,7 @@
         "amp_t30": 5.76,
         "dif_pos30": 10.0,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 15.6,
         "multi_cluster": null,
@@ -668,7 +668,7 @@
         "amp_t30": 6.36,
         "dif_pos30": 86.7,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 17.63,
         "multi_cluster": null,
@@ -727,187 +727,6 @@
         "target": "目标价26.71元(C型前高×1.272)·空间52%",
         "shortboard": "无涨停试盘(倍量/大阳代替)",
         "trigger": "升档:首板试盘涨停→升梯队 / 降档:破13.21元(-3%)"
-      },
-      {
-        "code": "002077",
-        "name": "大港股份",
-        "cluster": "半导体",
-        "abc": "B",
-        "type": "B",
-        "modes": "景气共振·技术概念",
-        "match": "高",
-        "qidong": "60日<60·20日<40·缩量(volr1.029)",
-        "qd_state": "试盘11次·60日19次",
-        "dist_low": 20.2,
-        "dist_high": -37.3,
-        "mcap": 74.23,
-        "volr": 1.029,
-        "volr3": 0.81,
-        "profit_yoy": 11.05,
-        "rng60": 42.9,
-        "rng20": 35.4,
-        "limitups": 3,
-        "limitups5": 0,
-        "limitups60": 3,
-        "platform_break": false,
-        "platform_bottom": 10.64,
-        "platform_top": 15.2,
-        "close": 12.79,
-        "last_day_lu": false,
-        "strong": 5,
-        "weak": 6,
-        "quiet_ok": false,
-        "volr_t30": 1.149,
-        "amp_t30": 5.82,
-        "dif_pos30": 40.0,
-        "fire": false,
-        "is_new": true,
-        "entry_date": "2026-12-15",
-        "entry_price": 12.79,
-        "multi_cluster": null,
-        "multi_cluster_n": null,
-        "fire_score": 3,
-        "attr_zone": null,
-        "gene_match": {
-          "verdict": "pass",
-          "modes": [
-            {
-              "id": "模式5",
-              "lit": 4,
-              "total": 6,
-              "hard_lit": true
-            },
-            {
-              "id": "模式3",
-              "lit": 2,
-              "total": 6,
-              "hard_lit": true
-            }
-          ],
-          "matrix_cell": {
-            "模式": "模式5",
-            "ABC型": "B平台型",
-            "格子条件": "板块20日+4.72%>0 PASS",
-            "source": "半导体概念 2026-11-19~2026-12-14"
-          }
-        },
-        "events": {
-          "checked_at": "20261215",
-          "window": "近30日",
-          "items": [
-            {
-              "date": "2026-12-15",
-              "type": "资产注入/投资",
-              "title": "子公司上海旻艾/艾科集成拟6.7亿投建集成电路先进测试产能(晶圆/成品/系统级/三温测试)",
-              "strength": "中"
-            },
-            {
-              "date": "2026-12-14",
-              "type": "行业事件(涨价/缺货/技术路线)",
-              "title": "第三方测试景气周期+封测涨价节奏明确,先进封装供需缺口仍存;11-26曾涨停",
-              "strength": "中"
-            },
-            {
-              "date": "2026-12-15",
-              "type": "其他",
-              "title": "董事会通过子公司项目投资议案,拟12-30召开临时股东会",
-              "strength": "弱"
-            }
-          ],
-          "has_material_event": true,
-          "summary": "6.7亿先进测试扩产公告+封测涨价行业景气为核心催化,与半导体封测点火直接相关"
-        },
-        "target": "目标价19.76元(B型1:1量度)·空间54%",
-        "shortboard": "平量变体·脉冲待确认",
-        "trigger": "升档:缩量后放量→临界 / 降档:破10.32元(-3%)"
-      },
-      {
-        "code": "920012",
-        "name": "创达新材",
-        "cluster": "半导体",
-        "abc": "A",
-        "type": "A",
-        "modes": "景气共振·技术概念",
-        "match": "高",
-        "qidong": "60日<60·20日<40·缩量(volr0.71)",
-        "qd_state": "试盘6次·60日10次",
-        "dist_low": 11.5,
-        "dist_high": -58.3,
-        "mcap": 20.6,
-        "volr": 0.662,
-        "volr3": 0.628,
-        "profit_yoy": 12.96,
-        "rng60": 49.8,
-        "rng20": 33.4,
-        "limitups": 0,
-        "limitups5": 0,
-        "limitups60": 0,
-        "platform_break": false,
-        "platform_bottom": 37.01,
-        "platform_top": 55.45,
-        "close": 41.25,
-        "last_day_lu": false,
-        "strong": 3,
-        "weak": 3,
-        "quiet_ok": true,
-        "volr_t30": 1.006,
-        "amp_t30": 6.63,
-        "dif_pos30": 0.0,
-        "fire": false,
-        "is_new": false,
-        "entry_date": "2026-12-14",
-        "entry_price": 41.25,
-        "multi_cluster": null,
-        "multi_cluster_n": null,
-        "fire_score": 3,
-        "attr_zone": null,
-        "gene_match": {
-          "verdict": "pass",
-          "modes": [
-            {
-              "id": "模式5",
-              "lit": 3,
-              "total": 6,
-              "hard_lit": true
-            },
-            {
-              "id": "模式3",
-              "lit": 2,
-              "total": 6,
-              "hard_lit": true
-            }
-          ],
-          "matrix_cell": {
-            "模式": "模式5",
-            "ABC型": "A底部型",
-            "格子条件": "板块20日+1.21%>0 PASS",
-            "source": "半导体(申万)2026-11-16~12-11"
-          }
-        },
-        "events": {
-          "checked_at": "20261214",
-          "window": "近30日",
-          "items": [
-            {
-              "date": "2026-12-09",
-              "type": "其他",
-              "title": "董事会换届+2026年第四次临时股东会通知(12-25召开)",
-              "strength": "弱"
-            },
-            {
-              "date": "2026-12-09",
-              "type": "其他",
-              "title": "预计2027年日常性关联交易2345万元(向参股公司采购原材料)",
-              "strength": "弱"
-            }
-          ],
-          "has_material_event": false,
-          "summary": "近30日仅程序性公告(换届/关联交易预计/股东会通知)无实质事件；电子封装材料(环氧塑封料)主业+12.96%未达20%拐点线，半导体申万20日+1.21%板块氛围刚过线，国产替代逻辑为核心想象"
-        },
-        "target": "目标价73.99元(A型底部×2)·空间79%",
-        "shortboard": "无涨停试盘(倍量/大阳代替)",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破35.9元(-3%)",
-        "note": "板块β(半导体):5日-1.2%/20日+1.2%"
       },
       {
         "code": "920247",
@@ -3435,7 +3254,7 @@
       {
         "code": "600727",
         "name": "鲁北化工",
-        "cluster": "资源品",
+        "cluster": "化工材料",
         "abc": "A",
         "type": "A",
         "modes": "资源品涨价·困境消息",
@@ -3521,7 +3340,7 @@
       {
         "code": "002274",
         "name": "华昌化工",
-        "cluster": "资源品",
+        "cluster": "化工材料",
         "abc": "A",
         "type": "A",
         "modes": "资源品涨价·困境消息",
@@ -5933,7 +5752,7 @@
       {
         "code": "300797",
         "name": "钢研纳克",
-        "cluster": "资源品",
+        "cluster": "化工材料",
         "abc": "A",
         "type": "A",
         "modes": "资源品涨价·景气共振",
@@ -8698,7 +8517,7 @@
         "amp_t30": 4.75,
         "dif_pos30": 0.0,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 8.1,
         "multi_cluster": null,
@@ -8786,7 +8605,7 @@
         "amp_t30": 2.55,
         "dif_pos30": 0.0,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 4.75,
         "multi_cluster": null,
@@ -8880,7 +8699,7 @@
         "amp_t30": 2.65,
         "dif_pos30": 13.3,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 15.68,
         "multi_cluster": null,
@@ -8968,7 +8787,7 @@
         "amp_t30": 5.21,
         "dif_pos30": 0.0,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 9.5,
         "multi_cluster": null,
@@ -9074,7 +8893,7 @@
         "amp_t30": 4.53,
         "dif_pos30": 16.7,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 24.56,
         "multi_cluster": null,
@@ -9168,7 +8987,7 @@
         "amp_t30": 2.99,
         "dif_pos30": 13.3,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 54.55,
         "multi_cluster": null,
@@ -9250,7 +9069,7 @@
         "amp_t30": 3.0,
         "dif_pos30": 0.0,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 2.96,
         "multi_cluster": null,
@@ -9350,7 +9169,7 @@
         "amp_t30": 3.26,
         "dif_pos30": 0.0,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 9.17,
         "multi_cluster": null,
@@ -9450,7 +9269,7 @@
         "amp_t30": 5.3,
         "dif_pos30": 0.0,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 2.72,
         "multi_cluster": null,
@@ -9531,7 +9350,7 @@
         "amp_t30": 4.06,
         "dif_pos30": 0.0,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 11.19,
         "multi_cluster": null,
@@ -9619,7 +9438,7 @@
         "amp_t30": 5.22,
         "dif_pos30": 16.7,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 12.46,
         "multi_cluster": null,
@@ -9719,7 +9538,7 @@
         "amp_t30": 4.61,
         "dif_pos30": 40.0,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 3.34,
         "multi_cluster": null,
@@ -9812,7 +9631,7 @@
         "amp_t30": 5.33,
         "dif_pos30": 50.0,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 11.5,
         "multi_cluster": null,
@@ -9906,7 +9725,7 @@
         "amp_t30": 2.55,
         "dif_pos30": 26.7,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 11.69,
         "multi_cluster": null,
@@ -9999,7 +9818,7 @@
         "amp_t30": 2.72,
         "dif_pos30": 3.3,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 7.58,
         "multi_cluster": null,
@@ -10087,7 +9906,7 @@
         "amp_t30": 3.03,
         "dif_pos30": 0.0,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 10.8,
         "multi_cluster": null,
@@ -10175,7 +9994,7 @@
         "amp_t30": 5.11,
         "dif_pos30": 0.0,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 12.47,
         "multi_cluster": null,
@@ -10257,7 +10076,7 @@
         "amp_t30": 3.04,
         "dif_pos30": 0.0,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 4.94,
         "multi_cluster": null,
@@ -10345,7 +10164,7 @@
         "amp_t30": 2.5,
         "dif_pos30": 3.3,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 8.96,
         "multi_cluster": null,
@@ -10439,7 +10258,7 @@
         "amp_t30": 2.74,
         "dif_pos30": 0.0,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 5.14,
         "multi_cluster": null,
@@ -10527,7 +10346,7 @@
         "amp_t30": 4.65,
         "dif_pos30": 43.3,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 23.38,
         "multi_cluster": null,
@@ -10590,7 +10409,7 @@
       {
         "code": "600470",
         "name": "六国化工",
-        "cluster": "资源品",
+        "cluster": "化工材料",
         "abc": "A",
         "type": "A",
         "modes": "资源品涨价·困境消息",
@@ -10620,7 +10439,7 @@
         "amp_t30": 4.24,
         "dif_pos30": 0.0,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 4.37,
         "multi_cluster": null,
@@ -10703,7 +10522,7 @@
         "amp_t30": 5.3,
         "dif_pos30": 0.0,
         "fire": false,
-        "is_new": true,
+        "is_new": false,
         "entry_date": "2026-12-15",
         "entry_price": 8.28,
         "multi_cluster": null,
@@ -12251,7 +12070,7 @@
       {
         "code": "000612",
         "name": "焦作万方",
-        "cluster": "资源品",
+        "cluster": "化工材料",
         "abc": "A",
         "type": "A",
         "modes": "资源品涨价·困境消息",
@@ -17441,7 +17260,7 @@
       {
         "code": "002496",
         "name": "辉丰股份",
-        "cluster": "资源品",
+        "cluster": "化工材料",
         "abc": "A",
         "type": "A",
         "modes": "资源品涨价·困境消息",
@@ -17521,7 +17340,7 @@
       {
         "code": "000762",
         "name": "西藏矿业",
-        "cluster": "资源品",
+        "cluster": "化工材料",
         "abc": "A",
         "type": "A",
         "modes": "资源品涨价·困境消息",
@@ -19440,7 +19259,7 @@
       {
         "code": "301273",
         "name": "瑞晨环保",
-        "cluster": "资源品",
+        "cluster": "化工材料",
         "abc": "C",
         "type": "C",
         "modes": "景气共振·技术概念",
@@ -23344,6 +23163,191 @@
     ],
     "drop": [
       {
+        "code": "002077",
+        "name": "大港股份",
+        "cluster": "芯片/半导体",
+        "abc": "B",
+        "type": "B",
+        "modes": "景气共振·技术概念",
+        "match": "高",
+        "qidong": "60日<60·20日<40·缩量(volr1.029)",
+        "qd_state": "试盘11次·60日19次",
+        "dist_low": 20.2,
+        "dist_high": -37.3,
+        "mcap": 74.23,
+        "volr": 1.029,
+        "volr3": 0.81,
+        "profit_yoy": 11.05,
+        "rng60": 42.9,
+        "rng20": 35.4,
+        "limitups": 3,
+        "limitups5": 0,
+        "limitups60": 3,
+        "platform_break": false,
+        "platform_bottom": 10.64,
+        "platform_top": 15.2,
+        "close": 12.79,
+        "last_day_lu": false,
+        "strong": 5,
+        "weak": 6,
+        "quiet_ok": false,
+        "volr_t30": 1.149,
+        "amp_t30": 5.82,
+        "dif_pos30": 40.0,
+        "fire": false,
+        "is_new": false,
+        "entry_date": "2026-12-15",
+        "entry_price": 12.79,
+        "multi_cluster": null,
+        "multi_cluster_n": null,
+        "fire_score": 3,
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 2,
+              "total": 6,
+              "hard_lit": true
+            }
+          ],
+          "matrix_cell": {
+            "模式": "模式5",
+            "ABC型": "B平台型",
+            "格子条件": "板块20日+4.72%>0 PASS",
+            "source": "半导体概念 2026-11-19~2026-12-14"
+          }
+        },
+        "events": {
+          "checked_at": "20261215",
+          "window": "近30日",
+          "items": [
+            {
+              "date": "2026-12-15",
+              "type": "资产注入/投资",
+              "title": "子公司上海旻艾/艾科集成拟6.7亿投建集成电路先进测试产能(晶圆/成品/系统级/三温测试)",
+              "strength": "中"
+            },
+            {
+              "date": "2026-12-14",
+              "type": "行业事件(涨价/缺货/技术路线)",
+              "title": "第三方测试景气周期+封测涨价节奏明确,先进封装供需缺口仍存;11-26曾涨停",
+              "strength": "中"
+            },
+            {
+              "date": "2026-12-15",
+              "type": "其他",
+              "title": "董事会通过子公司项目投资议案,拟12-30召开临时股东会",
+              "strength": "弱"
+            }
+          ],
+          "has_material_event": true,
+          "summary": "6.7亿先进测试扩产公告+封测涨价行业景气为核心催化,与半导体封测点火直接相关"
+        },
+        "target": "目标价19.76元(B型1:1量度)·空间54%",
+        "shortboard": "平量变体·脉冲待确认",
+        "trigger": "升档:缩量后放量→临界 / 降档:破10.32元(-3%)",
+        "drop_reason": "池级四件套未过(出池级)",
+        "drop_date": "2026-12-15"
+      },
+      {
+        "code": "920012",
+        "name": "创达新材",
+        "cluster": "芯片/半导体",
+        "abc": "A",
+        "type": "A",
+        "modes": "景气共振·技术概念",
+        "match": "高",
+        "qidong": "60日<60·20日<40·缩量(volr0.71)",
+        "qd_state": "试盘6次·60日10次",
+        "dist_low": 11.5,
+        "dist_high": -58.3,
+        "mcap": 20.6,
+        "volr": 0.662,
+        "volr3": 0.628,
+        "profit_yoy": 12.96,
+        "rng60": 49.8,
+        "rng20": 33.4,
+        "limitups": 0,
+        "limitups5": 0,
+        "limitups60": 0,
+        "platform_break": false,
+        "platform_bottom": 37.01,
+        "platform_top": 55.45,
+        "close": 41.25,
+        "last_day_lu": false,
+        "strong": 3,
+        "weak": 3,
+        "quiet_ok": true,
+        "volr_t30": 1.006,
+        "amp_t30": 6.63,
+        "dif_pos30": 0.0,
+        "fire": false,
+        "is_new": false,
+        "entry_date": "2026-12-14",
+        "entry_price": 41.25,
+        "multi_cluster": null,
+        "multi_cluster_n": null,
+        "fire_score": 3,
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 2,
+              "total": 6,
+              "hard_lit": true
+            }
+          ],
+          "matrix_cell": {
+            "模式": "模式5",
+            "ABC型": "A底部型",
+            "格子条件": "板块20日+1.21%>0 PASS",
+            "source": "半导体(申万)2026-11-16~12-11"
+          }
+        },
+        "events": {
+          "checked_at": "20261214",
+          "window": "近30日",
+          "items": [
+            {
+              "date": "2026-12-09",
+              "type": "其他",
+              "title": "董事会换届+2026年第四次临时股东会通知(12-25召开)",
+              "strength": "弱"
+            },
+            {
+              "date": "2026-12-09",
+              "type": "其他",
+              "title": "预计2027年日常性关联交易2345万元(向参股公司采购原材料)",
+              "strength": "弱"
+            }
+          ],
+          "has_material_event": false,
+          "summary": "近30日仅程序性公告(换届/关联交易预计/股东会通知)无实质事件；电子封装材料(环氧塑封料)主业+12.96%未达20%拐点线，半导体申万20日+1.21%板块氛围刚过线，国产替代逻辑为核心想象"
+        },
+        "target": "目标价73.99元(A型底部×2)·空间79%",
+        "shortboard": "无涨停试盘(倍量/大阳代替)",
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破35.9元(-3%)",
+        "note": "板块β(半导体):5日-1.2%/20日+1.2%",
+        "drop_reason": "池级四件套未过(出池级)",
+        "drop_date": "2026-12-15"
+      },
+      {
         "code": "002354",
         "name": "天娱数科",
         "cluster": "机器人",
@@ -23476,7 +23480,7 @@
       {
         "code": "600123",
         "name": "兰花科创",
-        "cluster": "资源品",
+        "cluster": "化工材料",
         "abc": "A",
         "type": "A",
         "modes": "资源品涨价·困境消息",
@@ -24882,7 +24886,7 @@
       {
         "code": "600128",
         "name": "苏豪弘业",
-        "cluster": "资源品",
+        "cluster": "化工材料",
         "abc": "A",
         "type": "A",
         "modes": "景气共振·资源品涨价",
@@ -25751,7 +25755,7 @@
       {
         "code": "002588",
         "name": "史丹利",
-        "cluster": "资源品",
+        "cluster": "化工材料",
         "abc": "A",
         "type": "A",
         "modes": "景气共振·资源品涨价",
@@ -30765,7 +30769,7 @@
       {
         "code": "002539",
         "name": "云图控股",
-        "cluster": "资源品",
+        "cluster": "化工材料",
         "abc": "A",
         "type": "A",
         "modes": "景气共振·资源品涨价",
@@ -31317,7 +31321,7 @@
       {
         "code": "002170",
         "name": "芭田股份",
-        "cluster": "资源品",
+        "cluster": "化工材料",
         "abc": "A",
         "type": "A",
         "modes": "景气共振·资源品涨价",
@@ -37069,7 +37073,7 @@
       {
         "code": "002999",
         "name": "天禾股份",
-        "cluster": "资源品",
+        "cluster": "化工材料",
         "abc": "A",
         "type": "A",
         "modes": "资源品涨价·困境消息",
@@ -38741,6 +38745,344 @@
         "note": "板块β(电力):5日-0.5%/20日-0.4%"
       },
       {
+        "code": "003009",
+        "name": "中天火箭",
+        "cluster": "商业航天",
+        "abc": "A",
+        "type": "A",
+        "modes": "景气共振·困境消息",
+        "match": "高",
+        "qidong": "60日<60·20日<40·缩量(volr0.572)",
+        "qd_state": "试盘2次·60日12次",
+        "dist_low": 13.8298,
+        "dist_high": -5.9582500000000005,
+        "mcap": 64.1,
+        "volr": 0.572,
+        "volr3": 0.452,
+        "profit_yoy": 214.9,
+        "rng60": 38.4,
+        "rng20": 17.3,
+        "limitups": 0,
+        "limitups5": 0,
+        "limitups60": 0,
+        "platform_break": false,
+        "platform_bottom": 35.72,
+        "platform_top": 50.95,
+        "close": 39.53,
+        "last_day_lu": false,
+        "strong": 0,
+        "weak": 2,
+        "quiet_ok": false,
+        "volr_t30": 1.067,
+        "amp_t30": 4.67,
+        "dif_pos30": 10.0,
+        "fire": false,
+        "is_new": false,
+        "entry_date": "2026-12-15",
+        "entry_price": 39.53,
+        "multi_cluster": null,
+        "multi_cluster_n": null,
+        "fire_score": 3,
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 4,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式4",
+              "lit": 0,
+              "total": 6,
+              "hard_lit": false
+            }
+          ],
+          "matrix_cell": {
+            "模式": "模式5",
+            "ABC型": "A底部型",
+            "格子条件": "板块20日-4.63%<=0 FAIL（军工指数；商业航天-0.63%同为负）",
+            "source": "军工指数(399959.SZ) 2026-11-17~2026-12-14"
+          }
+        },
+        "events": {
+          "checked_at": "20261215",
+          "window": "近30日",
+          "items": [
+            {
+              "date": "2026-11-25",
+              "type": "其他",
+              "title": "调整2026年度日常关联交易预计（航天科技集团内成员单位）",
+              "strength": "弱"
+            },
+            {
+              "date": "2026-12-09",
+              "type": "资产注入/投资",
+              "title": "现金增资全资子公司超码科技6.6亿元（大尺寸热场材料二期+军品产能建设）",
+              "strength": "中"
+            }
+          ],
+          "has_material_event": true,
+          "summary": "6.6亿增资扩军品与热场材料产能是实质催化，但军工/商业航天板块20日涨幅均为负，格子校验FAIL降级观察。"
+        },
+        "target": "目标价69.45元(A型底部×2)·空间76%",
+        "shortboard": "无涨停/大阳试盘·仅弱痕迹",
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破34.65元(-3%)",
+        "drop_reason": "弱画像(gene_match weak·画像门槛未过)",
+        "drop_date": "2026-12-15"
+      },
+      {
+        "code": "603719",
+        "name": "良品铺子",
+        "cluster": "大消费",
+        "abc": "A",
+        "type": "A",
+        "modes": "周期反转·游资情绪",
+        "match": "高",
+        "qidong": "60日<60·20日<40·缩量(volr1.228)",
+        "qd_state": "试盘2次·60日14次",
+        "dist_low": 9.93,
+        "dist_high": -17.81,
+        "mcap": 37.89,
+        "volr": 1.228,
+        "volr3": 1.328,
+        "profit_yoy": 113.68,
+        "rng60": 28.2,
+        "rng20": 23.4,
+        "limitups": 0,
+        "limitups5": 0,
+        "limitups60": 0,
+        "platform_break": false,
+        "platform_bottom": 8.06,
+        "platform_top": 10.33,
+        "close": 9.52,
+        "last_day_lu": false,
+        "strong": 0,
+        "weak": 2,
+        "quiet_ok": false,
+        "volr_t30": 1.396,
+        "amp_t30": 4.5,
+        "dif_pos30": 43.3,
+        "fire": false,
+        "is_new": false,
+        "entry_date": "2026-12-15",
+        "entry_price": 9.52,
+        "multi_cluster": null,
+        "multi_cluster_n": null,
+        "fire_score": 3,
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式7",
+              "lit": 0,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式9",
+              "lit": 0,
+              "total": 5,
+              "hard_lit": false
+            }
+          ],
+          "matrix_cell": null
+        },
+        "events": {
+          "checked_at": "20261215",
+          "window": "近30日",
+          "items": [
+            {
+              "date": "2026-11-27",
+              "type": "高管风险/违规(负面)",
+              "title": "控股股东宁波汉意所持股份已全部解除司法冻结(广州轻工股权转让纠纷落地,标题含'冻结');董事会延期换届",
+              "strength": "中"
+            },
+            {
+              "date": "2026-12-11",
+              "type": "业绩预告/财报",
+              "title": "业绩说明会:自然健康新零食定位+一品一链原料管控",
+              "strength": "弱"
+            }
+          ],
+          "has_material_event": true,
+          "summary": "控股股东冻结解除为风险出清事件(正面解读),与周期反转/游资情绪点火关联弱;业绩同比+113%为低基数改善,模式9市场数据特征不齐"
+        },
+        "target": "目标价17.32元(A型底部×2)·空间82%",
+        "shortboard": "无涨停/大阳试盘·仅弱痕迹",
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破7.82元(-3%)",
+        "drop_reason": "弱画像(gene_match weak·画像门槛未过)",
+        "drop_date": "2026-12-15"
+      },
+      {
+        "code": "002072",
+        "name": "凯瑞德",
+        "cluster": "芯片/半导体",
+        "abc": "A",
+        "type": "A",
+        "modes": "景气共振·技术概念",
+        "match": "高",
+        "qidong": "60日<60·20日<40·缩量(volr0.792)",
+        "qd_state": "试盘2次·60日3次",
+        "dist_low": 8.8,
+        "dist_high": -51.0,
+        "mcap": 19.08,
+        "volr": 0.792,
+        "volr3": 0.693,
+        "profit_yoy": 52.03,
+        "rng60": 57.9,
+        "rng20": 22.9,
+        "limitups": 0,
+        "limitups5": 0,
+        "limitups60": 0,
+        "platform_break": false,
+        "platform_bottom": 4.77,
+        "platform_top": 8.43,
+        "close": 5.19,
+        "last_day_lu": false,
+        "strong": 0,
+        "weak": 2,
+        "quiet_ok": false,
+        "volr_t30": 0.692,
+        "amp_t30": 5.19,
+        "dif_pos30": 0.0,
+        "fire": false,
+        "is_new": false,
+        "entry_date": "2026-12-15",
+        "entry_price": 5.19,
+        "multi_cluster": null,
+        "multi_cluster_n": null,
+        "fire_score": 3,
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式3",
+              "lit": 1,
+              "total": 6,
+              "hard_lit": true
+            }
+          ],
+          "matrix_cell": {
+            "模式": "模式5",
+            "ABC型": "A底部型",
+            "格子条件": "板块20日+4.72%>0 PASS",
+            "source": "半导体概念指数 2026-11-15~2026-12-14(2026-12-14 15:39)"
+          }
+        },
+        "events": {
+          "checked_at": "20261215",
+          "window": "近30日",
+          "items": [
+            {
+              "date": "2026-11-27",
+              "type": "其他",
+              "title": "临时股东会补选非独立董事隗罡(农谷集团提名)",
+              "strength": "弱"
+            }
+          ],
+          "has_material_event": false,
+          "summary": "近30日仅治理类补选公告；2024年现金收购国网技术≥29%股权的重大重组为历史事件、本期无进展披露，'存储芯片'概念无实质业务印证(主业煤炭贸易，上半年仍亏损818万)，与点火相关性弱。"
+        },
+        "target": "目标价9.54元(A型底部×2)·空间84%",
+        "shortboard": "无涨停/大阳试盘·仅弱痕迹",
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破4.63元(-3%)",
+        "drop_reason": "池级四件套未过(出池级)",
+        "drop_date": "2026-12-15"
+      },
+      {
+        "code": "600577",
+        "name": "精达股份",
+        "cluster": "机器人",
+        "abc": "A",
+        "type": "A",
+        "modes": "景气共振·技术概念",
+        "match": "高",
+        "qidong": "60日<60·20日<40·缩量(volr0.761)",
+        "qd_state": "试盘2次·60日11次",
+        "dist_low": 13.5,
+        "dist_high": -5.9,
+        "mcap": 156.9,
+        "volr": 0.766,
+        "volr3": 0.708,
+        "profit_yoy": 10.4,
+        "rng60": 55.7,
+        "rng20": 20.0,
+        "limitups": 0,
+        "limitups5": 0,
+        "limitups60": 0,
+        "platform_break": false,
+        "platform_bottom": 5.91,
+        "platform_top": 9.2,
+        "close": 6.98,
+        "last_day_lu": false,
+        "strong": 0,
+        "weak": 2,
+        "quiet_ok": false,
+        "volr_t30": 0.671,
+        "amp_t30": 3.96,
+        "dif_pos30": 0.0,
+        "fire": false,
+        "is_new": false,
+        "multi_cluster": null,
+        "multi_cluster_n": null,
+        "fire_score": 3,
+        "attr_zone": null,
+        "target": "目标价11.95元(A型底部×2)·空间76%",
+        "shortboard": "无涨停/大阳试盘·仅弱痕迹",
+        "trigger": "升档:量比升破0.8→升近火 / 降档:破5.73元(-3%)",
+        "gene_match": {
+          "verdict": "pass",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": false
+            },
+            {
+              "id": "模式3",
+              "lit": 3,
+              "total": 6,
+              "hard_lit": true
+            }
+          ]
+        },
+        "events": {
+          "checked_at": "20261210",
+          "window": "近30日",
+          "items": [
+            {
+              "date": "2026-11-24",
+              "type": "行业事件(涨价/缺货/技术路线)",
+              "title": "人形机器人量产元年:启元第10000台下线,北京具身智能行动方案出台",
+              "strength": "中"
+            },
+            {
+              "date": "2026-12-02",
+              "type": "增减持/解禁",
+              "title": "回购股份进展(常规)",
+              "strength": "弱"
+            }
+          ],
+          "has_material_event": true,
+          "summary": "近30日无个股公告,跟随人形机器人量产元年板块催化"
+        },
+        "note": "板块β(人形机器人):5日-2.6%/20日-5.4%",
+        "drop_reason": "市值超150亿(156.9亿·满弓选域外·自查打回)",
+        "drop_date": "2026-12-15"
+      },
+      {
         "code": "688722",
         "name": "同益中",
         "cluster": "机器人",
@@ -38827,7 +39169,8 @@
         "shortboard": "无涨停试盘(倍量/大阳代替)",
         "trigger": "升档:量比升破0.8→升近火 / 降档:破10.96元(-3%)",
         "drop_reason": "弱画像(gene_match weak·画像门槛未过)",
-        "drop_date": "2026-12-15"
+        "drop_date": "2026-12-15",
+        "升回": "drop→first"
       },
       {
         "code": "300582",
@@ -38922,7 +39265,8 @@
         "shortboard": "无涨停试盘(倍量/大阳代替)",
         "trigger": "升档:量比升破0.8→升近火 / 降档:破7.48元(-3%)",
         "drop_reason": "弱画像(gene_match weak·画像门槛未过)",
-        "drop_date": "2026-12-15"
+        "drop_date": "2026-12-15",
+        "升回": "drop→first"
       },
       {
         "code": "301012",
@@ -39023,7 +39367,8 @@
         "shortboard": "无涨停试盘(倍量/大阳代替)",
         "trigger": "升档:首板试盘涨停→升梯队 / 降档:破15.57元(-3%)",
         "drop_reason": "弱画像(gene_match weak·画像门槛未过)",
-        "drop_date": "2026-12-15"
+        "drop_date": "2026-12-15",
+        "升回": "drop→first"
       },
       {
         "code": "920010",
@@ -39112,7 +39457,8 @@
         "shortboard": "无涨停试盘(倍量/大阳代替)",
         "trigger": "升档:量比升破0.8→升近火 / 降档:破6.89元(-3%)",
         "drop_reason": "弱画像(gene_match weak·画像门槛未过)",
-        "drop_date": "2026-12-15"
+        "drop_date": "2026-12-15",
+        "升回": "drop→first"
       },
       {
         "code": "301157",
@@ -39213,7 +39559,8 @@
         "shortboard": "无涨停试盘(倍量/大阳代替)",
         "trigger": "升档:首板试盘涨停→升梯队 / 降档:破43.14元(-3%)",
         "drop_reason": "弱画像(gene_match weak·画像门槛未过)",
-        "drop_date": "2026-12-15"
+        "drop_date": "2026-12-15",
+        "升回": "drop→first"
       },
       {
         "code": "603755",
@@ -39634,7 +39981,7 @@
       {
         "code": "000758",
         "name": "中色股份",
-        "cluster": "资源品",
+        "cluster": "化工材料",
         "abc": "A",
         "type": "A",
         "modes": "景气共振·技术概念",
@@ -40763,7 +41110,7 @@
       {
         "code": "300239",
         "name": "东宝生物",
-        "cluster": "资源品",
+        "cluster": "化工材料",
         "abc": "A",
         "type": "A",
         "modes": "资源品涨价·困境消息",
@@ -41364,184 +41711,6 @@
         "drop_date": "2026-12-15"
       },
       {
-        "code": "003009",
-        "name": "中天火箭",
-        "cluster": "商业航天",
-        "abc": "A",
-        "type": "A",
-        "modes": "景气共振·困境消息",
-        "match": "高",
-        "qidong": "60日<60·20日<40·缩量(volr0.572)",
-        "qd_state": "试盘2次·60日12次",
-        "dist_low": 13.8298,
-        "dist_high": -5.9582500000000005,
-        "mcap": 64.1,
-        "volr": 0.572,
-        "volr3": 0.452,
-        "profit_yoy": 214.9,
-        "rng60": 38.4,
-        "rng20": 17.3,
-        "limitups": 0,
-        "limitups5": 0,
-        "limitups60": 0,
-        "platform_break": false,
-        "platform_bottom": 35.72,
-        "platform_top": 50.95,
-        "close": 39.53,
-        "last_day_lu": false,
-        "strong": 0,
-        "weak": 2,
-        "quiet_ok": false,
-        "volr_t30": 1.067,
-        "amp_t30": 4.67,
-        "dif_pos30": 10.0,
-        "fire": false,
-        "is_new": false,
-        "entry_date": "2026-12-15",
-        "entry_price": 39.53,
-        "multi_cluster": null,
-        "multi_cluster_n": null,
-        "fire_score": 3,
-        "attr_zone": null,
-        "gene_match": {
-          "verdict": "weak",
-          "modes": [
-            {
-              "id": "模式5",
-              "lit": 4,
-              "total": 6,
-              "hard_lit": true
-            },
-            {
-              "id": "模式4",
-              "lit": 0,
-              "total": 6,
-              "hard_lit": false
-            }
-          ],
-          "matrix_cell": {
-            "模式": "模式5",
-            "ABC型": "A底部型",
-            "格子条件": "板块20日-4.63%<=0 FAIL（军工指数；商业航天-0.63%同为负）",
-            "source": "军工指数(399959.SZ) 2026-11-17~2026-12-14"
-          }
-        },
-        "events": {
-          "checked_at": "20261215",
-          "window": "近30日",
-          "items": [
-            {
-              "date": "2026-11-25",
-              "type": "其他",
-              "title": "调整2026年度日常关联交易预计（航天科技集团内成员单位）",
-              "strength": "弱"
-            },
-            {
-              "date": "2026-12-09",
-              "type": "资产注入/投资",
-              "title": "现金增资全资子公司超码科技6.6亿元（大尺寸热场材料二期+军品产能建设）",
-              "strength": "中"
-            }
-          ],
-          "has_material_event": true,
-          "summary": "6.6亿增资扩军品与热场材料产能是实质催化，但军工/商业航天板块20日涨幅均为负，格子校验FAIL降级观察。"
-        },
-        "target": "目标价69.45元(A型底部×2)·空间76%",
-        "shortboard": "无涨停/大阳试盘·仅弱痕迹",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破34.65元(-3%)",
-        "drop_reason": "弱画像(gene_match weak·画像门槛未过)",
-        "drop_date": "2026-12-15"
-      },
-      {
-        "code": "600151",
-        "name": "航天机电",
-        "cluster": "电力",
-        "abc": "A",
-        "type": "A",
-        "modes": "景气共振·周期反转",
-        "match": "高",
-        "qidong": "60日<60·20日<40·缩量(volr0.904)",
-        "qd_state": "试盘2次·60日5次",
-        "dist_low": 2.0776,
-        "dist_high": -6.7675399999999994,
-        "mcap": 100.8,
-        "volr": 0.904,
-        "volr3": 0.73,
-        "profit_yoy": 72.5,
-        "rng60": 51.2,
-        "rng20": 17.7,
-        "limitups": 0,
-        "limitups5": 0,
-        "limitups60": 0,
-        "platform_break": false,
-        "platform_bottom": 6.54,
-        "platform_top": 10.2,
-        "close": 7.05,
-        "last_day_lu": false,
-        "strong": 0,
-        "weak": 2,
-        "quiet_ok": false,
-        "volr_t30": 1.059,
-        "amp_t30": 4.7,
-        "dif_pos30": 0.0,
-        "fire": false,
-        "is_new": false,
-        "entry_date": "2026-12-15",
-        "entry_price": 7.05,
-        "multi_cluster": null,
-        "multi_cluster_n": null,
-        "fire_score": 3,
-        "attr_zone": null,
-        "gene_match": {
-          "verdict": "weak",
-          "modes": [
-            {
-              "id": "模式5",
-              "lit": 1,
-              "total": 6,
-              "hard_lit": true
-            },
-            {
-              "id": "模式7",
-              "lit": 1,
-              "total": 5,
-              "hard_lit": true
-            }
-          ],
-          "matrix_cell": {
-            "模式": "模式5",
-            "ABC型": "A底部型",
-            "格子条件": "板块20日+0.08%>0 PASS",
-            "source": "申万电力(公用事业-电力) 2026-11-19~2026-12-14"
-          }
-        },
-        "events": {
-          "checked_at": "20261215",
-          "window": "近30日",
-          "items": [
-            {
-              "date": "2026-11-19",
-              "type": "资产注入/投资",
-              "title": "启动转让航天光伏(土耳其)15%股权,清仓海外亏损包袱(该资产负债率124%)",
-              "strength": "中"
-            },
-            {
-              "date": "2026-12-09",
-              "type": "其他",
-              "title": "第九届董事会第二十二次会议决议/12-24临时股东会通知",
-              "strength": "弱"
-            }
-          ],
-          "has_material_event": true,
-          "summary": "剥离亏损光伏资产为瘦身止损事件,与电力/能源点火关联弱;业绩仍承压(Q3亏损扩大)"
-        },
-        "target": "目标价13.81元(A型底部×2)·空间96%",
-        "shortboard": "无涨停/大阳试盘·仅弱痕迹",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破6.34元(-3%)",
-        "drop_reason": "弱画像(gene_match weak·画像门槛未过)",
-        "drop_date": "2026-12-15"
-      },
-      {
         "code": "601827",
         "name": "三峰环境",
         "cluster": "电力",
@@ -41910,263 +42079,6 @@
         "target": "目标价7.9元(A型底部×2)·空间79%",
         "shortboard": "业绩负增长-10.0%",
         "trigger": "升档:首板试盘涨停→升梯队 / 降档:破3.76元(-3%)",
-        "drop_reason": "弱画像(gene_match weak·画像门槛未过)",
-        "drop_date": "2026-12-15"
-      },
-      {
-        "code": "603719",
-        "name": "良品铺子",
-        "cluster": "大消费",
-        "abc": "A",
-        "type": "A",
-        "modes": "周期反转·游资情绪",
-        "match": "高",
-        "qidong": "60日<60·20日<40·缩量(volr1.228)",
-        "qd_state": "试盘2次·60日14次",
-        "dist_low": 9.93,
-        "dist_high": -17.81,
-        "mcap": 37.89,
-        "volr": 1.228,
-        "volr3": 1.328,
-        "profit_yoy": 113.68,
-        "rng60": 28.2,
-        "rng20": 23.4,
-        "limitups": 0,
-        "limitups5": 0,
-        "limitups60": 0,
-        "platform_break": false,
-        "platform_bottom": 8.06,
-        "platform_top": 10.33,
-        "close": 9.52,
-        "last_day_lu": false,
-        "strong": 0,
-        "weak": 2,
-        "quiet_ok": false,
-        "volr_t30": 1.396,
-        "amp_t30": 4.5,
-        "dif_pos30": 43.3,
-        "fire": false,
-        "is_new": false,
-        "entry_date": "2026-12-15",
-        "entry_price": 9.52,
-        "multi_cluster": null,
-        "multi_cluster_n": null,
-        "fire_score": 3,
-        "attr_zone": null,
-        "gene_match": {
-          "verdict": "weak",
-          "modes": [
-            {
-              "id": "模式7",
-              "lit": 0,
-              "total": 5,
-              "hard_lit": false
-            },
-            {
-              "id": "模式9",
-              "lit": 0,
-              "total": 5,
-              "hard_lit": false
-            }
-          ],
-          "matrix_cell": null
-        },
-        "events": {
-          "checked_at": "20261215",
-          "window": "近30日",
-          "items": [
-            {
-              "date": "2026-11-27",
-              "type": "高管风险/违规(负面)",
-              "title": "控股股东宁波汉意所持股份已全部解除司法冻结(广州轻工股权转让纠纷落地,标题含'冻结');董事会延期换届",
-              "strength": "中"
-            },
-            {
-              "date": "2026-12-11",
-              "type": "业绩预告/财报",
-              "title": "业绩说明会:自然健康新零食定位+一品一链原料管控",
-              "strength": "弱"
-            }
-          ],
-          "has_material_event": true,
-          "summary": "控股股东冻结解除为风险出清事件(正面解读),与周期反转/游资情绪点火关联弱;业绩同比+113%为低基数改善,模式9市场数据特征不齐"
-        },
-        "target": "目标价17.32元(A型底部×2)·空间82%",
-        "shortboard": "无涨停/大阳试盘·仅弱痕迹",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破7.82元(-3%)",
-        "drop_reason": "弱画像(gene_match weak·画像门槛未过)",
-        "drop_date": "2026-12-15"
-      },
-      {
-        "code": "600199",
-        "name": "金种子酒",
-        "cluster": "大消费",
-        "abc": "B",
-        "type": "B",
-        "modes": "周期反转·游资情绪",
-        "match": "高",
-        "qidong": "60日<60·20日<40·缩量(volr0.939)",
-        "qd_state": "试盘1次·60日13次",
-        "dist_low": 15.67,
-        "dist_high": -19.21,
-        "mcap": 46.64,
-        "volr": 0.939,
-        "volr3": 1.022,
-        "profit_yoy": 1.94,
-        "rng60": 38.3,
-        "rng20": 24.0,
-        "limitups": 0,
-        "limitups5": 0,
-        "limitups60": 0,
-        "platform_break": false,
-        "platform_bottom": 6.16,
-        "platform_top": 8.52,
-        "close": 7.09,
-        "last_day_lu": false,
-        "strong": 0,
-        "weak": 1,
-        "quiet_ok": false,
-        "volr_t30": 1.147,
-        "amp_t30": 5.18,
-        "dif_pos30": 40.0,
-        "fire": false,
-        "is_new": false,
-        "entry_date": "2026-12-15",
-        "entry_price": 7.09,
-        "multi_cluster": null,
-        "multi_cluster_n": null,
-        "fire_score": 3,
-        "attr_zone": null,
-        "gene_match": {
-          "verdict": "weak",
-          "modes": [
-            {
-              "id": "模式7",
-              "lit": 1,
-              "total": 5,
-              "hard_lit": true
-            },
-            {
-              "id": "模式9",
-              "lit": 2,
-              "total": 5,
-              "hard_lit": true
-            }
-          ],
-          "matrix_cell": null
-        },
-        "events": {
-          "checked_at": "20261215",
-          "window": "近30日",
-          "items": [
-            {
-              "date": "2026-12-14",
-              "type": "行业事件(涨价/缺货/技术路线)",
-              "title": "白酒板块回暖但行业仍处磨底期(板块级，非公司事件)",
-              "strength": "弱"
-            },
-            {
-              "date": "2026-12-01",
-              "type": "政策受益",
-              "title": "地方促消费政策瞄准年末旺季(消费赛道级)",
-              "strength": "弱"
-            },
-            {
-              "date": "2026-12-14",
-              "type": "其他",
-              "title": "融资余额1.77亿元变动新闻",
-              "strength": "弱"
-            }
-          ],
-          "has_material_event": false,
-          "summary": "窗口内无公司公告；白酒磨底期支撑模式7单一维度(行业底部)，需求/价格拐点均未确认，模式9缺小市值数据且非低关注标的。"
-        },
-        "target": "目标价10.88元(B型1:1量度)·空间53%",
-        "shortboard": "无涨停/大阳试盘·仅弱痕迹",
-        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破5.98元(-3%)",
-        "drop_reason": "弱画像(gene_match weak·画像门槛未过)",
-        "drop_date": "2026-12-15"
-      },
-      {
-        "code": "002072",
-        "name": "凯瑞德",
-        "cluster": "半导体",
-        "abc": "A",
-        "type": "A",
-        "modes": "景气共振·技术概念",
-        "match": "高",
-        "qidong": "60日<60·20日<40·缩量(volr0.792)",
-        "qd_state": "试盘2次·60日3次",
-        "dist_low": 8.8,
-        "dist_high": -51.0,
-        "mcap": 19.08,
-        "volr": 0.792,
-        "volr3": 0.693,
-        "profit_yoy": 52.03,
-        "rng60": 57.9,
-        "rng20": 22.9,
-        "limitups": 0,
-        "limitups5": 0,
-        "limitups60": 0,
-        "platform_break": false,
-        "platform_bottom": 4.77,
-        "platform_top": 8.43,
-        "close": 5.19,
-        "last_day_lu": false,
-        "strong": 0,
-        "weak": 2,
-        "quiet_ok": false,
-        "volr_t30": 0.692,
-        "amp_t30": 5.19,
-        "dif_pos30": 0.0,
-        "fire": false,
-        "is_new": false,
-        "entry_date": "2026-12-15",
-        "entry_price": 5.19,
-        "multi_cluster": null,
-        "multi_cluster_n": null,
-        "fire_score": 3,
-        "attr_zone": null,
-        "gene_match": {
-          "verdict": "weak",
-          "modes": [
-            {
-              "id": "模式5",
-              "lit": 2,
-              "total": 6,
-              "hard_lit": true
-            },
-            {
-              "id": "模式3",
-              "lit": 1,
-              "total": 6,
-              "hard_lit": true
-            }
-          ],
-          "matrix_cell": {
-            "模式": "模式5",
-            "ABC型": "A底部型",
-            "格子条件": "板块20日+4.72%>0 PASS",
-            "source": "半导体概念指数 2026-11-15~2026-12-14(2026-12-14 15:39)"
-          }
-        },
-        "events": {
-          "checked_at": "20261215",
-          "window": "近30日",
-          "items": [
-            {
-              "date": "2026-11-27",
-              "type": "其他",
-              "title": "临时股东会补选非独立董事隗罡(农谷集团提名)",
-              "strength": "弱"
-            }
-          ],
-          "has_material_event": false,
-          "summary": "近30日仅治理类补选公告；2024年现金收购国网技术≥29%股权的重大重组为历史事件、本期无进展披露，'存储芯片'概念无实质业务印证(主业煤炭贸易，上半年仍亏损818万)，与点火相关性弱。"
-        },
-        "target": "目标价9.54元(A型底部×2)·空间84%",
-        "shortboard": "无涨停/大阳试盘·仅弱痕迹",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破4.63元(-3%)",
         "drop_reason": "弱画像(gene_match weak·画像门槛未过)",
         "drop_date": "2026-12-15"
       },
@@ -44575,7 +44487,7 @@
       {
         "code": "603227",
         "name": "雪峰科技",
-        "cluster": "资源品",
+        "cluster": "化工材料",
         "abc": "A",
         "type": "A",
         "modes": "资源品涨价·困境消息",
@@ -44702,6 +44614,187 @@
           "has_material_event": false,
           "summary": "近30日无实质公告;增收降利,弱画像"
         }
+      },
+      {
+        "code": "600151",
+        "name": "航天机电",
+        "cluster": "电力",
+        "abc": "A",
+        "type": "A",
+        "modes": "景气共振·周期反转",
+        "match": "高",
+        "qidong": "60日<60·20日<40·缩量(volr0.904)",
+        "qd_state": "试盘2次·60日5次",
+        "dist_low": 2.0776,
+        "dist_high": -6.7675399999999994,
+        "mcap": 100.8,
+        "volr": 0.904,
+        "volr3": 0.73,
+        "profit_yoy": 72.5,
+        "rng60": 51.2,
+        "rng20": 17.7,
+        "limitups": 0,
+        "limitups5": 0,
+        "limitups60": 0,
+        "platform_break": false,
+        "platform_bottom": 6.54,
+        "platform_top": 10.2,
+        "close": 7.05,
+        "last_day_lu": false,
+        "strong": 0,
+        "weak": 2,
+        "quiet_ok": false,
+        "volr_t30": 1.059,
+        "amp_t30": 4.7,
+        "dif_pos30": 0.0,
+        "fire": false,
+        "is_new": false,
+        "entry_date": "2026-12-15",
+        "entry_price": 7.05,
+        "multi_cluster": null,
+        "multi_cluster_n": null,
+        "fire_score": 3,
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式5",
+              "lit": 1,
+              "total": 6,
+              "hard_lit": true
+            },
+            {
+              "id": "模式7",
+              "lit": 1,
+              "total": 5,
+              "hard_lit": true
+            }
+          ],
+          "matrix_cell": {
+            "模式": "模式5",
+            "ABC型": "A底部型",
+            "格子条件": "板块20日+0.08%>0 PASS",
+            "source": "申万电力(公用事业-电力) 2026-11-19~2026-12-14"
+          }
+        },
+        "events": {
+          "checked_at": "20261215",
+          "window": "近30日",
+          "items": [
+            {
+              "date": "2026-11-19",
+              "type": "资产注入/投资",
+              "title": "启动转让航天光伏(土耳其)15%股权,清仓海外亏损包袱(该资产负债率124%)",
+              "strength": "中"
+            },
+            {
+              "date": "2026-12-09",
+              "type": "其他",
+              "title": "第九届董事会第二十二次会议决议/12-24临时股东会通知",
+              "strength": "弱"
+            }
+          ],
+          "has_material_event": true,
+          "summary": "剥离亏损光伏资产为瘦身止损事件,与电力/能源点火关联弱;业绩仍承压(Q3亏损扩大)"
+        },
+        "target": "目标价13.81元(A型底部×2)·空间96%",
+        "shortboard": "无涨停/大阳试盘·仅弱痕迹",
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破6.34元(-3%)",
+        "drop_reason": "弱画像(gene_match weak·画像门槛未过)",
+        "drop_date": "2026-12-15",
+        "升回": "drop→near_fire"
+      },
+      {
+        "code": "600199",
+        "name": "金种子酒",
+        "cluster": "大消费",
+        "abc": "B",
+        "type": "B",
+        "modes": "周期反转·游资情绪",
+        "match": "高",
+        "qidong": "60日<60·20日<40·缩量(volr0.939)",
+        "qd_state": "试盘1次·60日13次",
+        "dist_low": 15.67,
+        "dist_high": -19.21,
+        "mcap": 46.64,
+        "volr": 0.939,
+        "volr3": 1.022,
+        "profit_yoy": 1.94,
+        "rng60": 38.3,
+        "rng20": 24.0,
+        "limitups": 0,
+        "limitups5": 0,
+        "limitups60": 0,
+        "platform_break": false,
+        "platform_bottom": 6.16,
+        "platform_top": 8.52,
+        "close": 7.09,
+        "last_day_lu": false,
+        "strong": 0,
+        "weak": 1,
+        "quiet_ok": false,
+        "volr_t30": 1.147,
+        "amp_t30": 5.18,
+        "dif_pos30": 40.0,
+        "fire": false,
+        "is_new": false,
+        "entry_date": "2026-12-15",
+        "entry_price": 7.09,
+        "multi_cluster": null,
+        "multi_cluster_n": null,
+        "fire_score": 3,
+        "attr_zone": null,
+        "gene_match": {
+          "verdict": "weak",
+          "modes": [
+            {
+              "id": "模式7",
+              "lit": 1,
+              "total": 5,
+              "hard_lit": true
+            },
+            {
+              "id": "模式9",
+              "lit": 2,
+              "total": 5,
+              "hard_lit": true
+            }
+          ],
+          "matrix_cell": null
+        },
+        "events": {
+          "checked_at": "20261215",
+          "window": "近30日",
+          "items": [
+            {
+              "date": "2026-12-14",
+              "type": "行业事件(涨价/缺货/技术路线)",
+              "title": "白酒板块回暖但行业仍处磨底期(板块级，非公司事件)",
+              "strength": "弱"
+            },
+            {
+              "date": "2026-12-01",
+              "type": "政策受益",
+              "title": "地方促消费政策瞄准年末旺季(消费赛道级)",
+              "strength": "弱"
+            },
+            {
+              "date": "2026-12-14",
+              "type": "其他",
+              "title": "融资余额1.77亿元变动新闻",
+              "strength": "弱"
+            }
+          ],
+          "has_material_event": false,
+          "summary": "窗口内无公司公告；白酒磨底期支撑模式7单一维度(行业底部)，需求/价格拐点均未确认，模式9缺小市值数据且非低关注标的。"
+        },
+        "target": "目标价10.88元(B型1:1量度)·空间53%",
+        "shortboard": "无涨停/大阳试盘·仅弱痕迹",
+        "trigger": "升档:首板试盘涨停→升梯队 / 降档:破5.98元(-3%)",
+        "drop_reason": "弱画像(gene_match weak·画像门槛未过)",
+        "drop_date": "2026-12-15",
+        "升回": "drop→near_fire"
       },
       {
         "code": "920892",
@@ -44971,7 +45064,7 @@
       {
         "code": "600725",
         "name": "云维股份",
-        "cluster": "资源品",
+        "cluster": "化工材料",
         "abc": "A",
         "type": "A",
         "modes": "资源品涨价·困境消息",
@@ -46396,7 +46489,7 @@
       {
         "code": "603639",
         "name": "海利尔",
-        "cluster": "资源品",
+        "cluster": "化工材料",
         "abc": "A",
         "type": "A",
         "modes": "资源品涨价·困境消息",
@@ -47069,13 +47162,16 @@
           "summary": "近30日无个股公告,跟随储能十五五规划催化"
         },
         "note": "板块β(储能):5日-1.8%/20日-5.4%",
-        "drop_reason": "市值超150亿(150.0亿·满弓选域外·自查打回)",
-        "drop_date": "2026-12-15"
+        "drop_reason": "市值≥150亿(满弓自查打回)",
+        "drop_date": "2026-12-15",
+        "升回": "drop→first",
+        "entry_date": "2026-12-15",
+        "entry_price": 3.0
       },
       {
         "code": "002237",
         "name": "恒邦股份",
-        "cluster": "资源品",
+        "cluster": "化工材料",
         "abc": "A",
         "type": "A",
         "modes": "资源品涨价·困境消息",
@@ -47145,165 +47241,322 @@
         "shortboard": "无涨停/大阳试盘·仅弱痕迹",
         "trigger": "升档:首板试盘涨停→升梯队 / 降档:破9.3元(-3%)",
         "note": "板块β(煤炭):5日+2.7%/20日+1.5%",
-        "drop_reason": "市值超150亿(151.3亿·满弓选域外·自查打回)",
-        "drop_date": "2026-12-15"
-      },
-      {
-        "code": "600577",
-        "name": "精达股份",
-        "cluster": "机器人",
-        "abc": "A",
-        "type": "A",
-        "modes": "景气共振·技术概念",
-        "match": "高",
-        "qidong": "60日<60·20日<40·缩量(volr0.761)",
-        "qd_state": "试盘2次·60日11次",
-        "dist_low": 13.5,
-        "dist_high": -5.9,
-        "mcap": 156.9,
-        "volr": 0.766,
-        "volr3": 0.708,
-        "profit_yoy": 10.4,
-        "rng60": 55.7,
-        "rng20": 20.0,
-        "limitups": 0,
-        "limitups5": 0,
-        "limitups60": 0,
-        "platform_break": false,
-        "platform_bottom": 5.91,
-        "platform_top": 9.2,
-        "close": 6.98,
-        "last_day_lu": false,
-        "strong": 0,
-        "weak": 2,
-        "quiet_ok": false,
-        "volr_t30": 0.671,
-        "amp_t30": 3.96,
-        "dif_pos30": 0.0,
-        "fire": false,
-        "is_new": false,
-        "multi_cluster": null,
-        "multi_cluster_n": null,
-        "fire_score": 3,
-        "attr_zone": null,
-        "target": "目标价11.95元(A型底部×2)·空间76%",
-        "shortboard": "无涨停/大阳试盘·仅弱痕迹",
-        "trigger": "升档:量比升破0.8→升近火 / 降档:破5.73元(-3%)",
-        "gene_match": {
-          "verdict": "pass",
-          "modes": [
-            {
-              "id": "模式5",
-              "lit": 2,
-              "total": 5,
-              "hard_lit": false
-            },
-            {
-              "id": "模式3",
-              "lit": 3,
-              "total": 6,
-              "hard_lit": true
-            }
-          ]
-        },
-        "events": {
-          "checked_at": "20261210",
-          "window": "近30日",
-          "items": [
-            {
-              "date": "2026-11-24",
-              "type": "行业事件(涨价/缺货/技术路线)",
-              "title": "人形机器人量产元年:启元第10000台下线,北京具身智能行动方案出台",
-              "strength": "中"
-            },
-            {
-              "date": "2026-12-02",
-              "type": "增减持/解禁",
-              "title": "回购股份进展(常规)",
-              "strength": "弱"
-            }
-          ],
-          "has_material_event": true,
-          "summary": "近30日无个股公告,跟随人形机器人量产元年板块催化"
-        },
-        "note": "板块β(人形机器人):5日-2.6%/20日-5.4%",
-        "drop_reason": "市值超150亿(156.9亿·满弓选域外·自查打回)",
-        "drop_date": "2026-12-15"
+        "drop_reason": "市值≥150亿(满弓自查打回)",
+        "drop_date": "2026-12-15",
+        "升回": "drop→near_fire",
+        "entry_date": "2026-12-15",
+        "entry_price": 10.59
       }
     ]
   },
   "stats": {
-    "first": 107,
+    "first": 105,
     "near": 179,
-    "drop": 375,
-    "new_pool": 32,
-    "exited": 210,
+    "drop": 377,
+    "new_pool": 0,
+    "exited": 212,
     "ignite_handoff": 8,
     "multi_cluster": 0,
-    "pool_dormant": 201,
+    "pool_dormant": 200,
     "drop_back": 14
   },
   "clusters": [
     {
       "name": "机器人",
-      "n": 127,
-      "sel": 127
+      "n": 910,
+      "sel": 127,
+      "D": true,
+      "fire_n": 8
     },
     {
       "name": "AI应用",
-      "n": 27,
-      "sel": 27
-    },
-    {
-      "name": "医药医疗",
-      "n": 24,
-      "sel": 24
+      "n": 285,
+      "sel": 27,
+      "D": false,
+      "fire_n": 0
     },
     {
       "name": "商业航天",
-      "n": 23,
-      "sel": 23
-    },
-    {
-      "name": "固态电池",
-      "n": 22,
-      "sel": 22
-    },
-    {
-      "name": "储能",
-      "n": 19,
-      "sel": 19
+      "n": 251,
+      "sel": 23,
+      "D": false,
+      "fire_n": 2
     },
     {
       "name": "电力",
-      "n": 16,
-      "sel": 16
+      "n": 215,
+      "sel": 16,
+      "D": true,
+      "fire_n": 3
+    },
+    {
+      "name": "固态电池",
+      "n": 209,
+      "sel": 22,
+      "D": false,
+      "fire_n": 1
+    },
+    {
+      "name": "医药医疗",
+      "n": 196,
+      "sel": 24,
+      "D": false,
+      "fire_n": 1
+    },
+    {
+      "name": "储能",
+      "n": 185,
+      "sel": 19,
+      "D": false,
+      "fire_n": 2
     },
     {
       "name": "AI硬件",
-      "n": 8,
-      "sel": 8
-    },
-    {
-      "name": "资源品",
-      "n": 8,
-      "sel": 8
+      "n": 165,
+      "sel": 8,
+      "D": false,
+      "fire_n": 0
     },
     {
       "name": "大消费",
-      "n": 6,
-      "sel": 6
+      "n": 112,
+      "sel": 6,
+      "D": false,
+      "fire_n": 2
+    },
+    {
+      "name": "化工材料",
+      "n": 60,
+      "sel": 8,
+      "D": false,
+      "fire_n": 0
     },
     {
       "name": "CPO",
-      "n": 4,
-      "sel": 4
-    },
-    {
-      "name": "半导体",
-      "n": 2,
-      "sel": 2
+      "n": 31,
+      "sel": 4,
+      "D": false,
+      "fire_n": 1
     }
   ],
-  "note": "日更增量20261215(周二): 池级1285→带筛778(存量528+新进候选250)→画像/事件enrich 56只(4路并行·新进49+存量补齐7·pass36/weak20) / weak全量移出101(first29/nf72·含升回卡stale画像拦截) / 强负面闸门0 / 掉档归因106 / 点火移交8→16:15确权 / drop升回67(38+29) / 蓄水池201 / β背景标注随卡 | 2026-12-15: 集群框架从满弓14集群切换为韭研风格板块名，池内661只票已重新归类"
+  "note": "日更增量20261215(周二·branch13韭研集群框架切换重跑): 集群2619→池级1265→带筛774(存量574+新进候选200)→候选200全落蓄水池(业绩排雷124/业绩负无触发74/末日涨停2) / 存量卡按新框架重打集群标(658/661覆盖·untagged 3只出列:002077/920012/002072) / 9模式映射扩展11个新集群名 / weak全量同查移出98(first29/nf69·升回卡stale画像拦截) / 强负面闸门0 / 点火移交8→16:15确权 / drop升回100(first30+nf70·entry重置今日) / 蓄水池200 / 画像批次沿用早晨56只(新进0无需新enrich)",
+  "ladder": [
+    {
+      "board": "电力",
+      "today_count": 8,
+      "today_max_streak": 1,
+      "week_max_streak": 2,
+      "yesterday_count": 7,
+      "trend": [
+        2,
+        4,
+        7,
+        8
+      ],
+      "active_days": 4
+    },
+    {
+      "board": "国产算力",
+      "today_count": 8,
+      "today_max_streak": 1,
+      "week_max_streak": 3,
+      "yesterday_count": 2,
+      "trend": [
+        2,
+        4,
+        2,
+        8
+      ],
+      "active_days": 4
+    },
+    {
+      "board": "机器人",
+      "today_count": 7,
+      "today_max_streak": 1,
+      "week_max_streak": 6,
+      "yesterday_count": 11,
+      "trend": [
+        7,
+        24,
+        13,
+        6,
+        6,
+        11,
+        7
+      ],
+      "active_days": 7
+    },
+    {
+      "board": "大消费",
+      "today_count": 4,
+      "today_max_streak": 1,
+      "week_max_streak": 8,
+      "yesterday_count": 7,
+      "trend": [
+        11,
+        17,
+        5,
+        13,
+        22,
+        7,
+        4
+      ],
+      "active_days": 7
+    },
+    {
+      "board": "AI应用",
+      "today_count": 4,
+      "today_max_streak": 1,
+      "week_max_streak": 3,
+      "yesterday_count": 0,
+      "trend": [
+        5,
+        2,
+        4
+      ],
+      "active_days": 3
+    },
+    {
+      "board": "商业航天",
+      "today_count": 4,
+      "today_max_streak": 1,
+      "week_max_streak": 7,
+      "yesterday_count": 0,
+      "trend": [
+        7,
+        4
+      ],
+      "active_days": 2
+    },
+    {
+      "board": "AI硬件",
+      "today_count": 3,
+      "today_max_streak": 1,
+      "week_max_streak": 2,
+      "yesterday_count": 6,
+      "trend": [
+        4,
+        2,
+        3,
+        6,
+        3
+      ],
+      "active_days": 5
+    },
+    {
+      "board": "半导体",
+      "today_count": 2,
+      "today_max_streak": 1,
+      "week_max_streak": 5,
+      "yesterday_count": 3,
+      "trend": [
+        7,
+        5,
+        7,
+        3,
+        2
+      ],
+      "active_days": 5
+    },
+    {
+      "board": "储能",
+      "today_count": 2,
+      "today_max_streak": 1,
+      "week_max_streak": 1,
+      "yesterday_count": 0,
+      "trend": [
+        2
+      ],
+      "active_days": 1
+    },
+    {
+      "board": "其他",
+      "today_count": 1,
+      "today_max_streak": 1,
+      "week_max_streak": 9,
+      "yesterday_count": 8,
+      "trend": [
+        5,
+        5,
+        6,
+        5,
+        8,
+        8,
+        1
+      ],
+      "active_days": 7
+    },
+    {
+      "board": "医药医疗",
+      "today_count": 1,
+      "today_max_streak": 1,
+      "week_max_streak": 3,
+      "yesterday_count": 0,
+      "trend": [
+        7,
+        1
+      ],
+      "active_days": 2
+    },
+    {
+      "board": "化工材料",
+      "today_count": 1,
+      "today_max_streak": 1,
+      "week_max_streak": 4,
+      "yesterday_count": 0,
+      "trend": [
+        7,
+        1
+      ],
+      "active_days": 2
+    },
+    {
+      "board": "旅游",
+      "today_count": 1,
+      "today_max_streak": 1,
+      "week_max_streak": 2,
+      "yesterday_count": 0,
+      "trend": [
+        8,
+        1
+      ],
+      "active_days": 2
+    },
+    {
+      "board": "DeepSeek",
+      "today_count": 1,
+      "today_max_streak": 1,
+      "week_max_streak": 2,
+      "yesterday_count": 4,
+      "trend": [
+        5,
+        4,
+        1
+      ],
+      "active_days": 3
+    },
+    {
+      "board": "CPO",
+      "today_count": 1,
+      "today_max_streak": 1,
+      "week_max_streak": 1,
+      "yesterday_count": 0,
+      "trend": [
+        1
+      ],
+      "active_days": 1
+    },
+    {
+      "board": "资源品",
+      "today_count": 1,
+      "today_max_streak": 1,
+      "week_max_streak": 1,
+      "yesterday_count": 0,
+      "trend": [
+        1
+      ],
+      "active_days": 1
+    }
+  ],
+  "ladder_date": "2026-12-15"
 }
