@@ -103,6 +103,7 @@ Step 4.5c: ⭐P0硬触发——报告过期兜底（patch1显性化）：检索�
 4. **⭐报告归集必做（12-15补充·老师拍板）**：子代理任务里必须包含归集步骤——`python3 yixue-dashboard/scripts/report_collect.py --exec && cd yixue-dashboard && git add scripts/ _reports/ reports.json && git commit+push`——漏了这步报告库看板不显示（12-15实锤：task漏写归集步 steer补救）
 5. **report_update规范**：轻量版={type:'none', trigger:'V4.7子代理异步补跑中'}；子代理回填后={type:'regenerate', trigger:'4.5c V4.7子代理补跑', prev_date:null, changed_fields:[全部五要素]}
 6. **report.date规范**：轻量版="现场版·待V4.7补跑"；回填后=实际完成日期（禁含"现场版"字样）
+6. **⭐⭐轻量vs全量差异对比闭环（12-15老师拍板）**：V4.7子代理跑完回填后，**必须执行轻量版vs全量版差异对比**——子代理在汇报中输出对比节（轻量版verdict vs 全量版核心结论→差异点→修正建议），主session收到后修正诊断JSON中不足之处。差异类型入账（题材遗漏/基因误判/三源偏差/风险盲区），攒够样本反哺轻量诊断的改进。闭环五步：轻量诊断→触发V4.7→回填五要素→**差异对比修正**→差异类型入账
 7. **触发顺序铁律**：先读工作流原文→轻量模块D→触发子代理→Step 7留档上板——四步缺一不可
 ```
 
