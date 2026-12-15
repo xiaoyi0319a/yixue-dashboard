@@ -1,0 +1,364 @@
+{
+  "stock": "301199 迈赫股份",
+  "date": "2026-12-15",
+  "generated": "个股诊断V1.3-patch17·复诊·main session对话直出",
+  "version": "立体矩阵V0.1 · 诊断V1.3-patch17 · 看板V2",
+  "diagnose_meta": {
+    "snapshot_time": "2026-12-15 14:45",
+    "snapshot_price": 17.63,
+    "snapshot_pct": 0.74,
+    "close": 17.63,
+    "change_pct": 0.74,
+    "market_cap": "32.9亿",
+    "pe_ttm": 52.1,
+    "pb": 1.69,
+    "trigger": "复诊(距上次26天)",
+    "followed_qimen_version": "V4.14",
+    "baseline_ref": "2026-11-19",
+    "prev_diagnose": {
+      "date": "2026-11-19",
+      "direction": "观察档(中性偏强)",
+      "note": "底部区双底回踩/距低+7.3%"
+    },
+    "note": "模式5不变·z=0→1底部抬升·中性偏强·Q3单季改善持续"
+  },
+  "matrix_grid": {
+    "zones": [
+      "底部区",
+      "横盘整理",
+      "放量突破",
+      "主升",
+      "退潮"
+    ],
+    "grades": [
+      "偏多",
+      "偏强",
+      "中性偏强",
+      "无方向",
+      "中性偏弱",
+      "偏弱",
+      "偏空"
+    ],
+    "current": {
+      "z": 1,
+      "g": 2,
+      "label": "横盘整理下沿 × 中性偏强"
+    },
+    "cells": {
+      "0_2": "2026-11-19"
+    },
+    "note": "距低+16.2%过底部区上沿，12-08放量+5.6%后缩量横盘"
+  },
+  "matrix_L0": {
+    "v0": {
+      "value": 1,
+      "grade": "中性偏强",
+      "detail": "金叉段13日+底部抬升+Q3单季改善"
+    },
+    "a_macd": {
+      "value": 1,
+      "detail": "12-08放量阳线柱体改善"
+    },
+    "q_bias": 0,
+    "q_detail": "值符护但死门病星——平",
+    "cell": {
+      "key": "1_2 横盘整理×中性偏强"
+    }
+  },
+  "matrix_L1": {
+    "prototype": {
+      "match": "横盘整理下沿·底部抬升",
+      "score_detail": "距低16.2%/12-08放量+5.6%/换手<1%死水",
+      "full_detail": "11-19后创新低15.17→11-27反弹+8.4%→12-08放量+5.6%→现17.63缩量横盘。底部从16.26抬升到15.17再到16.5+，重心缓慢上移"
+    },
+    "gene": {
+      "pattern": "模式5景气共振(3/5弱·沿用11-19)",
+      "match_detail": "Q3单季+12.4%改善是唯一亮点，延续上次判定无切换触发",
+      "full_detail": "前三季营收-7.2%/归母-35.9%/扣非-43.9%——整体仍差，Q3单季+12.4%降幅收窄转正。模式7(2/5)+模式3(2/6)维持不变。无新公告/事件触发基因重跑"
+    },
+    "report_update": {
+      "type": "none",
+      "trigger": "无历史V4.7报告·子代理异步补跑",
+      "prev_date": null,
+      "changed_fields": []
+    },
+    "report": {
+      "date": "现场版·待V4.7补跑",
+      "standing": "待V4.7全量分析后回填",
+      "plain_qa": {
+        "what": "山东潍坊的机器人自动化装备公司，做汽车焊装生产线+公用动力系统集成。实控人王金平持48.27%。市值32.9亿。",
+        "expensive": "PE52倍(TTM归母年化~6300万)/PB1.69。破发股(低于发行价)。回购均价17.93元托底。",
+        "story": "回购501.67万股(8996万)+Q3单季净利+12.4%改善——产业资本托底+业绩拐点初现。机器人概念真但和天梯热板块弱关联。",
+        "worst": "Q4单季恶化→全年扣非-50%+→回购托底失效→破发加深看15元下方"
+      },
+      "valuation_split": null,
+      "scenarios": null,
+      "weight_ranking": null,
+      "catalysts": null,
+      "falsify": null,
+      "valid_nodes": null
+    }
+  },
+  "matrix_L2": {
+    "active_risks": [
+      "Q4业绩能否延续Q3改善",
+      "换手率<1%死水级",
+      "汽车行业投资下滑"
+    ],
+    "vetoes": [],
+    "extreme_day": false
+  },
+  "fusion": {
+    "direction": "中性偏强",
+    "confidence": "中(回购托底+Q3改善但死水)",
+    "form": "底部抬升缩量横盘",
+    "verdict": "v0(1)×a(1)×q(0)=中性偏强·底部抬升但缺乏燃料"
+  },
+  "pricing": {
+    "target_price": {
+      "sources": [
+        {
+          "source": "基本面估值",
+          "range": "26-35亿",
+          "basis": "2025年归母1.08亿×25-32倍PE(汽车装备行业)"
+        },
+        {
+          "source": "启动特征量度",
+          "range": "21-24元",
+          "basis": "放量过18.15(11-30高)→B型量度18.15+(18.15-15.17)=21.1"
+        },
+        {
+          "source": "翻倍基因先例",
+          "range": "无",
+          "basis": "模式5仅3/5弱匹配——无先例"
+        }
+      ],
+      "overlap_zone": "无明确收敛——源2孤证须放量确认",
+      "divergence_note": "源1居中/源2有条件/源3缺失",
+      "confidence": "低"
+    },
+    "timing": {
+      "timing_window": "等Q4业绩+Q1订单——2027年3-4月年报季是验证窗口",
+      "strength_check": "缩量状态目标价打折",
+      "tail_risk": "汽车投资继续下滑→Q4恶化→回购白托"
+    }
+  },
+  "verdict": {
+    "summary": "迈赫股份26天涨1.1%几乎平盘，但底部在悄悄抬升：双底16.26→新低15.17→12-08放量+5.6%→现17.63。Q3单季净利+12.4%是唯一基本面亮点，回购501万股均价17.93元真金白银托底。死水微澜，等Q4确认改善再加仓。",
+    "dims_oneliner": {
+      "gene": "模式5(3/5弱)沿用——Q3单季+12.4%改善是唯一亮点",
+      "state": "z=0→1底部抬升——距低+7.3%→+16.2%，重心上移",
+      "report": "现场版——V4.7子代理异步补跑",
+      "forecast": "中性偏强——回购托底+Q3改善但死水无燃料"
+    },
+    "key_risk": "Q4恶化→回购白托→破发加深",
+    "tracking": "Q4业绩(2027年3-4月)+12-08放量日能否复制"
+  },
+  "verification": null,
+  "view_gene": {
+    "total_lit": 3,
+    "total_partial": 0,
+    "total_vars": 5,
+    "top_pattern": "模式5景气共振型(3/5弱)",
+    "note": "沿用11-19判定，Q3单季改善延续",
+    "patterns": [
+      {
+        "id": "模式5",
+        "name": "景气共振型",
+        "top": true,
+        "lit_vars": 3,
+        "total_vars": 5,
+        "vars": [
+          {
+            "status": "lit",
+            "name": "Q3单季改善",
+            "evidence": "+12.4%"
+          },
+          {
+            "status": "lit",
+            "name": "现金流改善",
+            "evidence": "前三季8798万vs上年-242万"
+          },
+          {
+            "status": "lit",
+            "name": "回购托底",
+            "evidence": "501万股/8996万/均价17.93"
+          },
+          {
+            "status": "none",
+            "name": "整体业绩正增长",
+            "evidence": "前三季-35.9%"
+          },
+          {
+            "status": "none",
+            "name": "行业景气",
+            "evidence": "汽车投资下滑"
+          }
+        ]
+      }
+    ]
+  },
+  "view_state": {
+    "current_idx": 1,
+    "zones": [
+      {
+        "name": "底部区",
+        "range": "距低点<15%"
+      },
+      {
+        "name": "横盘整理区",
+        "range": "距低15-35%"
+      },
+      {
+        "name": "放量突破区",
+        "range": "放量过平台上沿"
+      },
+      {
+        "name": "主升区",
+        "range": "量价齐升"
+      },
+      {
+        "name": "退潮区",
+        "range": "放量跌破平台"
+      }
+    ],
+    "judgment": [
+      {
+        "dim": "价格位置",
+        "status": "lit",
+        "value": "距低+16.2%",
+        "evidence": "底部抬升过底部区"
+      },
+      {
+        "dim": "量能",
+        "status": "none",
+        "value": "换手<1%",
+        "evidence": "死水级"
+      },
+      {
+        "dim": "题材",
+        "status": "part",
+        "value": "机器人弱关联",
+        "evidence": "天梯机器人7只涨停但没它"
+      },
+      {
+        "dim": "基本面",
+        "status": "part",
+        "value": "Q3单季+12.4%",
+        "evidence": "改善但整体仍差"
+      }
+    ],
+    "transitions": [
+      {
+        "from": "横盘整理",
+        "to": "放量突破",
+        "conditions": [
+          {
+            "text": "放量过18.15",
+            "met": false
+          }
+        ]
+      },
+      {
+        "from": "横盘整理",
+        "to": "底部区",
+        "conditions": [
+          {
+            "text": "跌破15.17",
+            "met": false
+          }
+        ]
+      }
+    ],
+    "note": "底部抬升死水横盘，等Q4确认"
+  },
+  "daily_chain": [
+    {
+      "name": "① MACD底座",
+      "tag": "金叉13日",
+      "output": "大盘金叉+个股底部抬升"
+    },
+    {
+      "name": "② 柱体油门",
+      "tag": "微改善",
+      "output": "12-08放量阳线"
+    },
+    {
+      "name": "③ 奇门修正",
+      "tag": "q=0",
+      "output": "值符护但死门病星——平"
+    },
+    {
+      "name": "④ 合成定级",
+      "tag": "中性偏强",
+      "output": "v0(1)×a(1)×q(0)"
+    },
+    {
+      "name": "⑤ 三源目标价",
+      "tag": "低收敛",
+      "output": "源2孤证21-24须放量"
+    },
+    {
+      "name": "⑥ 对账回填",
+      "tag": "上次11-19判中性偏强",
+      "output": "26天+1.1%实际走平——方向未兑现(平手)"
+    }
+  ],
+  "todo_list": [
+    "Q4业绩确认改善",
+    "12-08放量日能否复制",
+    "V4.7子代理补跑后回填report"
+  ],
+  "history": [
+    {
+      "date": "2026-11-19",
+      "v0": 1,
+      "a_macd": 0,
+      "q_bias": 1,
+      "pred": "观察档(中性偏强)",
+      "actual": "+1.1%/26天",
+      "hit": "平手",
+      "error_type": "待回填",
+      "cell": "0_2"
+    },
+    {
+      "date": "2026-12-15",
+      "v0": 1,
+      "a_macd": 1,
+      "q_bias": 0,
+      "pred": "中性偏强",
+      "actual": "--",
+      "hit": "待回填",
+      "error_type": "待回填",
+      "cell": "1_2"
+    }
+  ],
+  "prev_diagnose": {
+    "prev_z": 0,
+    "prev_g": 2
+  },
+  "timeline": [
+    {
+      "date": "2026-11-19",
+      "type": "diagnose",
+      "event": "首诊：z=0底部区×中性偏强·模式5(3/5弱)",
+      "dims": {
+        "gene": "模式5(3/5)",
+        "state": "z=0底部区",
+        "forecast": "观察档中性偏强",
+        "report": "无"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "type": "diagnose",
+      "event": "复诊：z=1横盘整理×中性偏强·底部抬升",
+      "dims": {
+        "gene": "模式5(3/5)沿用",
+        "state": "z=1横盘整理",
+        "forecast": "中性偏强",
+        "report": "现场版待V4.7"
+      }
+    }
+  ]
+}
