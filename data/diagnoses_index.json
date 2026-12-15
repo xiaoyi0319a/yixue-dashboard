@@ -939,6 +939,18 @@
       "last_zone": "横盘整理",
       "last_gene": "无模式可归",
       "last_grade": "偏弱"
+    },
+    {
+      "code": "688325",
+      "name": "赛微微电",
+      "last_date": "2026-12-15",
+      "count": 1,
+      "dates": [
+        "20261215"
+      ],
+      "last_zone": "横盘整理上沿",
+      "last_gene": "无核心模式匹配",
+      "last_grade": "中性偏弱"
     }
   ]
 }

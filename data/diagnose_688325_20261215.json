@@ -1,0 +1,370 @@
+{
+  "stock": "688325 赛微微电",
+  "date": "2026-12-15",
+  "generated": "个股诊断V1.3-patch17·首诊·main session对话直出",
+  "version": "立体矩阵V0.1 · 诊断V1.3-patch17 · 看板V2",
+  "diagnose_meta": {
+    "snapshot_time": "2026-12-15 14:30",
+    "snapshot_price": 104.6,
+    "snapshot_pct": -4.91,
+    "close": 104.6,
+    "change_pct": -4.91,
+    "market_cap": "90.4亿",
+    "pe_ttm": 136,
+    "pb": 4.2,
+    "trigger": "首诊(无历史档案)",
+    "followed_qimen_version": "V4.14",
+    "baseline_ref": null,
+    "prev_diagnose": null,
+    "note": "无核心模式匹配·z=1上沿临界·中性偏弱·PE136倍买业绩下滑"
+  },
+  "matrix_grid": {
+    "zones": [
+      "底部区",
+      "横盘整理",
+      "放量突破",
+      "主升",
+      "退潮"
+    ],
+    "grades": [
+      "偏多",
+      "偏强",
+      "中性偏强",
+      "无方向",
+      "中性偏弱",
+      "偏弱",
+      "偏空"
+    ],
+    "current": {
+      "z": 1,
+      "g": 4,
+      "label": "横盘整理上沿 × 中性偏弱"
+    },
+    "cells": {},
+    "note": "距低+35.2%近前高-9.4%，回购利好但12-14跌4.9%未确认突破"
+  },
+  "matrix_L0": {
+    "v0": {
+      "value": -1,
+      "grade": "中性偏弱",
+      "detail": "金叉段13日+回购利好但回调"
+    },
+    "a_macd": {
+      "value": -1,
+      "detail": "12-14跌4.9%柱体走弱"
+    },
+    "q_bias": -1,
+    "q_detail": "值符护但死门病星+卖盘利润同宫受阻",
+    "cell": {
+      "key": "1_4 横盘整理×中性偏弱"
+    }
+  },
+  "matrix_L1": {
+    "prototype": {
+      "match": "横盘整理上沿·回调中",
+      "score_detail": "距低35.2%/12-14跌4.9%/回购利好未兑现",
+      "full_detail": "12-12回购+激励双利好刺激，12-14却跌4.9%——利好兑现式回调"
+    },
+    "gene": {
+      "pattern": "无核心模式匹配",
+      "match_detail": "模式5=2/5(毛利+替代)/模式9=2/5(概念+弱关联)/模式2=0/5",
+      "full_detail": "业绩负增长(-19.5%)+扣非-39%+PE136倍——模式5景气共振不成立；无涨停无连板——模式9板块热点不成立；回购+激励是资本运作非业务转型——模式2不成立"
+    },
+    "report_update": {
+      "type": "none",
+      "trigger": "无历史报告·V4.7子代理异步补跑",
+      "prev_date": null,
+      "changed_fields": []
+    },
+    "report": {
+      "date": "现场版·待V4.7补跑",
+      "standing": "待V4.7全量分析后回填",
+      "plain_qa": {
+        "what": "广东模拟芯片设计公司，做电池管理芯片（电池安全/计量/充电管理）。科创板，专精特新小巨人。产品进手机/可穿戴/电动工具。竞品TI/圣邦/中颖。",
+        "expensive": "PE136倍(TTM)/194倍(扣非)买业绩下滑——极贵。90亿市值对应不到5000万利润，估值悬空。",
+        "story": "回购+激励双利好12-12发布——但12-14跌4.9%说明市场不买账。故事=电池管理芯片国产替代+AI端侧需求，但业绩负增长讲不通。",
+        "worst": "业绩继续下滑→PE进一步推高→估值崩塌。扣非-39%趋势不改，90亿市值撑不住。"
+      },
+      "valuation_split": null,
+      "scenarios": null,
+      "weight_ranking": null,
+      "catalysts": null,
+      "falsify": null,
+      "valid_nodes": null
+    }
+  },
+  "matrix_L2": {
+    "active_risks": [
+      "PE136倍估值悬空",
+      "扣非-39%业绩恶化",
+      "回购利好兑现式回调",
+      "科创板流动性风险"
+    ],
+    "vetoes": [
+      "基本面否决——PE194倍(扣非)买扣非-39%"
+    ],
+    "extreme_day": false
+  },
+  "fusion": {
+    "direction": "中性偏弱",
+    "confidence": "中(回购托底但估值压顶)",
+    "form": "横盘整理上沿回调",
+    "verdict": "v0(-1)×a(-1)×q(-1)=中性偏弱·回购利好但市场不买账"
+  },
+  "pricing": {
+    "target_price": {
+      "sources": [
+        {
+          "source": "基本面估值",
+          "range": "无法支撑",
+          "basis": "PE136倍/扣非194倍——否决"
+        },
+        {
+          "source": "启动特征量度",
+          "range": "115.5+38=153.5",
+          "basis": "放量过115.5前高B转C量度(极有条件)"
+        },
+        {
+          "source": "翻倍基因先例",
+          "range": "无",
+          "basis": "无核心模式匹配=无先例"
+        }
+      ],
+      "overlap_zone": "无收敛区间",
+      "divergence_note": "源1否决+源3缺失",
+      "confidence": "极低"
+    },
+    "timing": {
+      "timing_window": "等业绩拐点——扣非转正才是估值修复起点",
+      "strength_check": "目标价打折至无效",
+      "tail_risk": "扣非继续下滑→估值崩塌→腰斩"
+    }
+  },
+  "verdict": {
+    "summary": "赛微微电是PE136倍的电池管理芯片设计公司，毛利52%但扣非-39%——好赛道烂时机。回购+激励双利好12-12发布，12-14跌4.9%——市场用脚投票不认可估值。等业绩拐点再看，现在不值得进场。",
+    "dims_oneliner": {
+      "gene": "无核心模式匹配——业绩下滑+概念一般+估值极高",
+      "state": "z=1上沿临界——回购利好未兑现反回调",
+      "report": "现场版——V4.7子代理异步补跑",
+      "forecast": "中性偏弱——值符护但病星压顶，卖盘利润同宫"
+    },
+    "key_risk": "扣非-39%趋势不改→估值崩塌",
+    "tracking": "扣非增速何时转正+115.5前高是否放量突破"
+  },
+  "verification": null,
+  "view_gene": {
+    "total_lit": 4,
+    "total_partial": 0,
+    "total_vars": 15,
+    "top_pattern": "无核心模式匹配",
+    "note": "模式5=2/5·模式9=2/5——都不够线",
+    "patterns": [
+      {
+        "id": "模式5",
+        "name": "景气共振型",
+        "top": false,
+        "lit_vars": 2,
+        "total_vars": 5,
+        "vars": [
+          {
+            "status": "lit",
+            "name": "高毛利",
+            "evidence": "51.7%"
+          },
+          {
+            "status": "lit",
+            "name": "国产替代",
+            "evidence": "电池管理芯片"
+          },
+          {
+            "status": "none",
+            "name": "业绩正增长",
+            "evidence": "归母-19.5%扣非-39%"
+          },
+          {
+            "status": "none",
+            "name": "行业景气",
+            "evidence": "模拟芯片竞争加剧"
+          },
+          {
+            "status": "none",
+            "name": "龙头地位",
+            "evidence": "TI/圣邦压制"
+          }
+        ]
+      },
+      {
+        "id": "模式9",
+        "name": "板块热点型",
+        "top": false,
+        "lit_vars": 2,
+        "total_vars": 5,
+        "vars": [
+          {
+            "status": "lit",
+            "name": "热点概念",
+            "evidence": "半导体/芯片"
+          },
+          {
+            "status": "lit",
+            "name": "题材可辨认",
+            "evidence": "电池管理=AI端侧上游"
+          },
+          {
+            "status": "none",
+            "name": "涨停连板",
+            "evidence": "无"
+          },
+          {
+            "status": "none",
+            "name": "资金集中",
+            "evidence": "换手一般"
+          },
+          {
+            "status": "none",
+            "name": "板块共振",
+            "evidence": "半导体今日仅2只涨停"
+          }
+        ]
+      }
+    ]
+  },
+  "view_state": {
+    "current_idx": 1,
+    "zones": [
+      {
+        "name": "底部区",
+        "range": "距低点<15%"
+      },
+      {
+        "name": "横盘整理区",
+        "range": "距低15-35%"
+      },
+      {
+        "name": "放量突破区",
+        "range": "放量过平台上沿"
+      },
+      {
+        "name": "主升区",
+        "range": "量价齐升"
+      },
+      {
+        "name": "退潮区",
+        "range": "放量跌破平台"
+      }
+    ],
+    "judgment": [
+      {
+        "dim": "价格位置",
+        "status": "lit",
+        "value": "距低+35.2%",
+        "evidence": "上沿临界"
+      },
+      {
+        "dim": "量能",
+        "status": "part",
+        "value": "换手6.8-9.2%",
+        "evidence": "科创板正常"
+      },
+      {
+        "dim": "题材",
+        "status": "part",
+        "value": "半导体+AI端侧弱关联",
+        "evidence": "无板块共振"
+      },
+      {
+        "dim": "基本面",
+        "status": "none",
+        "value": "扣非-39%",
+        "evidence": "业绩恶化"
+      }
+    ],
+    "transitions": [
+      {
+        "from": "横盘整理",
+        "to": "放量突破",
+        "conditions": [
+          {
+            "text": "放量过115.5",
+            "met": false
+          }
+        ]
+      },
+      {
+        "from": "横盘整理",
+        "to": "退潮",
+        "conditions": [
+          {
+            "text": "跌破77.36",
+            "met": false
+          }
+        ]
+      }
+    ],
+    "note": "上沿临界，回购利好未兑现——等业绩拐点"
+  },
+  "daily_chain": [
+    {
+      "name": "① MACD底座",
+      "tag": "金叉13日",
+      "output": "大盘金叉+个股回调"
+    },
+    {
+      "name": "② 柱体油门",
+      "tag": "走弱",
+      "output": "12-14跌4.9%"
+    },
+    {
+      "name": "③ 奇门修正",
+      "tag": "q=-1",
+      "output": "值符护但死门病星+卖盘利润同宫"
+    },
+    {
+      "name": "④ 合成定级",
+      "tag": "中性偏弱",
+      "output": "v0(-1)×a(-1)×q(-1)"
+    },
+    {
+      "name": "⑤ 三源目标价",
+      "tag": "不收敛",
+      "output": "源1否决+源3缺失"
+    },
+    {
+      "name": "⑥ 对账回填",
+      "tag": "首诊",
+      "output": "待下次点播回填"
+    }
+  ],
+  "todo_list": [
+    "扣非增速何时转正",
+    "115.5前高是否放量突破",
+    "V4.7子代理补跑后回填report"
+  ],
+  "history": [
+    {
+      "date": "2026-12-15",
+      "v0": -1,
+      "a_macd": -1,
+      "q_bias": -1,
+      "pred": "中性偏弱",
+      "actual": "--",
+      "hit": "待回填",
+      "error_type": "待回填",
+      "cell": "1_4"
+    }
+  ],
+  "prev_diagnose": null,
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "type": "diagnose",
+      "event": "首诊：z=1上沿临界×中性偏弱·无核心模式匹配",
+      "dims": {
+        "gene": "无核心模式匹配",
+        "state": "z=1上沿临界",
+        "forecast": "中性偏弱",
+        "report": "现场版待V4.7"
+      }
+    }
+  ]
+}
