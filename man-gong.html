@@ -406,15 +406,42 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
                 '</div>';
         }
 
-        /* ---- V2.0 第一梯队 + 近火观察 ---- */
+        /* ---- V2.0 第一梯队：按板块分组显示 ---- */
         var tiers = d.tiers || {};
         if (tiers.first && tiers.first.length) {
-            html += '<div class="kicker">🥇 第一梯队<span class="cnt">试盘档·可买 · ' + tiers.first.length + '只 · 涨停试盘直进/大阳倍量须带安静窗</span></div>';
-            html += '<div class="elite-grid">' + tiers.first.map(v2Card).join('') + '</div>';
+            html += '<div class="kicker">🥇 第一梯队<span class="cnt">试盘档·可买 · ' + tiers.first.length + '只 · 按板块分组 · 涨停试盘直进/大阳倍量须带安静窗</span></div>';
+            // 按cluster分组
+            var firstByCluster = {};
+            var clusterOrder = [];
+            tiers.first.forEach(function(s) {
+                var c = s.cluster || '其他';
+                if (!firstByCluster[c]) { firstByCluster[c] = []; clusterOrder.push(c); }
+                firstByCluster[c].push(s);
+            });
+            // 按组内数量降序排列板块
+            clusterOrder.sort(function(a, b) { return firstByCluster[b].length - firstByCluster[a].length; });
+            clusterOrder.forEach(function(c) {
+                var stocks = firstByCluster[c];
+                html += '<div style="margin:10px 0 6px;padding:4px 10px;background:rgba(232,196,106,0.08);border-left:3px solid var(--gold);border-radius:0 6px 6px 0;font-size:0.85em;color:var(--gold);font-family:var(--serif);letter-spacing:0.1em">' + c + ' · ' + stocks.length + '只</div>';
+                html += '<div class="elite-grid">' + stocks.map(v2Card).join('') + '</div>';
+            });
         }
+        /* ---- V2.0 近火观察档：按板块分组显示 ---- */
         if (tiers.near_fire && tiers.near_fire.length) {
-            html += '<div class="kicker">⚡ 近火观察档<span class="cnt">万事俱备火柴在手边 · ' + tiers.near_fire.length + '只 · 按量比降序，>0.8最先点火</span></div>';
-            html += '<div class="elite-grid">' + tiers.near_fire.map(v2Card).join('') + '</div>';
+            html += '<div class="kicker">⚡ 近火观察档<span class="cnt">万事俱备火柴在手边 · ' + tiers.near_fire.length + '只 · 按板块分组 · 按量比降序>0.8最先点火</span></div>';
+            var nfByCluster = {};
+            var nfOrder = [];
+            tiers.near_fire.forEach(function(s) {
+                var c = s.cluster || '其他';
+                if (!nfByCluster[c]) { nfByCluster[c] = []; nfOrder.push(c); }
+                nfByCluster[c].push(s);
+            });
+            nfOrder.sort(function(a, b) { return nfByCluster[b].length - nfByCluster[a].length; });
+            nfOrder.forEach(function(c) {
+                var stocks = nfByCluster[c];
+                html += '<div style="margin:10px 0 6px;padding:4px 10px;background:rgba(86,216,228,0.06);border-left:3px solid var(--cyan);border-radius:0 6px 6px 0;font-size:0.85em;color:var(--cyan);font-family:var(--serif);letter-spacing:0.1em">' + c + ' · ' + stocks.length + '只</div>';
+                html += '<div class="elite-grid">' + stocks.map(v2Card).join('') + '</div>';
+            });
         }
 
         /* ---- 旧版三因子精选区（兼容V1数据） ---- */
