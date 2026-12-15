@@ -1,0 +1,300 @@
+{
+  "stock": "300092 科新机电",
+  "date": "2026-12-15",
+  "generated": "个股诊断V1.3-patch17·首诊·main session对话直出",
+  "version": "立体矩阵V0.1 · 诊断V1.3-patch17 · 看板V2",
+  "diagnose_meta": {
+    "snapshot_time": "2026-12-15 13:24",
+    "snapshot_price": 11.2,
+    "snapshot_pct": 2.28,
+    "close": 11.2,
+    "change_pct": 2.28,
+    "market_cap": "30.7亿",
+    "pe_ttm": 73.2,
+    "pb": 2.1,
+    "trigger": "首诊(无历史档案)",
+    "followed_qimen_version": "V4.14",
+    "baseline_ref": null,
+    "prev_diagnose": null,
+    "note": "无模式可归·z=1横盘整理·偏弱·三源不收敛"
+  },
+  "matrix_grid": {
+    "zones": [
+      "底部区",
+      "横盘整理",
+      "放量突破",
+      "主升",
+      "退潮"
+    ],
+    "grades": [
+      "偏多",
+      "偏强",
+      "中性偏强",
+      "无方向",
+      "中性偏弱",
+      "偏弱",
+      "偏空"
+    ],
+    "current": {
+      "z": 1,
+      "g": 5,
+      "label": "横盘整理 × 偏弱"
+    },
+    "cells": {},
+    "note": "距低+17.2%刚过底部区上沿，缩量横盘无突破信号"
+  },
+  "matrix_L0": {
+    "v0": {
+      "value": -2,
+      "grade": "偏弱",
+      "detail": "金叉段第13日背景+个股独立波动无板块"
+    },
+    "a_macd": {
+      "value": -1,
+      "detail": "12-08放量+5.8%后回落，柱体走弱"
+    },
+    "q_bias": -2,
+    "q_detail": "日干坐死门病星+玄武天蓬+生门白虎压",
+    "cell": {
+      "key": "1_5 横盘整理×偏弱"
+    }
+  },
+  "matrix_L1": {
+    "prototype": {
+      "match": "横盘整理·缩量无方向",
+      "score_detail": "距低17.2%/换手1.26%/无试盘",
+      "full_detail": "12-08放量+5.8%后缩量横盘，无涨停无倍量，换手<1.5%死水"
+    },
+    "gene": {
+      "pattern": "无模式可归",
+      "match_detail": "增收不增利+无题材+无资金+无覆盖",
+      "full_detail": "9模式全不匹配：模式5业绩下滑/模式2无转型/模式4并表是负面性质/模式7无周期信号"
+    },
+    "report_update": {
+      "type": "none",
+      "trigger": "无历史报告·V4.7子代理异步补跑",
+      "prev_date": null,
+      "changed_fields": []
+    },
+    "report": {
+      "date": "现场版·待V4.7补跑",
+      "standing": "待V4.7全量分析后回填",
+      "plain_qa": {
+        "what": "四川什邡民营石化装备厂，做反应器/换热器/塔器。林氏三兄弟控制41%。市值30.7亿。",
+        "expensive": "PE73倍买负增长——贵。30.7亿市值买4189万利润+扣非-33%。",
+        "story": "无真故事。10月并表科德孚是对方业绩失败0元补偿股权——被动并表非主动转型。",
+        "worst": "Q4订单下滑+制造业衰退→回归壳价值15-20亿(-35%~-50%)"
+      },
+      "valuation_split": null,
+      "scenarios": null,
+      "weight_ranking": null,
+      "catalysts": null,
+      "falsify": null,
+      "valid_nodes": null
+    }
+  },
+  "matrix_L2": {
+    "active_risks": [
+      "增收不增利",
+      "Q3单季净利-84%",
+      "机构持仓仅0.48%",
+      "无券商覆盖"
+    ],
+    "vetoes": [
+      "基本面否决——PE73倍买负增长"
+    ],
+    "extreme_day": false
+  },
+  "fusion": {
+    "direction": "偏弱",
+    "confidence": "高(三维度同向偏空)",
+    "form": "死水微澜",
+    "verdict": "v0(-2)×a(-1)×q(-2)=偏弱·三重确认无亮点"
+  },
+  "pricing": {
+    "target_price": {
+      "sources": [
+        {
+          "source": "基本面估值",
+          "range": "无法支撑",
+          "basis": "PE73倍买负增长——否决"
+        },
+        {
+          "source": "启动特征量度",
+          "range": "15.5元",
+          "basis": "放量过12.5平台B型量度(极有条件)"
+        },
+        {
+          "source": "翻倍基因先例",
+          "range": "无",
+          "basis": "无模式匹配=无先例"
+        }
+      ],
+      "overlap_zone": "无收敛区间",
+      "divergence_note": "源1否决+源3缺失——仅源2孤证且极有条件",
+      "confidence": "极低"
+    },
+    "timing": {
+      "timing_window": "无明确窗口——死水等激活",
+      "strength_check": "目标价打折至无效",
+      "tail_risk": "制造业衰退→壳价值回归15-20亿"
+    }
+  },
+  "verdict": {
+    "summary": "科新机电是增收不增利的石化装备壳，PE73倍买负增长，翻倍基因9模式全不匹配。12.5平台上沿放量突破才有B型量度空间，不突破就是死水。不值得关注。",
+    "dims_oneliner": {
+      "gene": "无模式可归——9模式全不匹配",
+      "state": "z=1横盘整理——死水微澜换手<1.5%",
+      "report": "现场版——V4.7子代理异步补跑",
+      "forecast": "偏弱——三重确认日干死门病星"
+    },
+    "key_risk": "壳价值回归——15-20亿(-35%~-50%)",
+    "tracking": "12.5元平台上沿——不放量突破不值得再看"
+  },
+  "verification": null,
+  "view_gene": {
+    "total_lit": 0,
+    "total_partial": 0,
+    "total_vars": 5,
+    "top_pattern": "无模式可归",
+    "note": "9模式全不匹配",
+    "patterns": []
+  },
+  "view_state": {
+    "current_idx": 1,
+    "zones": [
+      {
+        "name": "底部区",
+        "range": "距低点<15%"
+      },
+      {
+        "name": "横盘整理区",
+        "range": "距低15-30%缩量横盘"
+      },
+      {
+        "name": "放量突破区",
+        "range": "放量过平台上沿"
+      },
+      {
+        "name": "主升区",
+        "range": "量价齐升"
+      },
+      {
+        "name": "退潮区",
+        "range": "放量跌破平台"
+      }
+    ],
+    "judgment": [
+      {
+        "dim": "价格位置",
+        "status": "lit",
+        "value": "距低+17.2%",
+        "evidence": "刚过底部区上沿"
+      },
+      {
+        "dim": "量能",
+        "status": "lit",
+        "value": "换手1.26%",
+        "evidence": "死水无资金"
+      },
+      {
+        "dim": "题材",
+        "status": "none",
+        "value": "无热点关联",
+        "evidence": "核电/石化非当前热点"
+      },
+      {
+        "dim": "基本面",
+        "status": "none",
+        "value": "扣非-33%",
+        "evidence": "主业萎缩"
+      }
+    ],
+    "transitions": [
+      {
+        "from": "横盘整理",
+        "to": "放量突破",
+        "conditions": [
+          {
+            "text": "放量过12.5",
+            "met": false
+          }
+        ]
+      },
+      {
+        "from": "横盘整理",
+        "to": "退潮",
+        "conditions": [
+          {
+            "text": "跌破9.56",
+            "met": false
+          }
+        ]
+      }
+    ],
+    "note": "死水微澜，无方向无资金无题材"
+  },
+  "daily_chain": [
+    {
+      "name": "① MACD底座",
+      "tag": "金叉13日",
+      "output": "大盘金叉段+个股死水"
+    },
+    {
+      "name": "② 柱体油门",
+      "tag": "走弱",
+      "output": "12-08放量后回落"
+    },
+    {
+      "name": "③ 奇门修正",
+      "tag": "q=-2",
+      "output": "死门病星+玄武天蓬+生门白虎"
+    },
+    {
+      "name": "④ 合成定级",
+      "tag": "偏弱",
+      "output": "v0(-2)×a(-1)×q(-2)=偏弱"
+    },
+    {
+      "name": "⑤ 三源目标价",
+      "tag": "不收敛",
+      "output": "源1否决+源3缺失"
+    },
+    {
+      "name": "⑥ 对账回填",
+      "tag": "首诊",
+      "output": "待下次点播回填"
+    }
+  ],
+  "todo_list": [
+    "不值得关注",
+    "V4.7子代理补跑后回填report五要素"
+  ],
+  "history": [
+    {
+      "date": "2026-12-15",
+      "v0": -2,
+      "a_macd": -1,
+      "q_bias": -2,
+      "pred": "偏弱",
+      "actual": "--",
+      "hit": "待回填",
+      "error_type": "待回填",
+      "cell": "1_5"
+    }
+  ],
+  "prev_diagnose": null,
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "type": "diagnose",
+      "event": "首诊：z=1横盘整理×偏弱·无模式可归",
+      "dims": {
+        "gene": "无模式可归",
+        "state": "z=1横盘整理",
+        "forecast": "偏弱",
+        "report": "现场版待V4.7"
+      }
+    }
+  ]
+}

@@ -915,6 +915,30 @@
       "last_zone": "底部区",
       "last_gene": "模式9游资情绪驱动型(3/5约60%边缘归属)",
       "last_grade": "中性偏强"
+    },
+    {
+      "code": "300488",
+      "name": "恒锋工具",
+      "last_date": "2026-12-15",
+      "count": 1,
+      "dates": [
+        "20261215"
+      ],
+      "last_zone": "横盘整理",
+      "last_gene": "模式5",
+      "last_grade": "中性偏弱"
+    },
+    {
+      "code": "300092",
+      "name": "科新机电",
+      "last_date": "2026-12-15",
+      "count": 1,
+      "dates": [
+        "20261215"
+      ],
+      "last_zone": "横盘整理",
+      "last_gene": "无模式可归",
+      "last_grade": "偏弱"
     }
   ]
 }

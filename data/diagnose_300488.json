@@ -1,0 +1,332 @@
+{
+  "stock": "300488 恒锋工具",
+  "date": "2026-12-15",
+  "generated": "个股诊断V1.3-patch17·首诊·main session对话直出",
+  "version": "立体矩阵V0.1 · 诊断V1.3-patch17 · 看板V2",
+  "diagnose_meta": {
+    "snapshot_time": "2026-12-15 13:24",
+    "snapshot_price": 33.63,
+    "snapshot_pct": 2.53,
+    "close": 33.63,
+    "change_pct": 2.53,
+    "market_cap": "64.3亿",
+    "pe_ttm": 38.5,
+    "pb": 3.2,
+    "trigger": "首诊(无历史档案)",
+    "followed_qimen_version": "V4.14",
+    "baseline_ref": null,
+    "prev_diagnose": null,
+    "note": "模式5景气共振4/5·z=1横盘整理·中性偏弱·三源收敛42-50须放量破39.28"
+  },
+  "matrix_grid": {
+    "zones": [
+      "底部区",
+      "横盘整理",
+      "放量突破",
+      "主升",
+      "退潮"
+    ],
+    "grades": [
+      "偏多",
+      "偏强",
+      "中性偏强",
+      "无方向",
+      "中性偏弱",
+      "偏弱",
+      "偏空"
+    ],
+    "current": {
+      "z": 1,
+      "g": 3,
+      "label": "横盘整理 × 中性偏弱"
+    },
+    "cells": {},
+    "note": "距低+19.8%已过底部区，12-09放量大跌后12-11缩量企稳，等方向"
+  },
+  "matrix_L0": {
+    "v0": {
+      "value": -1,
+      "grade": "中性偏弱",
+      "detail": "金叉段第13日背景+个股缩量企稳+卖压释放"
+    },
+    "a_macd": {
+      "value": 0,
+      "detail": "12-09大跌后柱体收敛"
+    },
+    "q_bias": -1,
+    "q_detail": "值符护但病星死门压顶;卖盘利润同宫受阻",
+    "cell": {
+      "key": "1_3 横盘整理×中性偏弱"
+    }
+  },
+  "matrix_L1": {
+    "prototype": {
+      "match": "横盘整理·缩量企稳",
+      "score_detail": "距低19.8%/缩量16%/均线修复中",
+      "full_detail": "12-09/10放量大跌(换手23%/21%)→12-11起缩量企稳(16%)——卖压释放但无新资金"
+    },
+    "gene": {
+      "pattern": "模式5景气共振型(4/5)",
+      "match_detail": "刀具国产替代+营收+17%/净利+47%/毛利48%",
+      "full_detail": "模式5四要素点亮：行业景气+业绩验证+国产替代+高毛利；缺龙头市占率公开数据"
+    },
+    "report_update": {
+      "type": "none",
+      "trigger": "无历史报告·V4.7子代理异步补跑",
+      "prev_date": null,
+      "changed_fields": []
+    },
+    "report": {
+      "date": "现场版·待V4.7补跑",
+      "standing": "待V4.7全量分析后回填",
+      "plain_qa": {
+        "what": "浙江民营刀具厂，做精密复杂刃量具和高效刀具，服务汽车/航空/模具制造业。刀具三剑客之一（华锐精密/欧科亿/恒锋），体量最小但毛利率最高。",
+        "expensive": "PE38.5倍，刀具行业均值35-45倍——合理区间内，无低估溢价。64亿市值对应1.67亿利润，估值公道。",
+        "story": "国产替代真故事——刀具是制造业刚需，进口替代空间大。但64亿市值已部分定价，预期差在于增速47%能否持续超预期。",
+        "worst": "制造业衰退+刀具价格战——Q4订单下滑则估值下修到30倍PE=50亿市值（-22%）"
+      },
+      "valuation_split": null,
+      "scenarios": null,
+      "weight_ranking": null,
+      "catalysts": null,
+      "falsify": null,
+      "valid_nodes": null
+    }
+  },
+  "matrix_L2": {
+    "active_risks": [
+      "制造业衰退风险",
+      "刀具价格战",
+      "放量突破失败继续横盘"
+    ],
+    "vetoes": [],
+    "extreme_day": false
+  },
+  "fusion": {
+    "direction": "中性偏弱",
+    "confidence": "中(值符护但生门受阻)",
+    "form": "高位回落缩量企稳箱体",
+    "verdict": "v0(-1)×a(0)×q(-1)=中性偏弱·值符护底但病星压顶，卖盘利润同宫受阻"
+  },
+  "pricing": {
+    "target_price": {
+      "sources": [
+        {
+          "source": "基本面估值",
+          "range": "58-75亿(35-45倍PE×1.67亿)",
+          "basis": "刀具行业均值"
+        },
+        {
+          "source": "启动特征量度",
+          "range": "50.5元",
+          "basis": "放量过39.28后B转C 1:1量度"
+        },
+        {
+          "source": "翻倍基因先例",
+          "range": "42-56元",
+          "basis": "模式5底部1.5-2倍(n=底部28元)"
+        }
+      ],
+      "overlap_zone": "42-50元(+25%~+49%)·前提=放量突破39.28",
+      "divergence_note": "三源有条件收敛——源1居中无溢价，源2源3须放量突破为前提",
+      "confidence": "中(有前提条件)"
+    },
+    "timing": {
+      "timing_window": "等量能选择方向——放量日即突破窗口",
+      "strength_check": "缩量状态三源目标价打折——须放量确认后才生效",
+      "tail_risk": "制造业衰退超预期→估值下修至30倍"
+    }
+  },
+  "verdict": {
+    "summary": "恒锋工具是刀具国产替代的优等生，业绩+47%毛利48%估值公道。但64亿市值已price in合理区间，39.28前高不过就是28-39横盘磨。放量过39.28三源打开42-50；缩量磨不值得持仓等。",
+    "dims_oneliner": {
+      "gene": "模式5景气共振4/5——国产替代+业绩47%+毛利48%",
+      "state": "z=1横盘整理——放量跌缩量稳，卖压释放无新资金",
+      "report": "现场版——V4.7子代理异步补跑",
+      "forecast": "中性偏弱——值符护底但病星死门压顶"
+    },
+    "key_risk": "放量突破39.28失败→继续28-39箱体磨人",
+    "tracking": "39.28前高+量能——放量过=三源打开，缩量磨=观望"
+  },
+  "verification": null,
+  "view_gene": {
+    "total_lit": 4,
+    "total_partial": 0,
+    "total_vars": 5,
+    "top_pattern": "模式5景气共振型",
+    "note": "刀具国产替代+业绩三重验证",
+    "patterns": [
+      {
+        "id": "模式5",
+        "name": "景气共振型",
+        "top": true,
+        "lit_vars": 4,
+        "total_vars": 5,
+        "vars": [
+          {
+            "status": "lit",
+            "name": "行业景气上行",
+            "evidence": "刀具国产替代+制造业复苏"
+          },
+          {
+            "status": "lit",
+            "name": "业绩验证",
+            "evidence": "前三季净利+47%"
+          },
+          {
+            "status": "lit",
+            "name": "高毛利溢价",
+            "evidence": "毛利率48%"
+          },
+          {
+            "status": "lit",
+            "name": "国产替代逻辑",
+            "evidence": "刀具进口替代空间大"
+          },
+          {
+            "status": "none",
+            "name": "龙头市占率",
+            "evidence": "无公开市占率数据"
+          }
+        ]
+      }
+    ]
+  },
+  "view_state": {
+    "current_idx": 1,
+    "zones": [
+      {
+        "name": "底部区",
+        "range": "距低点<15%"
+      },
+      {
+        "name": "横盘整理区",
+        "range": "距低15-30%缩量横盘"
+      },
+      {
+        "name": "放量突破区",
+        "range": "放量过平台上沿"
+      },
+      {
+        "name": "主升区",
+        "range": "量价齐升"
+      },
+      {
+        "name": "退潮区",
+        "range": "放量跌破平台"
+      }
+    ],
+    "judgment": [
+      {
+        "dim": "价格位置",
+        "status": "lit",
+        "value": "距低+19.8%",
+        "evidence": "已过底部区"
+      },
+      {
+        "dim": "量能",
+        "status": "lit",
+        "value": "缩量16%",
+        "evidence": "卖压释放无新资金"
+      },
+      {
+        "dim": "均线",
+        "status": "part",
+        "value": "修复中",
+        "evidence": "大跌后短期均线走平"
+      },
+      {
+        "dim": "题材",
+        "status": "part",
+        "value": "刀具→机器人弱关联",
+        "evidence": "无板块共振"
+      }
+    ],
+    "transitions": [
+      {
+        "from": "横盘整理",
+        "to": "放量突破",
+        "conditions": [
+          {
+            "text": "放量过39.28",
+            "met": false
+          }
+        ]
+      },
+      {
+        "from": "横盘整理",
+        "to": "退潮",
+        "conditions": [
+          {
+            "text": "跌破28.08",
+            "met": false
+          }
+        ]
+      }
+    ],
+    "note": "高位回落企稳，等量能选择方向"
+  },
+  "daily_chain": [
+    {
+      "name": "① MACD底座",
+      "tag": "金叉13日",
+      "output": "大盘金叉段+个股缩量企稳"
+    },
+    {
+      "name": "② 柱体油门",
+      "tag": "收敛",
+      "output": "12-09大跌后柱体收敛"
+    },
+    {
+      "name": "③ 奇门修正",
+      "tag": "q=-1",
+      "output": "值符护但病星死门，卖盘利润同宫"
+    },
+    {
+      "name": "④ 合成定级",
+      "tag": "中性偏弱",
+      "output": "v0(-1)×a(0)×q(-1)=中性偏弱"
+    },
+    {
+      "name": "⑤ 三源目标价",
+      "tag": "42-50有条件",
+      "output": "须放量过39.28为前提"
+    },
+    {
+      "name": "⑥ 对账回填",
+      "tag": "首诊",
+      "output": "待下次点播回填"
+    }
+  ],
+  "todo_list": [
+    "盯39.28前高+量能",
+    "V4.7子代理补跑后回填report五要素"
+  ],
+  "history": [
+    {
+      "date": "2026-12-15",
+      "v0": -1,
+      "a_macd": 0,
+      "q_bias": -1,
+      "pred": "中性偏弱",
+      "actual": "--",
+      "hit": "待回填",
+      "error_type": "待回填",
+      "cell": "1_3"
+    }
+  ],
+  "prev_diagnose": null,
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "type": "diagnose",
+      "event": "首诊：z=1横盘整理×中性偏弱",
+      "dims": {
+        "gene": "模式5景气共振4/5",
+        "state": "z=1横盘整理",
+        "forecast": "中性偏弱",
+        "report": "现场版待V4.7"
+      }
+    }
+  ]
+}
