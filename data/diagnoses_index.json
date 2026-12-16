@@ -812,6 +812,18 @@
       "last_zone": "底部区",
       "last_gene": "模式5约60%",
       "last_grade": "中性偏弱"
+    },
+    {
+      "code": "301275",
+      "name": "汉朔科技",
+      "last_date": "20261216",
+      "count": 1,
+      "dates": [
+        "20261216"
+      ],
+      "last_zone": "横盘整理(z=1)",
+      "last_gene": "模式5景气共振型",
+      "last_grade": "中性偏弱"
     }
   ]
 }
