@@ -363,7 +363,13 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
 
 
         /* ---- 集群统计条：天梯数据驱动（涨停数/连板强度/增减趋势） ---- */
-        var ladder = d.ladder || [];
+        // ⭐12-16修正：标题承诺"按强弱分排序"，但原始ladder数组是按时涨停家数降序的——
+        // 这里统一按强弱分重排（平分再看家数/最高连板），与第一梯队的cluster_strength排序同源
+        var ladder = (d.ladder || []).slice().sort(function(a, b) {
+            return (b.strength_score || 0) - (a.strength_score || 0)
+                || (b.today_count || 0) - (a.today_count || 0)
+                || (b.week_max_streak || 0) - (a.week_max_streak || 0);
+        });
         if (ladder.length) {
             var ladderChips = ladder.map(function(item, idx) {
                 var delta = item.today_count - item.yesterday_count;
@@ -460,7 +466,8 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
             });
             // 按cluster强弱分排序（天梯数据驱动），无票的板块排最后
             var csMap = d.cluster_strength || {};
-            var ladderBoards = (d.ladder || []).map(function(x) { return x.board; });
+            // Top8热点同样取强弱分排序后的前8（与上方天梯chip条同源）
+            var ladderBoards = ladder.map(function(x) { return x.board; });
             clusterOrder.sort(function(a, b) {
                 var sa = csMap[a] !== undefined ? csMap[a] : -999;
                 var sb = csMap[b] !== undefined ? csMap[b] : -999;
