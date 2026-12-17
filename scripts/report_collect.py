@@ -134,7 +134,14 @@ def main():
         existing = by_code.get(code)
         need_json = existing is None or str(existing.get('date', '')) < date
         dst_md = os.path.join(DST, f'{code}.md')
-        need_md = not os.path.exists(dst_md)
+        # 同code出新报告时须同步刷新正文（旧逻辑只新建不刷新，导致页面渲染旧报告配新日期卡）
+        # 判定依据=目的文件YAML头date vs 源文件date，不依赖need_json（JSON可能已被上一轮先行更新）
+        need_md = True
+        if os.path.exists(dst_md):
+            head = open(dst_md, encoding='utf-8', errors='ignore').read(2048)
+            m = re.search(r'^date:\s*["\']?([\d-]{8,10})', head, re.M)
+            dst_date = m.group(1) if m else '0000-00-00'
+            need_md = dst_date < date
         if need_json or need_md:
             actions.append((code, date, f, need_md, need_json,
                             existing.get('date') if existing else None))
