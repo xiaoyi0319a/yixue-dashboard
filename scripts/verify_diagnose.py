@@ -156,6 +156,15 @@ def check_schema(d, errs):
         for k in ("gene", "state", "report", "forecast"):
             if not dim.get(k):
                 errs.append(f"schema:verdict.dims_oneliner缺{k}")
+    # ⭐12-17看板渲染契约完整性（老师拍板：回填/诊断收尾必检——黄框'--'事故防线
+    # 事故=688315再诊verdict重建dict时漏key_risk/tracking+tp.confidence,前端verdict-risk-track与重叠区置信度双双渲染'--'）
+    if not vd.get("key_risk"):
+        errs.append("schema:verdict.key_risk空（前端⚠️风险轨渲染'--'，看板渲染契约）")
+    if not vd.get("tracking"):
+        errs.append("schema:verdict.tracking空（前端📌跟踪轨渲染'--'，看板渲染契约）")
+    tp = d.get("pricing", {}).get("target_price", {})
+    if tp and tp.get("sources") and not tp.get("confidence"):
+        errs.append("schema:pricing.target_price.confidence空（前端重叠区'置信度：--'，看板渲染契约）")
 
 
 def check_consistency(d, errs):
