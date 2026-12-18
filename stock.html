@@ -21,7 +21,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hira
 .tab.active{color:#58a6ff;border-bottom-color:#58a6ff}
 .tab .dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px}
 .tab .dot.g{background:#3fb950}.tab .dot.b{background:#58a6ff}.tab .dot.o{background:#d29922}.tab .dot.p{background:#bc8cff}.tab .dot.r{background:#f85149}
-.view{display:none;max-width:1280px;margin:0 auto;padding:20px}
+.view{display:none;max-width:1280px;margin:0 auto;padding:20px 24px}
 .view.active{display:block}
 
 .card{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:14px;margin-bottom:12px}
@@ -153,6 +153,16 @@ td{color:#c9d1d9}
 .todo-list li{margin-left:16px}
 .hit-yes{color:#3fb950;font-weight:700}.hit-no{color:#f85149;font-weight:700}
 .hit-half{color:#d29922;font-weight:600}.hit-na{color:#484f58}
+
+/* ===== ⭐12-18排版统一：字号阶梯+容器对齐（老师'字大大小小/框宽度不齐'拍板） =====
+字号阶梯：页面标题19 > 卡标题13 = 核心裁决13 > 正文12 > 辅助11 > 微型10/9；动态渲染块必须落进阶梯，禁裸奔16px默认 */
+#verdict-summary{font-size:13px;line-height:1.9}
+#verdict-compare{font-size:12px;line-height:1.7}
+#verdict-dims div{font-size:12px}
+#timeline-detail{font-size:12px}
+#report-body{font-size:12px}
+.detail{font-size:12px}
+#diagStatus{font-size:12px}
 </style>
 </head>
 <body>
@@ -193,7 +203,7 @@ td{color:#c9d1d9}
   </div>
 
   <!-- ⭐诊断综合结论（V1.3——四维度独立输出后按逻辑合成，置顶=诊断报告核心） -->
-  <div id="verdict-card" style="margin:16px 24px 0;padding:14px;background:#1c2129;border:1px solid #58a6ff44;border-radius:10px;display:none">
+  <div id="verdict-card" style="margin:0 0 14px;padding:14px;background:#1c2129;border:1px solid #58a6ff44;border-radius:10px;display:none">
     <div style="color:#58a6ff;font-weight:700;font-size:13px;margin-bottom:8px">📋 诊断综合结论</div>
     <div id="verdict-summary" style="color:#c9d1d9;font-size:12px;line-height:1.8"></div>
     <div id="verdict-dims" style="margin-top:10px;padding-top:10px;border-top:1px solid #30363d"></div>
@@ -202,7 +212,7 @@ td{color:#c9d1d9}
   </div>
 
   <!-- ⭐timeline 事件链置顶（V1.2调整：事件链=整个事件的状态脉络[时间维度]，矩阵图=当下状态[空间维度]） -->
-  <div id="timeline-section" style="margin:16px 0 0;padding:0 24px">
+  <div id="timeline-section" style="margin:14px 0 0;padding:0">
     <div class="section-label">⏱ 事件链<span style="font-size:10px;color:#484f58;margin-left:8px">点击节点展开四维度判断</span></div>
     <div id="timeline-track" style="display:flex;gap:0;overflow-x:auto;padding:16px 0 8px;position:relative">
       <div style="color:#484f58;font-size:12px;padding:20px">加载中...</div>
@@ -213,7 +223,7 @@ td{color:#c9d1d9}
   <div class="matrix-grid-wrap" id="mg-grid-wrap" style="display:none"><div class="matrix-grid" id="mg-grid" style="grid-template-columns:80px repeat(5,1fr)"></div></div>
 
 <!-- ⭐三源目标价详情（V1.2-patch3——默认直接展开露出，verdict已写核心目标价故删摘要条） -->
-  <div id="mg-pricing-detail" style="margin:12px 24px 0;display:block">
+  <div id="mg-pricing-detail" style="margin:14px 0 0;display:block">
     <div class="card" style="margin-bottom:10px">
       <div class="card-title">🎯 三源目标价</div>
       <div id="mg-tp-sources"></div>
