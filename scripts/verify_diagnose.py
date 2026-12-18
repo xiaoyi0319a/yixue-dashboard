@@ -148,6 +148,12 @@ def check_schema(d, errs):
     pr = d.get("prev_diagnose")
     if pr is not None and not isinstance(pr.get("prev_z"), int):
         errs.append("schema:prev_diagnose缺prev_z数值")
+    # ⭐12-18复诊diff对象断言（12-18实锤：对比上次诊断条只有标题没有内容——前端renderCompare读p.zone/gene/grade/target_price/timing的{prev,current,changed},prev_diagnose只留date/direction/note时渲染空条=对比栏形同虚设）
+    if pr is not None and isinstance(pr.get("prev_z"), int):
+        for k in ("zone", "gene", "grade", "target_price", "timing"):
+            o = pr.get(k)
+            if not isinstance(o, dict) or "prev" not in o or "current" not in o:
+                errs.append(f"schema:prev_diagnose.{k}缺diff对象(prev/current)——对比上次诊断条将无内容渲染")
     vd = d.get("verdict", {})
     if not vd.get("summary"):
         errs.append("schema:verdict.summary空")
