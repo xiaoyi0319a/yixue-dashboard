@@ -499,13 +499,21 @@ function renderCompare(){
   if(!p||!p.date){bar.style.display='none';return}
   const daysAgo=p.days_ago??(()=>{const pd=s=>{if(!s)return null;if(/^\d{8}$/.test(s))return new Date(+s.slice(0,4),+s.slice(4,6)-1,+s.slice(6,8));return new Date(s)};const a=pd(D.date)||new Date();const b=pd(p.date);return b?Math.max(0,Math.round((a-b)/86400000)):'--'})();
   bar.style.display='block';
-  const item=(label,o)=>{
-    if(!o)return'';
-    const c=o.changed;
-    return `<span style="margin-right:18px">${label}：<b style="color:${c?'#d29922':'#8b949e'}">${o.prev} → ${o.current}${c?' 🆕':''}</b></span>`;
+  const changedLines=[];const sameBits=[];
+  const add=(label,o)=>{
+    if(!o)return;
+    const base=`${label}：<b style="color:#c9d1d9">${o.prev} → ${o.current}</b>`;
+    if(o.changed){
+      changedLines.push(`<div style="padding:3px 0"><span style="color:#d29922;font-weight:700">🆕 变了·</span>${base}${o.note?`<div style="color:#8b949e;font-size:11px;margin:2px 0 0 52px;line-height:1.7">└ ${o.note}</div>`:''}</div>`);
+    }else{
+      sameBits.push(`<span style="margin-right:16px">${label}：<b style="color:#8b949e">${o.current}</b></span>`);
+    }
   };
-  const inds=(p.indicators||[]).filter(i=>i.changed).map(i=>`<span style="margin-right:12px;color:#d29922">${i.name} ${i.prev}→${i.current}（${i.delta}）</span>`).join('');
-  bar.innerHTML=`<span style="color:#58a6ff;font-weight:700;margin-right:14px">对比上次诊断（${daysAgo}天前 @${p.date}）</span>${item('区间定位',p.zone)}${item('翻倍基因',p.gene)}${item('力量定级',p.grade)}${item('目标价区间',p.target_price)}${item('时机窗口',p.timing)}${inds}${p.summary?`<div style="margin-top:6px;color:#8b949e">${p.summary}</div>`:''}`;
+  add('区间定位',p.zone);add('翻倍基因',p.gene);add('力量定级',p.grade);add('目标价区间',p.target_price);add('时机窗口',p.timing);
+  const inds=(p.indicators||[]).filter(i=>i.changed).map(i=>`<div style="padding:3px 0"><span style="color:#d29922;font-weight:700">🆕 变了·</span>${i.name} ${i.prev}→${i.current}（${i.delta}）</div>`).join('');
+  const sameRow=sameBits.length?`<div style="padding:3px 0;color:#8b949e">没变的：${sameBits.join('')}</div>`:'';
+  const sum=p.summary?`<div style="margin-top:8px;color:#c9d1d9;line-height:1.9;border-top:1px dashed #30363d;padding-top:8px">${p.summary}</div>`:'';
+  bar.innerHTML=`<div style="color:#58a6ff;font-weight:700;margin-bottom:6px">对比上次诊断（${daysAgo}天前 @${p.date}）</div>${changedLines.join('')}${inds}${sameRow}${sum}`;
 }
 
 /* ===== ⭐诊断综合结论渲染（V1.3） ===== */
