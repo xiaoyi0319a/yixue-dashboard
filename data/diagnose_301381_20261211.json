@@ -513,10 +513,37 @@
   ],
   "prev_diagnose": {
     "date": "2026-12-09",
+    "days_ago": 2,
     "direction": "中性偏弱",
-    "note": "上次判中性偏弱:MA20守=磨平台破看MA60;本次g=3无方向(大盘首放+融资转正+卖盘空亡)",
+    "note": "上次判中性偏弱:MA20守=磨平台;期间12-10实际+0.74%(0带)→误判记账(已回填)",
     "prev_z": 1,
-    "prev_g": 4
+    "prev_g": 4,
+    "zone": {
+      "prev": "横盘整理(z=1·C型二波回踩)",
+      "current": "横盘整理(z=1·贴线)",
+      "changed": false
+    },
+    "gene": {
+      "prev": "模式5(主)+模式3(弱)·12-09判定",
+      "current": "模式5(主)+模式3(弱)·沿用",
+      "changed": false
+    },
+    "grade": {
+      "prev": "中性偏弱(g=4)",
+      "current": "无方向(g=3)",
+      "changed": true
+    },
+    "target_price": {
+      "prev": "26-33元",
+      "current": "26-33元",
+      "changed": false
+    },
+    "timing": {
+      "prev": "12月底-1月催化窗",
+      "current": "12月底-1月催化窗",
+      "changed": false
+    },
+    "summary": "🆕g4→g3:大盘红柱首放+融资转正+卖盘空亡;schema补齐重诊"
   },
   "timeline": [
     {
