@@ -54,6 +54,13 @@ def main():
         if a and not (a.get("grade") or a.get("forecast")):
             print(f"  ❌ fail: accel块缺grade/forecast——实测键={sorted(a.keys())}，渲染端将显示undefined（12-18事故同款）")
             sys.exit(1)
+        # ⭐12-18 fail（九字段实锤）：nine_fields.cal_A/cal_B/cal_C断供拦截——11-26起生产端calibration改字符串格式后
+        # 九字段三件套漏写，渲染端'cal_A: undefined/cal_B: undefined'上板（老师12-18第二处实锤）
+        nf = data.get("nine_fields") or {}
+        miss = [k for k in ("cal_A", "cal_B", "cal_C") if nf.get(k) in (None, "")]
+        if miss:
+            print(f"  ❌ fail: nine_fields缺{miss}——渲染端将显示undefined（12-18九字段事故同款）")
+            sys.exit(1)
         sys.exit(0)
 
     # 错误分组报告

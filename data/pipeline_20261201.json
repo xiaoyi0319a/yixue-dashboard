@@ -179,7 +179,10 @@
     "panjun_power": 3,
     "final_grade": 3,
     "deep_water_conf": "low",
-    "market_regime": "unclear（z=0·n=2样本不足8·结构判定攒样本中）"
+    "market_regime": "unclear（z=0·n=2样本不足8·结构判定攒样本中）",
+    "cal_A": "有",
+    "cal_B": "无",
+    "cal_C": "无"
   },
   "adjust": {
     "note": "深水低置信双注（§2.10-b·DIF-40.15≤-5方向档照出）+组合(v₀=+3,a总=0,C维持)=路径归因统计表无此组合→标注'新组合待验证'（深水C维持家族11-20⚠️/11-23❌/11-25❌警示·11-05例外✅·今日regime=多段初段优于段中噪音区）——判语保守化不压级"

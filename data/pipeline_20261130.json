@@ -178,7 +178,10 @@
     "panjun_power": 3,
     "final_grade": 3,
     "deep_water_conf": "low",
-    "market_regime": "unclear"
+    "market_regime": "unclear",
+    "cal_A": "有",
+    "cal_B": "无",
+    "cal_C": "无"
   },
   "adjust": {
     "note": "深水低置信双注（§2.10-b方向档照出）+SURG-A A1急变前夜保护（-S）+组合(v₀=+3,a总=0,C维持)=路径归因统计表新组合待验证（方向全押底座·深水家族11-20⚠️/11-25❌警示——判语保守化不压级）"

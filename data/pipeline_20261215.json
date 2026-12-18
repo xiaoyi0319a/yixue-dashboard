@@ -541,7 +541,10 @@
     "final_grade": 2,
     "v_final": 2,
     "market_regime": "unclear（z=+0.66·n=8）",
-    "hedge_zero": false
+    "hedge_zero": false,
+    "cal_A": "无",
+    "cal_B": "无",
+    "cal_C": "无"
   },
   "adjust": {
     "note": "4.8组合查表：(v₀=+3,a总=-2,C维持-R)=新组合待验证（统计表更新11-03>7日已标注缺失时效）；R′方向置信降档待审议（家族2✅2❌1不计+近2❌同深水regime+今日出水regime生变）；SURG-B1试用缺口-1.2~-1.4%（温和区×1.2）；SURG-B2✓试用缺口压档（≥0.5%）入6.2c注记'缺口透支'；SURG-C双版一致=略偏多；SURG-H✓触发（G=-0.75/R=0.8/k=0.7）试用二元收盘′=空（修复型·难收昨收上方）与现行收高概率大并排；SURG-D/E/F/G不触发（DIF出水）；SURG-I沉默；A1~A4未触发"

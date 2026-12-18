@@ -915,9 +915,14 @@ function normalizeSchema(d){
     if(d.volatility.net_displacement_marker===undefined) d.volatility.net_displacement_marker=d.volatility.note||'';
     if(d.volatility.evidence===undefined) d.volatility.evidence={zhishi:d.volatility.basis||''};
   }
-  /* nine_fields：补 cal_C */
-  if(d.nine_fields&&d.nine_fields.cal_C===undefined){
-    d.nine_fields.cal_C=(d.calibration&&d.calibration.cal_C)?'有':'无';
+  /* nine_fields：补 cal_A/cal_B/cal_C——11-26起生产端calibration改字符串格式（"有（...）"/"无（...）"）后九字段三件套断供（老师12-18'两处空值'实锤）；
+     新格式=解析首字有/无，旧对象格式=读triggered，两者都兜 */
+  if(d.nine_fields){
+    const cal=d.calibration||{};
+    const yw=v=>{const s=String(v||'');if(s.charAt(0)==='有'||s.charAt(0)==='无')return s.charAt(0);if(v&&typeof v==='object')return v.triggered?'有':'无';return null;};
+    if(d.nine_fields.cal_A===undefined){const v=yw(cal.cal_a);if(v)d.nine_fields.cal_A=v;}
+    if(d.nine_fields.cal_B===undefined){const v=yw(cal.cal_b);if(v)d.nine_fields.cal_B=v;}
+    if(d.nine_fields.cal_C===undefined){const v=yw(cal.cal_c);if(v)d.nine_fields.cal_C=v;}
   }
   return d;
 }

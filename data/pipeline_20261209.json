@@ -175,7 +175,10 @@
     "v_final": 0,
     "deep_water_conf": "low",
     "market_regime": "unclear（z=0·n=7样本不足8·结构判定攒样本中）",
-    "hedge_zero": false
+    "hedge_zero": false,
+    "cal_A": "有",
+    "cal_B": "无",
+    "cal_C": "无"
   },
   "adjust": {
     "note": "4.8组合查表：(+2,-2,D急停)无记录=新组合待验证（家族参照：11-27对冲归零/12-04路径A失败——归零日信息密度低）；深水低置信双注（DIF-12.13）；R′依据松动注记（家族2✅1❌）；SURG-E触发（巳午未火土段上限中性+压一档已执行）；r=0.1715零档；A4对冲归零判据|v₀|≤1不满足（v₀=+2）→hedge_zero=false"
