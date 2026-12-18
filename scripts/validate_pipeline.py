@@ -48,6 +48,12 @@ def main():
         ac = data.get("actual_curve")
         if ac and not ac.get("date"):
             print(f"  ⚠️ warn: actual_curve缺date门控键（前端按date===d.date门控，缺=不画实际线）: note={str(ac.get('note',''))[:40]}")
+        # ⭐12-18 fail（12-18实锤）：accel块字段名漂移拦截——生产端把报告内部叫法'pred'/'预测档位'当schema字段直写，
+        # 前端渲染forecast||grade双空→'预测:undefined'上板（老师13:25截图实锤）；schema契约accel标准字段=grade+divergence_note，历史档用forecast
+        a = data.get("accel")
+        if a and not (a.get("grade") or a.get("forecast")):
+            print(f"  ❌ fail: accel块缺grade/forecast——实测键={sorted(a.keys())}，渲染端将显示undefined（12-18事故同款）")
+            sys.exit(1)
         sys.exit(0)
 
     # 错误分组报告
