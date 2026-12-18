@@ -703,7 +703,7 @@ function renderPipeline(d){
   const nodes=[
     {key:'macd',active:true,html:`
       <span class="k">DIF</span> <span class="v ${d.macd.dif<0?'neg':'pos'}">${d.macd.dif}</span> ｜ <span class="k">DEA</span> <span class="v ${d.macd.dea<0?'neg':'pos'}">${d.macd.dea}</span> ｜ <span class="k">柱</span> <span class="v ${d.macd.bar<0?'neg':'pos'}">${d.macd.bar}</span><br>
-      <span class="k">状态</span> <span class="v">${d.macd.dead_cross_day?('死叉延续 第'+d.macd.dead_cross_day+'日'):'非延续期'}</span>`},
+      <span class="k">状态</span> <span class="v">${(()=>{const st=d.macd.state||'';const g=st.match(/金叉第(\d+)日/);const dr=st.match(/死叉第(\d+)日/);if(g)return '金叉延续 第'+g[1]+'日';if(dr)return '死叉延续 第'+dr[1]+'日';return '非延续期'})()}</span>`},
     {key:'v0',active:true,html: d.matrix ? (()=>{
       const m=d.matrix;
       const segZh=m.side==='bear'?'空头':'多头';
