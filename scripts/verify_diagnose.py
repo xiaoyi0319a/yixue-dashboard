@@ -4,7 +4,7 @@
 exit 0=全过可push, exit 1=拦截（错误清单=修复指引）
 设计原则：今天两次事故（漏push/view_state漏同步）的结构性防线——所有检查自动断言，不靠记忆。
 """
-import sys, json, os, subprocess
+import sys, json, os, re, subprocess
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -162,8 +162,7 @@ def check_schema(d, errs):
         for k in ("zone", "gene", "grade", "target_price", "timing"):
             o = pr.get(k)
             if not isinstance(o, dict) or "prev" not in o or "current" not in o:
-                errs.append(f"schema:prev_diagnose.{k}缺diff对象(prev/current)——对比上次诊断条将无内容渲染")
-    vd = d.get("verdict", {})
+                errs.append(f"schema:prev_diagnose.{k}缺diff对象(prev/current)——对比上次诊断条将无内容渲染")    vd = d.get("verdict", {})
     if not vd.get("summary"):
         errs.append("schema:verdict.summary空")
     else:
@@ -248,6 +247,14 @@ def check_index_sync(code, errs):
                 f"⭐索引:diagnoses_index.json不含{code}——档案列表不显示该票"
                 "（11-23事故：诊断JSON合格但索引未写，页面静默缺失）"
             )
+        else:
+            # ⭐12-21日期格式断言（老师"最新诊断难找"事故：ISO/YYYYMMDD混排致last_date排序乱）
+            row = next(s for s in idx.get("stocks", []) if s.get("code") == code)
+            if not re.match(r"^\d{8}$", str(row.get("last_date", ""))):
+                errs.append(
+                    f"⭐索引:last_date格式非法({row.get('last_date')})——须YYYYMMDD"
+                    "（12-21实锤：ISO格式'2026-12-21'与历史'20261218'混排,字符串排序把新诊断压底）"
+                )
     except Exception as e:
         errs.append(f"⭐索引:diagnoses_index.json解析失败:{e}")
 
