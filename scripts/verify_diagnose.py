@@ -62,6 +62,11 @@ def check_gate(d, errs):
         errs.append("门禁④report=null")
     elif "现场版" in str(rep.get("date", "")) and rep.get("weight_ranking"):
         errs.append("门禁④report为现场版且三字段非null（7.0b硬凑拦截）")
+    elif "现场版" in str(rep.get("date", "")) and "例外通道" not in str(
+            d.get("matrix_L1", {}).get("report_update", {}).get("trigger", "")):
+        errs.append("门禁④report为现场版（⭐12-21老师质询后补:7.0默认路径=当次V4.7全量,现场版仅例外通道两条件"
+                    "[老师明说简版/连诊≥3只],且须在report_update.trigger显式标注'例外通道'——12-21实锤两首诊"
+                    "现场版被提前push上板=此断言缺失之洞）")
 
 
 
