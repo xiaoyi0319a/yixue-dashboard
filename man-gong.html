@@ -365,7 +365,9 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
         /* ---- 集群统计条：天梯数据驱动（涨停数/连板强度/增减趋势） ---- */
         // ⭐12-16修正：标题承诺"按强弱分排序"，但原始ladder数组是按时涨停家数降序的——
         // 这里统一按强弱分重排（平分再看家数/最高连板），与第一梯队的cluster_strength排序同源
-        var ladder = (d.ladder || []).slice().sort(function(a, b) {
+        // ⭐12-21老师质询修正：天梯chip条只显示"今日有涨停"的板块（today_count≥1）——0只板块（如储能0只·2板）
+        // 是"今天没鱼"不是热点，混入榜单只会制造"为什么还在"的噪音；有鱼没钓到信号由下方第一梯队空组头承担。
+        var ladder = (d.ladder || []).filter(function(x) { return (x.today_count || 0) >= 1; }).sort(function(a, b) {
             return (b.strength_score || 0) - (a.strength_score || 0)
                 || (b.today_count || 0) - (a.today_count || 0)
                 || (b.week_max_streak || 0) - (a.week_max_streak || 0);
