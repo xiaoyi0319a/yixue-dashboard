@@ -67,6 +67,10 @@ def check_gate(d, errs):
         errs.append("门禁④report为现场版（⭐12-21老师质询后补:7.0默认路径=当次V4.7全量,现场版仅例外通道两条件"
                     "[老师明说简版/连诊≥3只],且须在report_update.trigger显式标注'例外通道'——12-21实锤两首诊"
                     "现场版被提前push上板=此断言缺失之洞）")
+    # ⭐门禁⑤时间因果链（patch19·12-21拍板——verdict卡内③.5位,≥2行带日期）
+    tc = d.get("verdict", {}).get("time_chain")
+    if not (isinstance(tc, list) and len(tc) >= 2 and all(isinstance(x, str) and len(x) > 10 for x in tc)):
+        errs.append("门禁⑤verdict.time_chain缺失或过短（patch19:时间因果链≥2行带日期——已兑现环/当前环/下一环）")
 
 
 

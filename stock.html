@@ -208,6 +208,7 @@ td{color:#c9d1d9}
     <div id="verdict-summary" style="color:#c9d1d9"></div>
     <div id="verdict-dims" style="margin-top:10px;padding-top:10px;border-top:1px solid #30363d"></div>
     <div id="verdict-compare" style="margin-top:10px;border-top:1px dashed #30363d;padding-top:8px;display:none"></div>
+    <div id="verdict-timechain" style="margin-top:10px;border-top:1px dashed #30363d;padding-top:8px;display:none"></div>
     <div id="verdict-risk-track" style="margin-top:10px;font-size:12px"></div>
   </div>
 
@@ -542,6 +543,12 @@ function renderVerdict(){
   const icons={gene:'🧬',state:'📍',report:'📋',forecast:'🔮'};
   const labels={gene:'基因',state:'状态',report:'报告',forecast:'预判'};
   document.getElementById('verdict-dims').innerHTML=Object.keys(icons).map(k=>dims[k]?`<div style="display:flex;gap:8px;padding:3px 0;font-size:11px"><span>${icons[k]}</span><span style="min-width:36px;color:#8b949e;font-weight:600">${labels[k]}</span><span style="color:#c9d1d9;flex:1">${dims[k]}</span></div>`:'').join('');
+  // ⭐patch19时间因果链（12-21拍板：对比节与风险/跟踪之间,verdict.time_chain 3-6行带日期）
+  const tc=document.getElementById('verdict-timechain');
+  if(v.time_chain&&v.time_chain.length){
+    tc.style.display='block';
+    tc.innerHTML=`<div style="color:#58a6ff;font-weight:700;margin-bottom:6px">⏱ 时间因果链</div>`+v.time_chain.map((l,i)=>`<div style="display:flex;gap:8px;padding:2px 0;font-size:12px"><span>${i===v.time_chain.length-1?'▶':'·'}</span><span style="color:#c9d1d9;flex:1">${l}</span></div>`).join('');
+  }else{tc.style.display='none'}
   const rt=document.getElementById('verdict-risk-track');
   rt.innerHTML=`<div style="display:flex;gap:8px;padding:4px 0"><span>⚠️</span><span style="color:#d29922;flex:1">${v.key_risk||'--'}</span></div><div style="display:flex;gap:8px;padding:4px 0"><span>📌</span><span style="color:#3fb950;flex:1">${v.tracking||'--'}</span></div>`;
 }
