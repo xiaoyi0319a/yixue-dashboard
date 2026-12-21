@@ -337,7 +337,10 @@ function showEmpty(){
   const cs=document.getElementById('curStock');if(cs)cs.textContent='';
   const hs=document.getElementById('h-stock');if(hs)hs.textContent='未选择个股';
   document.getElementById('h-date').textContent='--';
-  const chips=(IDX.stocks||[]).slice().sort((a,b)=>(b.last_date||'').localeCompare(a.last_date||'')).map(s=>{const c=window._gc(s.last_grade);return `<span onclick="selectStock('${s.code}')" style="padding:6px 12px;background:${c[0]};border-radius:16px;cursor:pointer;font-size:12px;color:${c[2]};border:1px solid ${c[1]}">${s.code} ${s.name}</span>`}).join('');
+  // ⭐12-21修复(老师"找最新诊断好难"):日期格式归一化后再排序(防YYYYMMDD/ISO混排乱序)+3日内新诊断标🆕
+  const normD=x=>{x=String(x||'');return x.length===8?x.slice(0,4)+'-'+x.slice(4,6)+'-'+x.slice(6):x};
+  const isNew=s=>{const t=new Date(normD(s.last_date)).getTime();return !isNaN(t)&&(Date.now()-t)/864e5<=3};
+  const chips=(IDX.stocks||[]).slice().sort((a,b)=>normD(b.last_date).localeCompare(normD(a.last_date))).map(s=>{const c=window._gc(s.last_grade);const nw=isNew(s)?' <b style="color:#ffd33d">🆕</b>':'';return `<span onclick="selectStock('${s.code}')" title="${normD(s.last_date)}·已诊断${s.count||1}次" style="padding:6px 12px;background:${c[0]};border-radius:16px;cursor:pointer;font-size:12px;color:${c[2]};border:1px solid ${c[1]}">${s.code} ${s.name}${nw}</span>`}).join('');
   document.getElementById('empty-stocks').innerHTML=chips||'<span style="color:#484f58;font-size:12px">暂无档案——对话中发送"诊断 {代码}"创建首诊</span>';
 }
 function loadSwitcher(){
@@ -357,7 +360,8 @@ function stockRow(s){
 }
 function fillListPanel(){
  const p=document.getElementById('stockListPanel');
- const sorted=IDX.stocks.slice().sort((a,b)=>(b.last_date||'').localeCompare(a.last_date||''));
+ const nd=x=>{x=String(x||'');return x.length===8?x.slice(0,4)+'-'+x.slice(4,6)+'-'+x.slice(6):x};
+ const sorted=IDX.stocks.slice().sort((a,b)=>nd(b.last_date).localeCompare(nd(a.last_date)));
  p.innerHTML=sorted.map(stockRow).join('')||'<div style="padding:12px;color:#8b949e">暂无档案</div>';
 }
 function toggleList(){
