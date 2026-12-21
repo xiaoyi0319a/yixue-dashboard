@@ -162,7 +162,8 @@ def check_schema(d, errs):
         for k in ("zone", "gene", "grade", "target_price", "timing"):
             o = pr.get(k)
             if not isinstance(o, dict) or "prev" not in o or "current" not in o:
-                errs.append(f"schema:prev_diagnose.{k}缺diff对象(prev/current)——对比上次诊断条将无内容渲染")    vd = d.get("verdict", {})
+                errs.append(f"schema:prev_diagnose.{k}缺diff对象(prev/current)——对比上次诊断条将无内容渲染")
+    vd = d.get("verdict", {})
     if not vd.get("summary"):
         errs.append("schema:verdict.summary空")
     else:
