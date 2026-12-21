@@ -862,6 +862,18 @@
    "last_zone": "放量突破区",
    "last_gene": "模式5景气共振型(5/5拐点确认型)",
    "last_grade": "偏弱"
+  },
+  {
+   "code": "603882",
+   "name": "金域医学",
+   "last_date": "2026-12-21",
+   "count": 1,
+   "dates": [
+    "20261221"
+   ],
+   "last_zone": "横盘整理",
+   "last_gene": "模式7周期反转型(ICL出清剩者红利)",
+   "last_grade": "无方向"
   }
  ]
 }
