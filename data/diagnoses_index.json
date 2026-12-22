@@ -875,6 +875,18 @@
    "last_zone": "横盘整理",
    "last_gene": "模式7周期反转型(ICL出清剩者红利)",
    "last_grade": "无方向"
+  },
+  {
+   "code": "002945",
+   "name": "华林证券",
+   "last_date": "20261222",
+   "count": 1,
+   "dates": [
+    "20261222"
+   ],
+   "last_zone": "横盘整理",
+   "last_gene": "模式5景气共振型(券商β变体)·观察档",
+   "last_grade": "偏弱"
   }
  ]
 }
