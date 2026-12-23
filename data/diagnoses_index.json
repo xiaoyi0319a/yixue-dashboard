@@ -911,6 +911,18 @@
       "last_zone": "横盘整理",
       "last_gene": "模式5景气共振型（边缘匹配43%）",
       "last_grade": "无方向"
+    },
+    {
+      "code": "300271",
+      "name": "华宇软件",
+      "last_date": "20261223",
+      "count": 1,
+      "dates": [
+        "20261223"
+      ],
+      "last_zone": "横盘整理",
+      "last_gene": "模式4变体+模式7胚子",
+      "last_grade": "中性偏强"
     }
   ]
 }
