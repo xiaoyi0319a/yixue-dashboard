@@ -1050,14 +1050,13 @@ function slotsSVG(slots,w,h,actualCurve,ctx){
 
   const dots=anchorPts.map((p,i)=>{
     const v=gv(p.grade), c=GRADE_COLOR(v);
-    const isEnd=(i===n-1&&fg);
-    const lbl=isEnd?('全天落点·'+fg):p.grade;
+    const lbl=(i===n-1&&fg)?fg:p.grade;
     const ts=p.time?p.time.split('-'):null;
     const slotName=(p.slot||p.name||'').charAt(0);
     const slotKey=SLOT_TIME_MAP[slotName]?slotName:'';
     const timeEnd=ts&&ts.length>1?ts[1]:(slotKey?SLOT_TIME_MAP[slotKey].split('-')[1]:(p.slot||''));
     return `<circle cx="${p.x}" cy="${p.y}" r="4.5" fill="${c}" stroke="#0d1117" stroke-width="2"/>
-    <text x="${p.x}" y="${p.y-9}" text-anchor="${isEnd?'end':'middle'}" fill="${c}" font-size="${isEnd?9:10}" font-weight="700">${lbl}</text>
+    <text x="${p.x}" y="${p.y-9}" text-anchor="middle" fill="${c}" font-size="10" font-weight="700">${lbl}</text>
     <text x="${p.x}" y="${h-4}" text-anchor="middle" fill="#8b949e" font-size="9">${slotName} ${timeEnd}</text>`;
   }).join('');
 
