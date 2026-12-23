@@ -923,6 +923,18 @@
       "last_zone": "横盘整理",
       "last_gene": "模式4变体+模式7胚子",
       "last_grade": "中性偏强"
+    },
+    {
+      "code": "300092",
+      "name": "科新机电",
+      "last_date": "20261223",
+      "count": 2,
+      "dates": [
+        "20261223"
+      ],
+      "last_zone": "横盘整理",
+      "last_gene": "无模式可归（V4.7深扫弱匹配模式1）",
+      "last_grade": "中性偏弱"
     }
   ]
 }
