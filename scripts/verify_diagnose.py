@@ -149,6 +149,10 @@ def check_schema(d, errs):
     mg=d.get('matrix_grid') or {}
     if not isinstance(mg.get('zones'),list) or len(mg.get('zones') or [])<5:
         errs.append('渲染契约:matrix_grid.zones非5档数组——renderMatrix forEach崩(12-28实锤)')
+        gn=(d.get('matrix_L1') or {}).get('gene') or {}
+        for k3 in ('zones','grades','current'):
+            if not gn.get(k3):
+                errs.append('渲染契约:matrix_L1.gene缺'+k3+'——renderMatrix 594行g.'+k3+'.forEach崩(12-28天邑点不开真凶)')
     vs = d.get("view_state", {})
     for k in ("zones", "judgment", "transitions"):
         if not isinstance(vs.get(k), list):
