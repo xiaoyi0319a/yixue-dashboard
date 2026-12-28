@@ -141,6 +141,14 @@ def check_schema(d, errs):
         tot = sum(p.get("total_vars", 0) for p in vg["patterns"])
         if vg.get("total_vars") != tot:
             errs.append(f"schema:view_gene.total_vars({vg.get('total_vars')})≠各模式之和({tot})")
+    # 12-28渲染契约防线(stock.html renderMatrix/renderTimeline崩溃源——天邑点不开实锤):
+    tl2=d.get('timeline') or []
+    for i2,nd in enumerate(tl2):
+        if not isinstance(nd.get('dims'),dict):
+            errs.append(f'渲染契约:timeline[{i2}]缺dims四键——前端时间线渲染崩(12-28天邑实锤)')
+    mg=d.get('matrix_grid') or {}
+    if not isinstance(mg.get('zones'),list) or len(mg.get('zones') or [])<5:
+        errs.append('渲染契约:matrix_grid.zones非5档数组——renderMatrix forEach崩(12-28实锤)')
     vs = d.get("view_state", {})
     for k in ("zones", "judgment", "transitions"):
         if not isinstance(vs.get(k), list):
