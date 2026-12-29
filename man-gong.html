@@ -423,7 +423,9 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
             // ⭐12-10精简版卡片(老师17:08拍板): 8行=名字代码/集群类型/基因/试盘/事件/短板/量度/触发器——说明性前缀全砍,悬浮title保留
             // ⭐12-10事件新鲜度(老师17:26指正): 同强度内取最新事件;>10天标N天前——防陈旧事件冒充点火催化
             var evLine = (function(){ var ev=s.events||{}; var its=ev.items||[];
-                var cand=[]; for(var i=0;i<its.length;i++){ if(its[i].strength==='强'||its[i].strength==='中') cand.push(its[i]); }
+                // ⭐12-29 V4.19个股事件优先：板块催化条目date=集群扫描日(必最新)，按原"同强度取最新"逻辑会永久霸屏挤出个股事件——优先级改为 个股强>个股中>板块催化
+                var own=[],cat=[]; for(var i=0;i<its.length;i++){ if(its[i].strength!=='强'&&its[i].strength!=='中') continue; if(its[i].type==='板块催化') cat.push(its[i]); else own.push(its[i]); }
+                var cand = own.length ? own : cat;
                 if(!cand.length && ev.has_material_event === false) return '<div class="ec-meta">📋 <span style="color:var(--text-dim);font-size:11px">无</span></div>';
                 if(!cand.length) return '';
                 cand.sort(function(a,b){ return String(b.date||'').localeCompare(String(a.date||'')); });
