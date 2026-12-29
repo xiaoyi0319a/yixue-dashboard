@@ -447,16 +447,17 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
             })();
             var qdShort = String(s.qd_state||'').replace('试盘','').replace('·60日','/60日');
             var tgtShort = String(s.target||'').replace(/目标价/,'').replace(/\(.*?\)/g,'').replace(/元/g,'');
-            var trigShort = String(s.trigger||'').replace(/升档:/g,'升 ').replace(/ \/ 降档:/g,' / 降 ').replace(/元/g,'');
+            // ⭐12-29 V4.20字段瘦身(老师14:15拍板)：触发字段删(91%模板化+零消费端)；短板/量度无值不占行(短板恒真句"无涨停试盘"族已在入库层清空·只写真短板才显示)
+            var sbLine = (s.shortboard) ? '<div class="ec-meta" style="color:var(--text-dim)">短板: ' + s.shortboard + '</div>' : '';
+            var tgLine = (tgtShort) ? '<div class="ec-meta" style="color:var(--text-dim)">量度: ' + tgtShort + '</div>' : '';
             return '<div class="elite-card">' +
                 '<div class="ec-head"><span class="ec-name">' + fireBadge + s.name + newBadge + guardBadge + zyBadge + '</span><span class="ec-code">' + s.code + '</span></div>' +
                 '<div class="ec-theme">' + s.cluster + ' · ' + s.abc + '型</div>' +
                 '<div class="ec-meta">基因: ' + geneStr + '</div>' +
                 '<div class="ec-meta">试盘: <span style="color:' + qdColor + '">' + qdShort + '</span></div>' +
                 evLine.replace('<div class="ec-meta">📋 ', '<div class="ec-meta">事件: ').replace('📋 <span style="color:var(--text-dim);font-size:11px">无</span>', '<span style="color:var(--text-dim)">无</span>') +
-                '<div class="ec-meta" style="color:var(--text-dim)">短板: ' + (s.shortboard || '—') + '</div>' +
-                '<div class="ec-meta" style="color:var(--text-dim)">量度: ' + (tgtShort || '待量度') + '</div>' +
-                '<div class="ec-meta" style="color:var(--text-dim)">触发: ' + (trigShort || '—') + '</div>' +
+                sbLine +
+                tgLine +
                 '</div>';
         }
 
