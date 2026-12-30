@@ -1,6 +1,18 @@
 {
  "stocks": [
   {
+   "code": "300140",
+   "name": "节能环境",
+   "last_date": "20261230",
+   "count": 1,
+   "dates": [
+    "20261230"
+   ],
+   "last_zone": "底部区",
+   "last_gene": "模式8_控股股东变更型",
+   "last_grade": "偏弱"
+  },
+  {
    "code": "002129",
    "name": "TCL中环",
    "last_date": "20261229",
