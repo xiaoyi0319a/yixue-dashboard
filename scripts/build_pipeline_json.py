@@ -111,7 +111,11 @@ def check_arithmetic(d):
             else:
                 exp_vf = max(-4, min(4, base_v + bx))
         else:
-            exp_vf = max(-4, min(4, vc + bx))
+            # ⭐表3-D 跨零放弃（与verify_qimen_report.py V2.3查表复算同口径）：v>0且v+b≤0→v_final=v（放弃调整）
+            if vc == 0 or (vc > 0 and vc + bx <= 0) or (vc < 0 and vc + bx >= 0):
+                exp_vf = float(vc)
+            else:
+                exp_vf = max(-4, min(4, vc + bx))
         if abs(exp_vf - vf) > 0.01:
             errs.append(f"v_final({vf}) ≠ 表3-B/3-D链({vc}+b{bx})={exp_vf}")
     qa, am = num(q.get("a_total")), num(f.get("a_macd"))
