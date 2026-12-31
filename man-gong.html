@@ -405,7 +405,8 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
         /* ---- V2.0 分层卡片渲染函数 ---- */
         function v2Card(s) {
             var fireBadge = s.fire ? '<span style="color:#ff6b6b">🔥</span> ' : '';
-            var newBadge = s.is_new ? '<span class="new-badge">新</span>' : '';
+            // ⭐12-31老师拍板：🆕标签下线（每天全量重扫·明日皆新·标记无信息增量）——is_new字段后端保留（升回/归因记账仍用）仅前端不再渲染
+            var newBadge = '';
             var guardBadge = (s.watch_flag && s.watch_flag.indexOf('布防') !== -1) ? '<span class="guard-badge">🛡️</span>' : '';
             var zyBadge = (s.watch_flag && s.watch_flag.indexOf('业绩负') !== -1) ? '<span class="zy-badge" title="业绩为负但有结构触发条件（涨停资金痕迹/集群情绪在烧）——翻倍基因库模式4/7/8/9路径观察票，保留升回通道：等升档触发器（首板试盘涨停/量比升破）点燃，点不着破位即出列">⚠️业绩负·观察</span>' : '';
             var qdColor = s.qd_state === '临界🔥' ? '#ff6b6b' : (s.qd_state === '抬头' ? 'var(--text)' : 'var(--text-dim)');
@@ -529,7 +530,7 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
             html += '<div class="elite-grid">';
             elite.forEach(function (s) {
                 html += '<div class="elite-card">' +
-                    '<div class="ec-head"><span class="ec-name">' + s.name + (s.is_new ? '<span class="new-badge">新</span>' : '') + ((s.watch_flag && s.watch_flag.indexOf('布防') !== -1) ? '<span class="guard-badge">🛡️</span>' : '') + '</span><span class="ec-code">' + s.code + '</span></div>' +
+                    '<div class="ec-head"><span class="ec-name">' + s.name + ((s.watch_flag && s.watch_flag.indexOf('布防') !== -1) ? '<span class="guard-badge">🛡️</span>' : '') + '</span><span class="ec-code">' + s.code + '</span></div>' +
                     '<div class="ec-theme">' + s.theme + '</div>' +
                     '<div class="ec-meta">距低点 <b>' + fmt(s.dist_low) + '%</b> · 市值 ' + fmt(s.mcap) + '亿 · 量比 ' + fmt(s.volr, 2) + ' · 试盘涨停 ' + s.limit_up + '</div>' +
                     '</div>';
