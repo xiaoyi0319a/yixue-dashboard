@@ -289,6 +289,10 @@ def main():
         print("用法: verify_diagnose.py <code> <YYYY-MM-DD>")
         sys.exit(2)
     code, date = sys.argv[1], sys.argv[2]
+    # 12-31修复:入参格式归一化——step_check断点7按YYYYMMDD无横线调本脚本,原样比对致4项日期拦截=断点7永远失败(格式互斥);
+    # 此处统一转YYYY-MM-DD,两种入参均可(任务书/工作流两种写法并存)
+    if len(date) == 8 and date.isdigit():
+        date = f"{date[:4]}-{date[4:6]}-{date[6:]}"
     errs = []
     d = check_files(code, date, errs)
     if d:
