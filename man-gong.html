@@ -446,7 +446,7 @@ td.theme-cell.hot { color: var(--gold-bright); text-shadow: 0 0 12px rgba(232,19
                 if(/负面|终止|刑拘|刑事|拘留|立案|调查|处罚|问询|退市|冻结|爆雷|下修|造假|违规|风险/.test(st.title||'')) {
                     return '<div class="ec-meta">📋 ' + newsBadge + dTag + '<span style="color:#ff6b6b;font-weight:700">⚠️' + t + '(负面)</span>' + ageTag + '</div>';
                 }
-                return '<div class="ec-meta">📋 ' + newsBadge + dTag + '<span style="color:' + (st.strength==='强' ? '#ff9f43' : '#d29922') + '">' + t + (st.strength==='强' ? '🔥' : '') + '</span>' + (st.title ? ' <span style="color:var(--text-dim);font-size:10px">' + String(st.title).slice(0,16) + '</span>' : '') + ageTag + '</div>';
+                return '<div class="ec-meta">📋 ' + newsBadge + dTag + '<span style="color:' + (st.strength==='强' ? '#ff9f43' : '#d29922') + '">' + t + (st.strength==='强' && (age==null || age<=10) ? '🔥' : '') + '</span>' + (st.title ? ' <span style="color:var(--text-dim);font-size:10px">' + String(st.title).slice(0,16) + '</span>' : '') + ageTag + '</div>';
             })();
             var qdShort = String(s.qd_state||'').replace('试盘','').replace('·60日','/60日');
             var tgtShort = String(s.target||'').replace(/目标价/,'').replace(/\(.*?\)/g,'').replace(/元/g,'');
