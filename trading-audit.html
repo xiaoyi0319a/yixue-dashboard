@@ -59,12 +59,12 @@ document.getElementById('c-total').textContent=(D.total/10000).toFixed(1)+'万';
 document.getElementById('c-wr').textContent=D.win_rate+'%';
 document.getElementById('c-win30').textContent='+'+D.win30.toLocaleString();
 document.getElementById('c-loss30').textContent=D.loss30.toLocaleString();
-// 副标题+深渊月卡=动态渲染（2027-01-02根治硬编码过期：数据更新而标题不更新的假象）
-var mo=D.monthly,last=mo[mo.length-1],worst=mo.reduce(function(a,b){return b.盈亏<a.盈亏?b:a});
-var eq=D.equity;
-document.getElementById('subhdr').textContent='2026-'+eq[0].d+' ~ 2026-'+eq[eq.length-1].d+' ｜ '+D.n+'笔 ｜ 每月底更新 ｜ '+last.month+'月：'+last['笔数']+'笔/已实现'+last['盈亏'].toLocaleString()+' → 报告_'+last.month+'.md';
-document.getElementById('c-worst').textContent=worst.month.slice(5)+'月';
-document.getElementById('c-worst-l').textContent='深渊月 '+worst['盈亏'].toLocaleString();
+// 副标题+深渊月卡=动态渲染（2027-01-02根治硬编码过期：数据更新而标题不更新的假象）——⭐变量名红线：不得用eq/mo/sc/st（=canvas元素隐式全局，覆盖后Chart拿不到画布）
+var _mo=D.monthly,_last=_mo[_mo.length-1],_worst=_mo.reduce(function(a,b){return b.盈亏<a.盈亏?b:a});
+var _eq=D.equity;
+document.getElementById('subhdr').textContent='2026-'+_eq[0].d+' ~ 2026-'+_eq[_eq.length-1].d+' ｜ '+D.n+'笔 ｜ 每月底更新 ｜ '+_last.month+'月：'+_last['笔数']+'笔/已实现'+_last['盈亏'].toLocaleString()+' → 报告_'+_last.month+'.md';
+document.getElementById('c-worst').textContent=_worst.month.slice(5)+'月';
+document.getElementById('c-worst-l').textContent='深渊月 '+_worst['盈亏'].toLocaleString();
 const C={grid:{color:'#21262d'},ticks:{color:'#8b949e',font:{size:10}}};
 const TT={backgroundColor:'#161b22',borderColor:'#30363d',borderWidth:1,titleColor:'#f0f6fc',bodyColor:'#c9d1d9',font:{size:11}};
 
